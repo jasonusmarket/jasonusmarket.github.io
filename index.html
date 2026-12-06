@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jason US Market — US Equities Research, Market Principles &amp; Portfolio Tools</title>
+<meta name="description" content="Personal US equities research hub by Jason Kim — daily market briefings, the US Market Cap Top 100 series, and a portfolio tracker built in Google Sheets. Research and principles, not financial advice.">
+<meta name="author" content="Jason Kim">
+<meta name="theme-color" content="#f5f2ea">
+<link rel="canonical" href="https://jasonusmarket.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jason US Market — US Equities Research, Market Principles &amp; Portfolio Tools">
+<meta property="og:description" content="Daily US market research, a weekly Top 100 company series, and practical portfolio tools — built alongside a full-time career, in English, Korean and Japanese.">
+<meta property="og:url" content="https://jasonusmarket.github.io/">
+<meta property="og:site_name" content="Jason US Market">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@luckyjaurim">
+<meta name="twitter:title" content="Jason US Market — US Equities Research &amp; Portfolio Tools">
+<meta name="twitter:description" content="Daily US market research, a weekly Top 100 company series, and portfolio tools. Research and principles, not financial advice.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a26'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23c9a96a' text-anchor='middle'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jason Kim",
+  "url": "https://jasonusmarket.github.io/",
+  "sameAs": [
+    "https://github.com/jasonusmarket",
+    "https://x.com/luckyjaurim",
+    "https://jasonusmarket.blogspot.com",
+    "https://istpjasonblog.blogspot.com",
+    "https://jasonusmarketjp.blogspot.com",
+    "https://infj.tistory.com",
+    "https://t.me/jasonusmarket"
+  ],
+  "description": "Personal builder and creator writing about US equities, market principles and portfolio discipline."
+}
+</script>
+<style>
+  :root{
+    --ivory:#f5f2ea;
+    --ivory-2:#efeadf;
+    --paper:#fffdf8;
+    --ink:#12161c;
+    --ink-soft:#3d444d;
+    --muted:#6b7280;
+    --line:rgba(18,22,28,.12);
+    --line-strong:rgba(18,22,28,.22);
+    --navy:#101a26;
+    --navy-2:#16222f;
+    --gold:#b08b4f;
+    --gold-soft:#d8bf94;
+    --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --max:1120px;
+    --radius:18px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  ::selection{background:var(--gold-soft);color:var(--ink)}
+  a{color:inherit}
+  img,svg{max-width:100%}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--ivory);padding:10px 16px;z-index:50}
+  .skip:focus{left:12px;top:12px}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:30;
+    background:rgba(245,242,234,.86);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;letter-spacing:.01em}
+  .monogram{
+    width:34px;height:34px;border-radius:9px;background:var(--navy);color:var(--gold-soft);
+    display:grid;place-items:center;font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.02em;
+  }
+  .brand-name{font-family:var(--serif);font-size:18px;font-weight:600}
+  .brand-name span{color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-left:10px}
+  .nav{display:flex;align-items:center;gap:26px}
+  .nav a{font-size:13.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+  @media (max-width:760px){.nav{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 0}
+  .hero-card{
+    position:relative;overflow:hidden;
+    background:linear-gradient(155deg,var(--navy) 0%,var(--navy-2) 58%,#0c141d 100%);
+    color:#f3efe6;border-radius:26px;
+    padding:clamp(34px,6vw,76px);
+    box-shadow:0 30px 60px -40px rgba(16,26,38,.65);
+  }
+  .hero-card::before{
+    content:"";position:absolute;inset:auto -140px -220px auto;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle at center,rgba(176,139,79,.22),rgba(176,139,79,0) 62%);
+    pointer-events:none;
+  }
+  .hero-card::after{
+    content:"";position:absolute;left:0;right:0;top:0;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(216,191,148,.55),transparent);
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);
+    margin:0 0 22px;
+  }
+  .kicker::before{content:"";width:26px;height:1px;background:var(--gold-soft);display:inline-block}
+  .hero h1{
+    font-family:var(--serif);font-weight:600;
+    font-size:clamp(34px,5.6vw,64px);line-height:1.08;letter-spacing:-.015em;
+    margin:0 0 24px;max-width:17ch;
+  }
+  .hero h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero-lead{
+    font-size:clamp(16px,1.9vw,19px);line-height:1.7;color:#c9cdd3;max-width:62ch;margin:0 0 34px;
+  }
+  .hero-lead strong{color:#f3efe6;font-weight:500}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:46px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    font-size:14px;font-weight:600;letter-spacing:.02em;
+    padding:13px 22px;border-radius:999px;border:1px solid transparent;transition:.18s ease;
+  }
+  .btn-primary{background:var(--gold);color:#161006}
+  .btn-primary:hover{background:var(--gold-soft);transform:translateY(-1px)}
+  .btn-ghost{border-color:rgba(243,239,230,.28);color:#f3efe6}
+  .btn-ghost:hover{border-color:rgba(243,239,230,.6);background:rgba(255,255,255,.04)}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:10px 34px;padding-top:26px;border-top:1px solid rgba(243,239,230,.14);
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#98a0aa;
+  }
+  .hero-meta b{color:#e8e3d7;font-weight:600;letter-spacing:.06em}
+
+  /* ---------- topic strip ---------- */
+  .topics{border-bottom:1px solid var(--line)}
+  .topics .wrap{
+    display:flex;flex-wrap:wrap;gap:8px 30px;padding-top:18px;padding-bottom:18px;
+    font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+  .topics span{display:inline-flex;align-items:center;gap:9px}
+  .topics span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold)}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(56px,8vw,96px) 0}
+  .section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:30px;margin-bottom:44px;align-items:end}
+  .eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+  .section-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3.6vw,40px);line-height:1.16;letter-spacing:-.01em;margin:0}
+  .section-head p{margin:0;color:var(--ink-soft);font-size:16px;line-height:1.7;max-width:52ch}
+  @media (max-width:820px){.section-head{grid-template-columns:1fr;gap:14px}}
+
+  /* ---------- what i do ---------- */
+  .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .pillar{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
+  .pillar .num{font-family:var(--serif);font-size:14px;color:var(--gold);letter-spacing:.08em;margin-bottom:18px}
+  .pillar h3{font-family:var(--serif);font-size:21px;font-weight:600;margin:0 0 10px;line-height:1.3}
+  .pillar p{margin:0;font-size:14.5px;color:var(--ink-soft);line-height:1.7}
+  @media (max-width:820px){.pillars{grid-template-columns:1fr}}
+
+  /* ---------- projects ---------- */
+  .projects{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+  .project{
+    position:relative;display:flex;flex-direction:column;
+    background:var(--paper);border:1px solid var(--line);border-radius:22px;
+    padding:clamp(28px,4vw,42px);text-decoration:none;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .project:hover{transform:translateY(-3px);box-shadow:0 22px 44px -32px rgba(16,26,38,.5);border-color:var(--line-strong)}
+  .project.dark{background:linear-gradient(160deg,#141e2a,#0e1721);color:#eef0f2;border-color:#1d2a38}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .badge{font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;border:1px solid var(--line-strong);color:var(--ink-soft)}
+  .project.dark .badge{border-color:rgba(238,240,242,.24);color:#c2c9d1}
+  .badge.gold{background:var(--gold);border-color:var(--gold);color:#171006}
+  .project h3{font-family:var(--serif);font-size:clamp(23px,2.6vw,30px);font-weight:600;line-height:1.22;margin:0 0 12px}
+  .project.dark h3{color:#f7f4ec}
+  .project p{margin:0 0 20px;font-size:15px;line-height:1.72;color:var(--ink-soft)}
+  .project.dark p{color:#b9c1ca}
+  .project ul{margin:0 0 26px;padding:0;list-style:none;font-size:14px;line-height:1.6}
+  .project li{position:relative;padding-left:20px;margin-bottom:9px;color:var(--ink-soft)}
+  .project.dark li{color:#b9c1ca}
+  .project li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:1px;background:var(--gold)}
+  .project .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
+  .project.dark .foot{border-top-color:rgba(238,240,242,.14)}
+  .project .tag{letter-spacing:.1em;text-transform:uppercase;font-size:10.5px;color:var(--muted)}
+  .project.dark .tag{color:#8d97a2}
+  .project .more{font-weight:600;color:var(--ink);text-decoration:none}
+  .project.dark .more{color:var(--gold-soft)}
+  @media (max-width:900px){.projects{grid-template-columns:1fr}}
+
+  /* ---------- channels ---------- */
+  .channels-section{background:var(--ivory-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .channels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .channel{
+    display:flex;flex-direction:column;justify-content:space-between;gap:20px;
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:22px 20px;text-decoration:none;min-height:126px;
+    transition:border-color .18s ease,transform .18s ease,background .18s ease;
+  }
+  .channel:hover{border-color:var(--gold);transform:translateY(-2px);background:#fff}
+  .channel .platform{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .channel .name{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.25;margin-top:8px}
+  .channel .url{font-size:12px;color:var(--muted);word-break:break-all}
+  @media (max-width:1020px){.channels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.channels{grid-template-columns:1fr}}
+
+  /* ---------- principles ---------- */
+  .principles{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+  .principles .lede{font-family:var(--serif);font-size:clamp(24px,3vw,32px);line-height:1.36;font-weight:500;letter-spacing:-.005em;margin:0}
+  .principles .lede em{color:var(--gold);font-style:italic}
+  .rules{margin:0;padding:0;list-style:none;counter-reset:rule}
+  .rules li{counter-increment:rule;position:relative;padding:0 0 22px 54px;border-bottom:1px solid var(--line);margin-bottom:22px}
+  .rules li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+  .rules li::before{
+    content:"0" counter(rule);position:absolute;left:0;top:-2px;
+    font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.06em;
+  }
+  .rules h3{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 6px}
+  .rules p{margin:0;font-size:14.5px;color:var(--ink-soft);line-height:1.7}
+  @media (max-width:820px){.principles{grid-template-columns:1fr}}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy);color:#c6ccd3;padding:56px 0 34px}
+  footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;padding-bottom:34px;border-bottom:1px solid rgba(198,204,211,.16)}
+  footer .brand .brand-name{color:#f3efe6}
+  footer .brand .brand-name span{color:#8d97a2}
+  footer .tagline{margin:14px 0 0;font-size:14px;max-width:40ch;line-height:1.7;color:#aab3bc}
+  footer .socials{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  footer .socials a{color:#c6ccd3;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+  footer .socials a:hover{color:#f3efe6;border-bottom-color:var(--gold)}
+  .disclaimer{margin:26px 0 0;font-size:12.5px;line-height:1.75;color:#8d97a2;max-width:78ch}
+  .copyright{margin:22px 0 0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6f7a85}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Jason US Market — home">
+      <span class="monogram" aria-hidden="true">JM</span>
+      <span class="brand-name">Jason US Market<span>Research</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#channels">Channels</a>
+      <a href="#principles">Principles</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top" class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <p class="kicker">Seoul → New York · Est. 2026</p>
+        <h1>US equities research, <em>market principles</em> &amp; portfolio tools.</h1>
+        <p class="hero-lead">
+          I'm Jason — a builder and creator who writes about <strong>US technology and semiconductor stocks</strong>,
+          the <strong>largest 100 US companies</strong>, and the macro that moves them: FOMC decisions, rates and liquidity.
+          Alongside a full-time career, I publish daily and weekly research across English, Korean and Japanese,
+          and build the tools I want to use myself.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore the work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://jasonusmarket.blogspot.com" target="_blank" rel="noopener">Read the daily briefing</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>Daily</b> &nbsp;US market briefing · 08:15 KST</div>
+          <div><b>Weekly</b> &nbsp;Market-cap Top 100 series</div>
+          <div><b>3</b> &nbsp;Languages · EN / KR / JP</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="topics" aria-hidden="true">
+    <div class="wrap">
+      <span>Semiconductors</span>
+      <span>Mega-cap tech</span>
+      <span>FOMC &amp; rates</span>
+      <span>Market-cap Top 100</span>
+      <span>Portfolio discipline</span>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">What I do</p>
+          <h2>One research process,<br>many outputs.</h2>
+        </div>
+        <p>
+          Every trading day begins with the same loop: gather the primary data, check it against the source,
+          then write it once and adapt it for each channel and language. The result is a repeatable pipeline
+          rather than one-off posts.
+        </p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="num">01</div>
+          <h3>Daily US market briefing</h3>
+          <p>Index moves, the reasons behind them, and what to watch next — published before the Korean morning,
+          with figures cross-checked against primary sources and AI-assisted fact-checking.</p>
+        </article>
+        <article class="pillar">
+          <div class="num">02</div>
+          <h3>The Top 100 series</h3>
+          <p>A long-form, company-by-company look at the largest US-listed businesses: market cap, earnings,
+          filings and valuation basics, one episode each week.</p>
+        </article>
+        <article class="pillar">
+          <div class="num">03</div>
+          <h3>Portfolio tools</h3>
+          <p>Practical templates for people who manage their own portfolios — target weights, rebalancing,
+          trade and dividend records — built in the tools most investors already use.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Projects &amp; tools</p>
+          <h2>Built, tested,<br>and used first-hand.</h2>
+        </div>
+        <p>
+          Everything below comes out of my own process. The tracker is in beta ahead of its December 2026 launch;
+          the research pipeline already runs every day.
+        </p>
+      </div>
+
+      <div class="projects">
+        <article class="project dark">
+          <div class="badges">
+            <span class="badge gold">Beta</span>
+            <span class="badge">Launching Dec 2026</span>
+            <span class="badge">Google Sheets</span>
+          </div>
+          <h3>US Stock &amp; ETF Portfolio Tracker</h3>
+          <p>
+            A four-tab Google Sheets template for self-directed investors who want the numbers in one place
+            and a simple rule for what to do next.
+          </p>
+          <ul>
+            <li><strong>Dashboard</strong> — allocation at a glance, total value and drift from target.</li>
+            <li><strong>Target-Weight Rebalancing</strong> — enter target weights, see what to buy or trim.</li>
+            <li><strong>Trade &amp; Dividend Log</strong> — a clean record of every transaction and payout.</li>
+            <li><strong>User Guide</strong> — a short walkthrough so the sheet works on day one.</li>
+          </ul>
+          <div class="foot">
+            <span class="tag">Template · Free during beta</span>
+            <a class="more" href="#channels">Follow for launch <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="badges">
+            <span class="badge">Live</span>
+            <span class="badge">Multi-channel</span>
+          </div>
+          <h3>Multi-Channel Market Research Pipeline</h3>
+          <p>
+            One research process feeding a whole network of channels — written, visual and audio — in three languages.
+          </p>
+          <ul>
+            <li>Daily US market briefing and the weekly US Top 100 series.</li>
+            <li>English, Korean and Japanese blogs, each written for its own audience.</li>
+            <li>Short-form video, card news and a Telegram channel for fast updates.</li>
+            <li>AI-assisted drafting with a human fact-check pass before anything ships.</li>
+          </ul>
+          <div class="foot">
+            <span class="tag">Research · Editorial · Automation</span>
+            <a class="more" href="#channels">See the channels <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" class="channels-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Channels</p>
+          <h2>Read it in the<br>format you prefer.</h2>
+        </div>
+        <p>
+          Long-form on the blogs, charts on Instagram and Threads, fast updates on Telegram and X.
+          All public, all free.
+        </p>
+      </div>
+      <div class="channels">
+        <a class="channel" href="https://jasonusmarket.blogspot.com" target="_blank" rel="noopener">
+          <span class="platform">Blog · English</span>
+          <span><span class="name">Jason US Market</span><br><span class="url">jasonusmarket.blogspot.com</span></span>
+        </a>
+        <a class="channel" href="https://istpjasonblog.blogspot.com" target="_blank" rel="noopener">
+          <span class="platform">Blog · Korean</span>
+          <span><span class="name">Jason 미국 증시·투자 노트</span><br><span class="url">istpjasonblog.blogspot.com</span></span>
+        </a>
+        <a class="channel" href="https://jasonusmarketjp.blogspot.com" target="_blank" rel="noopener">
+          <span class="platform">Blog · Japanese</span>
+          <span><span class="name">Jason 米国株マーケット</span><br><span class="url">jasonusmarketjp.blogspot.com</span></span>
+        </a>
+        <a class="channel" href="https://infj.tistory.com" target="_blank" rel="noopener">
+          <span class="platform">Blog · Korean</span>
+          <span><span class="name">경제적 자유 — Full Reports</span><br><span class="url">infj.tistory.com</span></span>
+        </a>
+        <a class="channel" href="https://x.com/luckyjaurim" target="_blank" rel="noopener">
+          <span class="platform">X</span>
+          <span><span class="name">@luckyjaurim</span><br><span class="url">x.com/luckyjaurim</span></span>
+        </a>
+        <a class="channel" href="https://www.threads.com/@luckyjauirm" target="_blank" rel="noopener">
+          <span class="platform">Threads</span>
+          <span><span class="name">@luckyjauirm</span><br><span class="url">threads.com/@luckyjauirm</span></span>
+        </a>
+        <a class="channel" href="https://www.instagram.com/luckyjauirm/" target="_blank" rel="noopener">
+          <span class="platform">Instagram</span>
+          <span><span class="name">@luckyjauirm</span><br><span class="url">instagram.com/luckyjauirm</span></span>
+        </a>
+        <a class="channel" href="https://t.me/jasonusmarket" target="_blank" rel="noopener">
+          <span class="platform">Telegram</span>
+          <span><span class="name">Jason US Market</span><br><span class="url">t.me/jasonusmarket</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles">
+    <div class="wrap">
+      <div class="principles">
+        <p class="lede">
+          Markets reward a process you can repeat — not a prediction you <em>get right once.</em>
+        </p>
+        <ol class="rules">
+          <li>
+            <h3>Write the reason before the trade</h3>
+            <p>Every position starts with a thesis, a target weight and the condition that would prove it wrong.
+            If the condition is met, the position changes — not the story.</p>
+          </li>
+          <li>
+            <h3>Keep cash that isn't for investing</h3>
+            <p>An emergency buffer is what keeps a drawdown from becoming a forced sale. Liquidity is a position too.</p>
+          </li>
+          <li>
+            <h3>Let the business pay for the risk</h3>
+            <p>The money that funds the portfolio should come from steady cash flow, not from the portfolio itself.
+            That is what makes patience affordable.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <span class="brand-name" style="font-family:var(--serif);font-size:20px;font-weight:600">Jason US Market<span>Research</span></span>
+        <p class="tagline">US equities research, market principles and portfolio tools — written in Seoul, read everywhere.</p>
+      </div>
+      <div class="socials" aria-label="Social links">
+        <a href="https://github.com/jasonusmarket" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/luckyjaurim" target="_blank" rel="noopener">X</a>
+        <a href="https://www.threads.com/@luckyjauirm" target="_blank" rel="noopener">Threads</a>
+        <a href="https://www.instagram.com/luckyjauirm/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://t.me/jasonusmarket" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+    <p class="disclaimer">
+      This site is a personal record of market research and investing principles. It is not financial, investment,
+      legal or tax advice, and nothing here is a recommendation to buy or sell any security. Past performance does not
+      guarantee future results. Do your own research and consider your own circumstances.
+    </p>
+    <p class="copyright">© 2026 Jason US Market · All rights reserved</p>
+  </div>
+</footer>
+</body>
+</html>
