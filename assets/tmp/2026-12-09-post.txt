@@ -27,9 +27,9 @@ S&amp;P 500 <b>7,257.08</b> (+0.48%)<br>
 </p>
 </div>
 
-<!-- IMG C1: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 1장 — 나스닥 +0.84% 반등 표지) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-2026-12-09-1.png" alt="카드뉴스 1장 — 나스닥 +0.84% 반등 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/08 마감 카드뉴스 1</figcaption></figure>
 
-<!-- IMG C2: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 2장 — 반등을 끈 소프트웨어와 보안 종목) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-2026-12-09-2.png" alt="카드뉴스 2장 — 반등을 끈 소프트웨어와 보안 종목" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/08 마감 카드뉴스 2</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">무슨 일이 있었나 · 반등은 소프트웨어에서 시작됐습니다</h2>
 
@@ -37,7 +37,7 @@ S&amp;P 500 <b>7,257.08</b> (+0.48%)<br>
 
 <p style="font-size:16.5px;line-height:1.85">문제는 반등의 폭입니다. 나스닥은 0.84% 올랐지만 S&amp;P 500 안에서는 내린 종목이 오른 종목보다 조금 더 많았습니다. 반도체는 엔비디아 -0.77%, 마이크론 -1.91%, 반도체 ETF(SMH) -0.10%로 반등에 동참하지 못했고, 장중에도 오르내림이 반복됐습니다. 소수 대형 소프트웨어 종목이 지수를 끌어올린 하루라고 읽는 편이 정확합니다.</p>
 
-<!-- IMG C3: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 3장 — 금리·달러·원화 반응과 FOMC 예고) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-2026-12-09-3.png" alt="카드뉴스 3장 — 금리·달러·원화 반응과 FOMC 예고" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/08 마감 카드뉴스 3</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">숫자로 본 하루</h2>
 
@@ -88,7 +88,7 @@ S&amp;P 500 <b>7,257.08</b> (+0.48%)<br>
 
 <p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 반등은 '위험 선호가 돌아왔다'기보다 '가장 많이 빠졌던 업종에서 잠시 숨을 고른 날'에 가깝습니다. 반등의 재료가 금리 하락도, 유가 하락도 아니었고 특정 업종의 매수세였기 때문입니다. 10년물이 5% 위에 그대로 있는 한, 성장주 밸류에이션을 다시 계산하는 압력도 그대로 남습니다.</p>
 
-<!-- IMG C4: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-2026-12-09-4.png" alt="카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/08 마감 카드뉴스 4</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">FOMC 하루 전, 제가 보는 세 가지</h2>
 
