@@ -1,0 +1,103 @@
+<p style="font-size:17px;line-height:1.8">US stocks ended higher on Tuesday, December 8, 2026, breaking a two-day slide. The Dow Jones rose 0.63% to 50,738.80, the S&amp;P 500 added 0.48% to 7,257.08, and the Nasdaq Composite gained 0.84% to 24,026.10. (Source: December 8, 2026 US regular-session close.) The headline number, however, hides a narrower move: inside the S&amp;P 500, slightly more stocks fell than rose.</p>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-09-1.png" alt="Early morning light on a wooden desk with an open notebook, a pen and black coffee — US market close, December 8, 2026" style="max-width:100%;height:auto"></p>
+
+<h2>Software led the rebound, chips did not follow</h2>
+
+<p style="font-size:16.5px;line-height:1.85">The buying came from software and security. Microsoft gained 4%, CrowdStrike jumped 5%, Palantir rose 4%, and Palo Alto Networks added 3%. Semiconductors went the other way: Nvidia slipped 0.77%, Micron fell 1.91%, and the semiconductor ETF (SMH) eased 0.10%. Tesla dropped about 1%, extending the decline that began with Monday's 10.36% slide after its merger talks with SpaceX ended.</p>
+
+<p style="font-size:16.5px;line-height:1.85">That split matters more than the index print. The two previous sessions were sold through chips and AI infrastructure; Tuesday's bid showed up on the software side of the same trade. A handful of large software names carried the index while the semiconductor complex did not participate, and trading was choppy through the session. This looks to me less like risk appetite returning than like a pause in the sector that had fallen hardest.</p>
+
+<h2>The day in numbers</h2>
+
+<table style="border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px;table-layout:fixed;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr style="background:#f1eee7;">
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">Indicator</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">Close / change</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">One-line read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Dow Jones</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">50,738.80 (+0.63%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">First index back after two down days</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">S&amp;P 500</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">7,257.08 (+0.48%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Back above 7,200</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Nasdaq Composite</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">24,026.10 (+0.84%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Software recovered the loss</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Semiconductor ETF (SMH)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">422.91 (-0.10%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">The one group left out</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">US 10-year yield</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">5.01% (flat)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Two-year +4bp to 4.83%, spread 18bp</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Dollar index</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">104.74 (+0.09%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Firm dollar, USD-KRW 1,320.2 (+5.8)</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Copper / gold</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">$5.59/lb / $3,783.60</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">+2.16% / -0.03%</td>
+</tr>
+</tbody>
+</table>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-09-2.png" alt="Quiet minimal office by a large window in late afternoon light — waiting for the Fed" style="max-width:100%;height:auto"></p>
+
+<h2>Rates stayed exactly where they were</h2>
+
+<p style="font-size:16.5px;line-height:1.85">Bonds were quiet. The 10-year Treasury yield closed at 5.01%, unchanged, while the 2-year rose 4bp to 4.83%, leaving the 10-year to 2-year spread at 18bp. The dollar index firmed 0.09% to 104.74, and the won closed at 1,320.2 per dollar in Seoul, 5.8 won weaker. Copper rose 2.16% to $5.59 a pound and gold slipped 0.03% to $3,783.60.</p>
+
+<p style="font-size:16.5px;line-height:1.85">A flat 10-year with equities up tells me the rebound was not bought with cheaper money. Nothing in the rate market eased the discount rate that growth stocks are valued against. As long as the 10-year sits above 5%, every equity story still has to clear that hurdle.</p>
+
+<h2>One day before the FOMC</h2>
+
+<p style="font-size:16.5px;line-height:1.85">The Federal Reserve announces its decision at 2:00 p.m. ET on Wednesday, which is 4:00 a.m. KST on Thursday, December 10. Futures price a 25bp hike with 99% probability, which would put the target range at 3.75% to 4.00%. If the move is already in the price, what moves stocks is the statement and the dot plot: whether the committee signals one more increase or an end to the cycle.</p>
+
+<p style="font-size:16.5px;line-height:1.85">I am treating this as a record of conditions, not a call to act. What I wrote down on Tuesday was not the index gain but the breadth: which sectors rose, which did not, and where the yield sat while they did.</p>
+
+<h2>What to watch next</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. <b>The FOMC at 4:00 a.m. KST on December 10</b>, and whether the statement leaves room for another hike.<br>
+2. <b>Breadth</b>, meaning whether more S&amp;P 500 names rise and money moves from software into semiconductors.<br>
+3. <b>The 10-year at 5.01%</b>, and whether it stays above 5% as the Fed decision passes.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">A first rebound day always looks good in the headline. The record I keep is what will tell me tomorrow whether it was real.</p>
+
+<h2>Questions readers ask</h2>
+
+<p style="font-size:16.5px;line-height:1.85"><b>The Nasdaq rose 0.84% — why call it a narrow rebound?</b><br>
+Because slightly more S&amp;P 500 stocks fell than rose, and the semiconductor ETF (SMH) finished 0.10% lower. A few large software names carried the index, led by Microsoft at +4% and CrowdStrike at +5%.</p>
+
+<p style="font-size:16.5px;line-height:1.85"><b>Why didn't the 10-year yield move with the Fed decision a day away?</b><br>
+The hike is already priced. Futures show a 99% probability of 25bp, so the 10-year closed flat at 5.01% while the 2-year rose 4bp to 4.83%. The market is waiting on the statement and dot plot rather than the decision itself.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">Sources: December 8, 2026 US regular-session close; US Treasury par yield curve; Seoul foreign exchange market close. This is a personal investing journal, not investment advice or a recommendation to buy or sell any security.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">Related reading<br>
+· <a href="https://jasonusmarket.blogspot.com/2026/12/one-red-day-three-reasons-tesla-falls.html">One Red Day, Three Reasons: Tesla Falls 10.36% as the 10-Year Holds at 5%</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"A Narrow Rebound: Nasdaq +0.84% as Software Leads and Chips Lag Before the FOMC","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"Jason Kim"},"description":"US stocks rose on December 8, 2026: Nasdaq +0.84% to 24,026.10, S&P 500 +0.48%, Dow +0.63%, led by software while chips lagged and the 10-year held at 5.01%."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"The Nasdaq rose 0.84% — why call it a narrow rebound?","acceptedAnswer":{"@type":"Answer","text":"Slightly more S&P 500 stocks fell than rose and the semiconductor ETF finished 0.10% lower, so a few large software names led by Microsoft (+4%) and CrowdStrike (+5%) carried the index."}},{"@type":"Question","name":"Why didn't the 10-year yield move with the Fed decision a day away?","acceptedAnswer":{"@type":"Answer","text":"A 25bp hike is 99% priced, so the 10-year closed flat at 5.01% while the 2-year rose 4bp to 4.83%. Markets are waiting on the statement and dot plot."}}]}
+</script>
