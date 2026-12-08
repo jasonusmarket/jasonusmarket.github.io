@@ -1,0 +1,95 @@
+<p style="font-size:17px;line-height:1.9">12月7日（月）の米国市場は、指数よりも個別銘柄で大きく動きました。ダウは0.67%安の50,420.61、S&amp;P500は1.02%安の7,222.54、ナスダック総合は1.49%安の23,826.04で取引を終えています。フィラデルフィア半導体指数（SOX）は3.96%安の8,992でした。（出典：2026年12月7日 米国通常取引の終値）</p>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-08-1.png" alt="朝の光が差す木製の机、開いたノートとペン、黒いコーヒー — 2026年12月7日の米国市場の終値" style="max-width:100%;height:auto"></p>
+
+<h2>同じ下落でも、理由は三つに分かれていました</h2>
+
+<p style="font-size:16.5px;line-height:1.9">テスラは10.36%安の368.12ドル。スペースXとの事業統合協議の終了を、12月7日のSEC提出書類（8-K）が一段落で伝えたためです。両社の特別委員会は企業価値などの条件で合意に至らなかったとしています。報道ではテスラ株に10〜30%のプレミアムを付ける案が議論されたものの、その範囲で折り合わなかったとされました。11月20日に345.82ドルだった株価は統合期待で12月3日に424.76ドルまで上昇し、この日にその大半を返しました。ベアードは投資判断を中立へ引き下げ、目標株価を475ドルから375ドルに下げています。</p>
+
+<p style="font-size:16.5px;line-height:1.9">マイクロンは6.73%安の678.12ドル。バーンスタインが投資判断をアウトパフォームからマーケットパフォームへ引き下げ、12か月目標株価を1,300ドルから760ドルへ42%削りました。理由は四半期の数字ではなくサイクルです。DRAMとNANDの価格が6〜12か月以内にピークを付け、2028年に正常化するという見方で、輸出規制強化の後に中国のクラウド事業者が発注を減らし、スポット価格も2〜3か月軟調だという観察が根拠に添えられました。今年155%上昇した株価が好況をすでに織り込んでいるという判断もありました。</p>
+
+<p style="font-size:16.5px;line-height:1.9">エヌビディアは5.72%安の130.87ドル。数字ではなく書類の問題です。同社は10月25日に終わる四半期報告書（10-Q）を期限までに提出できないと12月4日に開示し、その理由として財務報告に係る内部統制の重大な不備を挙げました。提出期限は12月9日です。中国向け輸出をめぐる議会での追及と、東南アジア向けAI半導体の輸出規制強化が重なり、シティは目標株価を240ドルから190ドルへ、UBSとベアードもそれぞれ引き下げました。出来高は3億2,580万株と3か月平均を64%上回っています。</p>
+
+<h2>数字で見る一日</h2>
+
+<table style="border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px;">
+<thead>
+<tr style="background:#f1eee7;">
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;width:30%;">指標</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;width:32%;">終値・変化</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">ひとこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ナスダック総合</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">23,826.04 (-1.49%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">テスラとエヌビディアが下げを主導</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">半導体指数（SOX）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">8,992 (-3.96%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">9,000を割り込み</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ラッセル2000</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">2,725.26 (-1.72%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">小型株は大型株より大きく下落</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">VIX</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">23.26 (+7.34%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">変動性は20台で高止まり</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">米10年債利回り</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">5.00%（横ばい）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">5%台を維持</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">WTI原油</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">81.59ドル (-1.88%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">供給過剰観測で2日続落</td>
+</tr>
+</tbody>
+</table>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-08-2.png" alt="夕暮れの窓辺、机の上の電卓と書類の束 — 金利とバリュエーション" style="max-width:100%;height:auto"></p>
+
+<h2>指数の陰で、ハイテクは二分されていました</h2>
+
+<p style="font-size:16.5px;line-height:1.9">S&amp;P500の11業種で上昇したのはコミュニケーションサービスだけでした。一方で、マグニフィセント・セブンのうち5銘柄は上昇しています。メタが3.98%高の650.60ドル、マイクロソフトが1.90%高の458.57ドル、アップルが1.04%高の349.46ドル、アルファベットが0.90%高の287.75ドルでした。アルファベットはこの日が配当権利落ち日で、ドローン配送子会社ウィングがドアダッシュとの提携を来年さらに多くの都市へ広げるという発表もありました。資金はリスクから逃げたのではなく、持つリスクの種類を変えたのだと読んでいます。</p>
+
+<p style="font-size:16.5px;line-height:1.9">債券と商品は静かでした。米10年債は5.00%、2年債は4.80%、30年債は5.37%です。ドル指数は0.21%安の104.68、金（2月物）は3,784.80ドルでほぼ変わらず、WTIは1.88%安の81.59ドルでした。株が下げる日に安全資産が大きく買われなかったことは、この日の売りが恐怖ではなく個別材料の整理だったという見方に重みを与えます。</p>
+
+<h2>12月9日のFOMCと、5%の10年債</h2>
+
+<p style="font-size:16.5px;line-height:1.9">今週の本題は水曜日です。FRBは12月8日と9日の会合を開き、日本時間12月10日（木）午前4時に結果と経済見通し（ドットプロットを含む）を公表します。FF金利先物は25bpの利上げを99%織り込んでおり、3.75〜4.00%から4.00〜4.25%へ引き上げられます。利下げではなく利上げです。同じ週には11月CPIが現地10日、連邦政府の暫定予算の期限が11日、そして1,190億ドルの国債入札が予定されています。東京在住の投資家として、新NISAの積立を続ける立場では、この程度の一日の下落で毎月の買付計画を変える必要はないと考えています。ただし10年債が5%台にある間は、どんな良い話も割引率を通さなければならない、という前提は変わりません。</p>
+
+<h2>こんな日に見直す三つのこと</h2>
+
+<p style="font-size:16.5px;line-height:1.9">一つ目は<b>下げの種類</b>です。テスラのように一社の出来事による下げは、条件が再び動けば一、二日で戻り得ます。マイクロンのようにサイクルへの見方が変わった下げは、契約価格と次の決算で確かめる必要があります。エヌビディアのように開示と規制の問題は、書類が出るまで結論を出せません。</p>
+
+<p style="font-size:16.5px;line-height:1.9">二つ目は<b>同日に上昇した銘柄</b>です。この日、資金はAIインフラから、すでに現金を生んでいる企業へ移りました。リスクを避けたのではなく、リスクの種類を入れ替えた動きです。</p>
+
+<p style="font-size:16.5px;line-height:1.9">三つ目は<b>金利</b>です。10年債が5%台にある限り、どんな好材料も割引率を通過する必要があります。ドットプロットの後に10年債が5%を下回るか、そして半導体がそれと一緒に反発するかを見ます。</p>
+
+<h2>よくある質問</h2>
+
+<p style="font-size:16.5px;line-height:1.9"><b>テスラが10.36%下落した理由は何ですか。</b><br>
+12月7日、テスラとスペースXが企業価値などの条件で合意できず、事業統合の協議を終了するとSECに開示したためです。終値は368.12ドルで、11月20日の345.82ドルから12月3日に424.76ドルまで上げた上昇分の大半を返しました。</p>
+
+<p style="font-size:16.5px;line-height:1.9"><b>半導体が3.96%安なのに、ナスダックの下落が1.49%で済んだのはなぜですか。</b><br>
+メタ3.98%高、マイクロソフト1.90%高など、マグニフィセント・セブンの5銘柄が上昇したためです。下げはテスラ、エヌビディア、メモリ関連に集中し、指数全体には広がりませんでした。</p>
+
+<p style="font-size:15px;line-height:1.85;color:#5b564d">出典：2026年12月7日 米国通常取引の終値、テスラとスペースXのSEC提出書類（2026年12月7日付8-K）、エヌビディアのForm 12b-25開示、CNBC・バロンズ・マーケットウォッチ・モトリーフールの報道、バーンスタインのリサーチノート。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">関連記事<br>
+· <a href="https://jasonusmarketjp.blogspot.com/2026/12/12423764010-qopenai.html">【12/05】ナスダック2.37%安・半導体6.40%安 — エヌビディア10-Q遅延とOpenAI売上未達が重なった日</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"米国株 12/7 テスラ10.36%急落、半導体3.96%安 10年債5%台で分かれた三つの理由","datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@type":"Person","name":"Jason Kim"},"description":"12月7日の米国株はテスラ10.36%安、マイクロン6.73%安、エヌビディア5.72%安と理由は別々でした。ナスダック1.49%安、半導体3.96%安、米10年債5.00%。12月9日のFOMCは25bp利上げが99%織り込み済みです。"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"テスラが10.36%下落した理由は何ですか。","acceptedAnswer":{"@type":"Answer","text":"テスラとスペースXが企業価値などの条件で合意できず、事業統合の協議を終了するとSECに開示したためです。終値は368.12ドルでした。"}},{"@type":"Question","name":"半導体が3.96%安なのにナスダックの下落が1.49%で済んだのはなぜですか。","acceptedAnswer":{"@type":"Answer","text":"メタ3.98%高、マイクロソフト1.90%高などマグニフィセント・セブンの5銘柄が上昇したためです。下げはテスラ、エヌビディア、メモリ関連に集中しました。"}}]}
+</script>

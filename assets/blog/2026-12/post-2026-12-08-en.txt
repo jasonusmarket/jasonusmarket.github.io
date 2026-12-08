@@ -1,0 +1,117 @@
+<p style="font-size:17px;line-height:1.8">US stocks fell on Monday, December 7, 2026, and the damage was concentrated in single names rather than in the index. The Dow Jones lost 0.67% to 50,420.61, the S&amp;P 500 fell 1.02% to 7,222.54, and the Nasdaq Composite dropped 1.49% to 23,826.04. The Philadelphia Semiconductor Index (SOX) slid 3.96% to 8,992. (Source: December 7, 2026 US regular-session close.)</p>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-08-1.png" alt="Morning light on a wooden desk with an open notebook, a pen and black coffee — US market close, December 7, 2026" style="max-width:100%;height:auto"></p>
+
+<h2>One red day, three different reasons</h2>
+
+<p style="font-size:16.5px;line-height:1.85">Tesla fell 10.36% to $368.12 after a single paragraph in an 8-K filing ended its merger talks with SpaceX. The two companies said their special committees could not agree on terms, including valuation. Reuters and CNBC reporting put the premium discussed at 10% to 30% over Tesla's share price, and the two sides could not land inside that range. The stock had closed at $345.82 on November 20, climbed to $424.76 on December 3 on merger hopes, and gave most of that back on Monday. Baird cut Tesla to neutral and lowered its price target to $375 from $475, arguing that the Street will now return its attention to a capital-intensive core business.</p>
+
+<p style="font-size:16.5px;line-height:1.85">Micron fell 6.73% to $678.12 after Bernstein downgraded the stock to market perform from outperform and cut its 12-month price target to $760 from $1,300, a 42% reduction. The call was about the cycle, not the quarter. Bernstein expects DRAM and NAND prices to peak within 6 to 12 months and normalize in 2028, citing Chinese cloud providers trimming orders after tighter export controls and spot prices that have softened for two to three months. Micron had risen 155% this year, and the analyst argued the good cycle is already in the price.</p>
+
+<p style="font-size:16.5px;line-height:1.85">Nvidia fell 5.72% to $130.87, and the problem was paperwork rather than demand. The company said on December 4 that it could not file its quarterly report on Form 10-Q on time, disclosing material weaknesses in internal control over financial reporting. The filing is due December 9. Congressional scrutiny of its China ties and tighter export controls on AI chips to Southeast Asia added to the pressure, and Citigroup cut its target to $190 from $240, with UBS and Baird also trimming. Volume was 325.8 million shares, about 64% above its three-month average.</p>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-08-2.png" alt="Low dusk light on a desk with a calculator, a stack of papers and reading glasses — rates and valuation" style="max-width:100%;height:auto"></p>
+
+<h2>The day in numbers</h2>
+
+<table style="border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px;">
+<thead>
+<tr style="background:#f1eee7;">
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;width:26%;">Indicator</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;width:30%;">Close / change</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">One-line read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Dow Jones</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">50,420.61 (-0.67%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Lighter chip weight limited the loss</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">S&amp;P 500</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">7,222.54 (-1.02%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">10 of 11 sectors closed lower</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Nasdaq Composite</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">23,826.04 (-1.49%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Tesla and Nvidia dragged the index</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Semiconductors (SOX)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">8,992 (-3.96%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Broke below 9,000</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Russell 2000</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">2,725.26 (-1.72%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Small caps fell harder than large caps</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">VIX</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">23.26 (+7.34%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Volatility above 20 for a third session</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">US 10-year yield</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">5.00% (flat)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Held at the top of the range</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">WTI crude</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">$81.59 (-1.88%)</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">Second straight decline on oversupply talk</td>
+</tr>
+</tbody>
+</table>
+
+<h2>The index hid a split inside big tech</h2>
+
+<p style="font-size:16.5px;line-height:1.85">Only communication services closed higher among the 11 S&amp;P sectors. Yet five of the Magnificent Seven rose: Meta +3.98% to $650.60, Microsoft +1.90% to $458.57, Apple +1.04% to $349.46, Alphabet +0.90% to $287.75, and Amazon slightly higher. Alphabet traded ex-dividend on Monday and its Wing drone unit said it would expand its DoorDash partnership to more US cities next year. Money did not leave risk; it changed the kind of risk it was holding.</p>
+
+<p style="font-size:16.5px;line-height:1.85">Bonds and commodities were quiet. The 10-year yield was 5.00%, the 2-year 4.80% and the 30-year 5.37%. The dollar index slipped 0.21% to 104.68, February gold settled almost unchanged at $3,784.80 an ounce, and WTI fell 1.88% to $81.59 as returning Middle East supply outweighed tanker-attack worries. Safe assets not rallying while stocks fell is a clue that this was a repricing of specific stories rather than panic.</p>
+
+<h2>Wednesday's Fed, and a 5% ten-year</h2>
+
+<p style="font-size:16.5px;line-height:1.85">The week's main event is the Federal Reserve's December 8 and 9 meeting, with the decision and updated projections, including the dot plot, due at 2:00 p.m. ET on Wednesday, which is 4:00 a.m. KST on Thursday, December 10. Fed funds futures price a 25 basis point hike with 99% probability, which would lift the target range to 4.00% to 4.25% from 3.75% to 4.00%. This is a hike, not a cut, and some strategists see room for three increases through March. November CPI lands on December 10 local time, the government funding deadline is December 11, and $119 billion of note and bond auctions settle during the week.</p>
+
+<p style="font-size:16.5px;line-height:1.85">My reading is that nothing about this day said the AI buildout is over. What it said is that three expectations that had been priced in separately were tested at once: a merger premium, a memory upcycle, and the belief that a company's numbers can be verified on schedule. They were never the same story, and they should not be valued as if they were.</p>
+
+<h2>Three things I check again on a day like this</h2>
+
+<p style="font-size:16.5px;line-height:1.85">First, <b>the kind of decline</b>. A single-company event such as Tesla's can unwind in a session or two once terms change again. A change in the view of a cycle, as with Micron, needs contract prices and the next quarterly report to confirm. A disclosure and regulatory problem, as with Nvidia, cannot be settled until the document exists.</p>
+
+<p style="font-size:16.5px;line-height:1.85">Second, <b>what rose on the same day</b>. Cash moved from AI infrastructure toward companies already generating it. That is not risk avoidance; it is a swap in the type of risk being held.</p>
+
+<p style="font-size:16.5px;line-height:1.85">Third, <b>the yield</b>. While the 10-year sits at 5%, every good story still has to clear the discount rate. I want to see whether the 10-year moves below 5% after the dot plot, and whether semis rebound with it.</p>
+
+<h2>What to watch next</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. <b>Nvidia's 10-Q by December 9</b>, and whether the internal-control weakness leads to restatements.<br>
+2. <b>The dot plot at 4:00 a.m. KST on December 10</b>, and whether the 10-year falls back below 5%.<br>
+3. <b>US November CPI on December 10</b>, and whether Tesla revives merger talks.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">An index print of minus one percent explains almost nothing about Monday. I wrote down what fell and why before doing anything else. A record becomes material for the next decision; the mood of the day usually does not.</p>
+
+<h2>Questions readers ask</h2>
+
+<p style="font-size:16.5px;line-height:1.85"><b>Why did Tesla drop 10.36% on December 7?</b><br>
+Tesla and SpaceX told the SEC that talks on a business combination had ended because the two sides could not agree on terms, including valuation. The stock closed at $368.12, giving back most of a rally that had taken it from $345.82 on November 20 to $424.76 on December 3.</p>
+
+<p style="font-size:16.5px;line-height:1.85"><b>Why did the Nasdaq fall only 1.49% when semiconductors lost 3.96%?</b><br>
+Because five of the Magnificent Seven closed higher, including Meta at +3.98% and Microsoft at +1.90%. The damage was concentrated in Tesla, Nvidia and memory names rather than spread across the index.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">Sources: December 7, 2026 US regular-session close; Tesla and SpaceX SEC filings (Form 8-K, December 7, 2026); Nvidia Form 12b-25 disclosure; CNBC, Barron's, MarketWatch and Motley Fool reports; Bernstein research note. This is a personal investing journal, not investment advice or a recommendation to buy or sell any security.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">Related reading<br>
+· <a href="https://jasonusmarket.blogspot.com/2026/12/us-market-recap-nasdaq-falls-237-as.html">US Market Recap: Nasdaq Falls 2.37% as Nvidia Filing Delay and OpenAI Revenue Miss Collide</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"One Red Day, Three Reasons: Tesla Falls 10.36% as the 10-Year Holds at 5%","datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@type":"Person","name":"Jason Kim"},"description":"Tesla fell 10.36%, Micron 6.73% and Nvidia 5.72% on December 7, 2026 for three different reasons, while the Nasdaq fell 1.49% and the 10-year yield held at 5.00%."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did Tesla drop 10.36% on December 7?","acceptedAnswer":{"@type":"Answer","text":"Tesla and SpaceX told the SEC that merger talks had ended because the two sides could not agree on terms including valuation. The stock closed at $368.12."}},{"@type":"Question","name":"Why did the Nasdaq fall only 1.49% when semiconductors lost 3.96%?","acceptedAnswer":{"@type":"Answer","text":"Five of the Magnificent Seven closed higher, including Meta at +3.98% and Microsoft at +1.90%, so losses were concentrated in Tesla, Nvidia and memory names."}}]}
+</script>
