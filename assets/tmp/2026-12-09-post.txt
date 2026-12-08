@@ -1,0 +1,125 @@
+<p style="font-size:17px;line-height:1.8">12월 8일(화) 뉴욕증시는 이틀 연속 하락을 멈추고 반등했습니다. 다우존스는 0.63% 오른 50,738.80, S&amp;P 500은 0.48% 오른 7,257.08, 나스닥 종합은 0.84% 오른 24,026.10으로 마감했습니다. (출처: 2026년 12월 8일 미국 정규장 마감 데이터)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+반등을 끈 것은 소프트웨어와 보안이었습니다. 마이크로소프트 +4%, 크라우드스트라이크 +5%, 팔로알토 +3%, 팔란티어 +4%가 지수를 밀어 올렸고, 반도체는 엔비디아 -0.77%, 마이크론 -1.91%로 혼조였습니다. S&amp;P 500 안에서는 오른 종목보다 내린 종목이 조금 더 많았습니다. 지수는 올랐지만 오른 폭은 좁았고, 미 10년물은 5.01%로 제자리에 머문 채 하루 뒤 새벽 4시 FOMC를 기다리고 있습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/08 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>50,738.80</b> (+0.63%)<br>
+S&amp;P 500 <b>7,257.08</b> (+0.48%)<br>
+나스닥 종합 <b>24,026.10</b> (+0.84%)<br>
+미 10년물 <b>5.01%</b> (보합) · 2년물 <b>4.83%</b> (+4bp)<br>
+달러인덱스 <b>104.74</b> (+0.09%) · 원·달러 <b>1,320.2</b> (+5.8)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>소프트웨어·보안이 반등을 끌었습니다</b>. 마이크로소프트 +4%, 크라우드스트라이크 +5%, 팔로알토 +3%로 업종 안에서 매수가 몰렸습니다.<br>
+2. <b>반도체는 반등에서 소외</b>됐습니다. 엔비디아 -0.77%, 마이크론 -1.91%, 반도체 ETF(SMH) -0.10%였습니다.<br>
+3. <b>폭이 좁은 반등</b>이었습니다. S&amp;P 500 안에서 내린 종목이 조금 더 많았고, 10년물은 5.01%로 보합이었습니다.
+</p>
+</div>
+
+<!-- IMG C1: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 1장 — 나스닥 +0.84% 반등 표지) -->
+
+<!-- IMG C2: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 2장 — 반등을 끈 소프트웨어와 보안 종목) -->
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">무슨 일이 있었나 · 반등은 소프트웨어에서 시작됐습니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">월요일까지 이틀 동안 지수를 끌어내렸던 쪽은 반도체와 AI 인프라였습니다. 화요일에는 반대쪽에서 매수가 나왔습니다. 마이크로소프트가 4% 오르며 가장 크게 움직였고, 크라우드스트라이크 +5%, 팔로알토 네트웍스 +3%, 팔란티어 +4%가 뒤를 따랐습니다. 같은 날 테슬라는 1% 내렸습니다. 스페이스X 합병 협상 결렬 여파로 월요일 10.36% 빠진 뒤 연속 하락입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">문제는 반등의 폭입니다. 나스닥은 0.84% 올랐지만 S&amp;P 500 안에서는 내린 종목이 오른 종목보다 조금 더 많았습니다. 반도체는 엔비디아 -0.77%, 마이크론 -1.91%, 반도체 ETF(SMH) -0.10%로 반등에 동참하지 못했고, 장중에도 오르내림이 반복됐습니다. 소수 대형 소프트웨어 종목이 지수를 끌어올린 하루라고 읽는 편이 정확합니다.</p>
+
+<!-- IMG C3: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 3장 — 금리·달러·원화 반응과 FOMC 예고) -->
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">숫자로 본 하루</h2>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">12/08 마감 숫자</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">마감·등락</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">50,738.80 (+0.63%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">이틀 하락 뒤 가장 먼저 반등</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,257.08 (+0.48%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">7,200선 위로 다시 올라섰습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥 종합</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">24,026.10 (+0.84%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">소프트웨어가 낙폭을 되돌렸습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>반도체 ETF(SMH)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">422.91 (-0.10%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">반등에서 소외된 유일한 축</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">5.01% (보합)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5% 위에서 숨 고르기, 2년물은 +4bp</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원·달러</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,320.2 (+5.8)</td>
+<td style="padding:10px 4px;word-break:keep-all;">서울환시 종가, 달러는 104.74로 강세</td>
+</tr>
+</tbody>
+</table>
+
+<p style="font-size:16.5px;line-height:1.85">금리 쪽은 조용했습니다. 10년물은 5.01%로 보합이었고 2년물만 4.83%로 4bp 올랐습니다. 두 금리의 차이(10년-2년)는 18bp로, 장단기 역전 없이 완만한 우상향을 유지하고 있습니다. 달러인덱스는 104.74로 0.09% 올랐고, 원·달러 서울환시 종가는 1,320.2원으로 5.8원 올랐습니다. 구리는 파운드당 5.59달러로 2.16% 올랐고, 금은 3,783.60달러로 0.03% 내렸습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 반등은 '위험 선호가 돌아왔다'기보다 '가장 많이 빠졌던 업종에서 잠시 숨을 고른 날'에 가깝습니다. 반등의 재료가 금리 하락도, 유가 하락도 아니었고 특정 업종의 매수세였기 때문입니다. 10년물이 5% 위에 그대로 있는 한, 성장주 밸류에이션을 다시 계산하는 압력도 그대로 남습니다.</p>
+
+<!-- IMG C4: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지) -->
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">FOMC 하루 전, 제가 보는 세 가지</h2>
+
+<p style="font-size:16.5px;line-height:1.85">첫째, <b>결정보다 문장</b>입니다. 12월 10일 새벽 4시(한국시간)에 결과가 나오고, 시장은 25bp 인상을 99% 반영하며 기준금리 3.75~4.00%를 예상하고 있습니다. 이미 반영된 결정이라면 주가를 움직이는 것은 성명서와 점도표의 다음 경로입니다. 인상이 끝에 가까운지, 한 번 더 남겨 두는지를 문장에서 확인해야 합니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">둘째, <b>반등이 업종을 넘어 번지는지</b>입니다. 이날 오른 것은 소프트웨어와 보안이었고 반도체는 빠졌습니다. 같은 위험자산 안에서도 온도가 다르다는 뜻이라, 다음 거래일 S&amp;P 500 상승 종목 수가 늘어나는지를 보면 반등이 지수 착시인지 아닌지가 갈립니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">셋째, <b>10년물 5%대 체류</b>입니다. 5.01% 보합은 안정이 아니라 정체에 가깝습니다. 금리가 5% 위에 머무는 동안에는 실적이 좋아도 밸류에이션 상단이 막히기 때문에, 저는 지수 등락보다 금리와 소프트웨어 업종의 상대 강도를 함께 기록해 두려고 합니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 12/10 04:00 KST FOMC 결과 · 25bp 인상 단행 여부와 성명서·점도표의 다음 경로.<br>
+2. 반등의 폭 · S&amp;P 500 상승 종목 수가 늘어나는지, 소프트웨어에서 반도체로 매수가 번지는지.<br>
+3. 10년물 5%대 체류 · 금리가 5% 위에 있는 동안 성장주 밸류에이션이 버티는지.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">반등 첫날의 숫자는 늘 좋아 보입니다. 저는 오늘 지수보다 폭을, 폭보다 금리를 먼저 적어 두었습니다. 기록해 두면 내일의 반등이 진짜인지 가짜인지 판단할 재료가 생기지만, 오늘의 기분은 그 재료가 되지 않으니까요.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">참고: 2026년 12월 8일 미국 정규장 마감 데이터, 미 재무부 국채 수익률, 서울외환시장 종가. 이 글은 개인 투자 기록이며 특정 종목의 매수·매도를 권유하지 않습니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">함께 보면 좋은 글<br>
+· <a href="https://infj.tistory.com/272">[12/08 미국증시] 나스닥 -1.49%, 테슬라 -10.36% 급락 — 5% 금리 앞에서 갈린 세 가지 이유</a><br>
+· <a href="https://infj.tistory.com/263">[12/05 미국증시] 나스닥 -2.37%·반도체 -6.40% 급락 — 엔비디아 10-Q 지연과 오픈AI 매출 미달</a></p>
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 나스닥이 0.84% 올랐는데 왜 '폭이 좁은 반등'이라고 하나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. S&amp;P 500 안에서 내린 종목이 오른 종목보다 조금 더 많았고, 반도체 ETF(SMH)는 -0.10%로 반등에서 소외됐기 때문입니다. 소수 대형 소프트웨어 종목이 지수를 끌어올린 하루였습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 마이크로소프트가 4% 오른 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 이날은 개별 공시보다 업종 단위 매수가 눈에 띄었습니다. 마이크로소프트 +4%와 함께 크라우드스트라이크 +5%, 팔로알토 +3%, 팔란티어 +4%가 같이 올랐습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. FOMC에서 25bp 인상이 99% 반영됐는데 금리는 왜 안 올랐나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 이미 반영된 재료이기 때문입니다. 2년물만 4.83%로 4bp 올랐고 10년물은 5.01%로 보합이었습니다. 두 금리의 차이는 18bp로, 시장은 결정보다 이후 경로를 보고 있습니다.</p>
