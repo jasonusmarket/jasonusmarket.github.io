@@ -1,0 +1,80 @@
+<p style="font-size:17px;line-height:1.8">2026年12月8日の米国株式市場は、2日続落のあと反発して引けました。ダウは0.63%高の50,738.80、S&amp;P500は0.48%高の7,257.08、ナスダック総合は0.84%高の24,026.10です。（出所：2026年12月8日 米国通常取引の終値）ただし指数の上昇とは裏腹に、S&amp;P500の内部では下落銘柄がわずかに多く、幅の狭い反発でした。</p>
+
+<p style="text-align:center"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-09-1.png" alt="朝の光が差す木製の机、開いたノートとコーヒー — 2026年12月8日の米国市場" style="max-width:100%;height:auto"></p>
+
+<h2>反発を牽引したのはソフトウェアとセキュリティ</h2>
+
+<p style="font-size:16.5px;line-height:1.85">買いが入ったのはソフトウェア・セキュリティ関連でした。マイクロソフトが+4%、クラウドストライクが+5%、パランティアが+4%、パロアルトが+3%です。一方、半導体はエヌビディアが-0.77%、マイクロンが-1.91%、半導体ETF（SMH）が-0.10%と逆行しました。テスラはスペースXとの合併交渉決裂を受けた月曜の-10.36%に続き、この日も約1%下落しています。</p>
+
+<p style="font-size:16.5px;line-height:1.85">私が見ているのは指数の数字より中身です。前の2営業日は半導体とAIインフラが売られ、この日は同じテーマのソフトウェア側に買いが戻りました。大型ソフトウェア数銘柄が指数を押し上げた形で、半導体は参加していません。リスク選好が戻ったというより、最も下げたセクターが一息ついた一日と読んでいます。</p>
+
+<h2>数字で見る一日</h2>
+
+<table style="border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px;table-layout:fixed;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr style="background:#f1eee7;">
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">指標</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">終値・変化</th>
+<th style="border:1px solid #d9d3c7;padding:11px 12px;text-align:left;">一言メモ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ダウ</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">50,738.80（+0.63%）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">2日ぶりに反発</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">S&amp;P500</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">7,257.08（+0.48%）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">7,200台を回復</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ナスダック</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">24,026.10（+0.84%）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ソフトウェアがけん引</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">半導体ETF（SMH）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">422.91（-0.10%）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">反発から取り残される</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">米10年債</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">5.01%（横ばい）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">2年債は+4bpの4.83%</td>
+</tr>
+<tr>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ドル指数</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">104.74（+0.09%）</td>
+<td style="border:1px solid #e2ded6;padding:10px 12px;">ウォン・ドルは1,320.2</td>
+</tr>
+</tbody>
+</table>
+
+<h2>金利は動かず、FOMCを前に</h2>
+
+<p style="font-size:16.5px;line-height:1.85">債券市場は静かでした。米10年債利回りは5.01%で横ばい、2年債は4.83%へ4bp上昇し、10年と2年の差は18bpです。ドル指数は104.74へ小幅高、ソウル外国為替市場のウォン・ドルは1,320.2（5.8ウォン安）でした。銅は+2.16%の$5.59、金は-0.03%の$3,783.60です。</p>
+
+<p style="font-size:16.5px;line-height:1.85">次の焦点は東京時間12月10日04:00のFOMCです。市場は基準金利3.75〜4.00%からの25bp利上げを99%織り込んでいます。すでに価格に入った決定である以上、株式を動かすのは声明とドットチャート、つまり追加利上げが残るかどうかです。日本在住の投資家として新NISAの長期積立を続ける立場でも、金利が5%台に留まる間はイベント通過後の値動きを落ち着いて確認したいところです。</p>
+
+<h2>よくある質問</h2>
+
+<p style="font-size:16.5px;line-height:1.85"><b>指数が上昇したのに「幅の狭い反発」と呼ぶのはなぜですか。</b><br>
+S&amp;P500の内部で下落銘柄が上昇銘柄をわずかに上回り、半導体ETF（SMH）は-0.10%だったためです。マイクロソフト+4%、クラウドストライク+5%など大型ソフトウェア数銘柄が指数を押し上げました。</p>
+
+<p style="font-size:16.5px;line-height:1.85"><b>FOMCを翌日に控えて金利が動かなかったのはなぜですか。</b><br>
+25bpの利上げがすでに99%織り込まれているからです。米10年債は5.01%で横ばい、2年債は4.83%へ4bp上昇しました。市場は決定そのものより声明とドットチャートを見ています。</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">出所：2026年12月8日 米国通常取引の終値、米財務省の国債利回り、ソウル外国為替市場の終値。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">関連記事<br>
+· <a href="https://jasonusmarketjp.blogspot.com/2026/12/1270.html">米国株 12/7 テスラ10.36%急落、半導体3.96%安 10年債5%台で分かれた三つの理由</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"米国株 12/8 ナスダック+0.84%反発、ソフトウェア主導で半導体は取り残される","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"Jason Kim"},"description":"2026年12月8日の米国株は2日続落のあと反発。ナスダック+0.84%、S&P500+0.48%、ダウ+0.63%。ソフトウェアが牽引し半導体は混在、米10年債は5.01%で横ばいでした。"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"指数が上昇したのに幅の狭い反発と呼ぶのはなぜですか。","acceptedAnswer":{"@type":"Answer","text":"S&P500の内部で下落銘柄が上昇銘柄をわずかに上回り、半導体ETFは-0.10%でした。大型ソフトウェア数銘柄が指数を押し上げた形です。"}},{"@type":"Question","name":"FOMCを翌日に控えて金利が動かなかったのはなぜですか。","acceptedAnswer":{"@type":"Answer","text":"25bpの利上げが99%織り込まれており、10年債は5.01%で横ばい、2年債は4.83%へ4bp上昇しました。"}}]}
+</script>
