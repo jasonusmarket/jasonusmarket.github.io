@@ -1,0 +1,132 @@
+<p style="font-size:17px;line-height:1.8">12월 9일(수) 뉴욕증시는 연준의 금리 인상에도 3대 지수가 보합으로 마감했습니다. 다우존스는 0.01% 내린 50,735.17, S&amp;P 500은 0.01% 오른 7,258.07, 나스닥 종합은 0.16% 오른 24,063.38입니다. (출처: 2026년 12월 9일 미국 정규장 마감 데이터·연준 FOMC 성명서)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+연준은 기준금리를 4.00~4.25%로 25bp 올리고 2027년 말 점도표 중간값을 4.6%로 높였습니다. 발표 직후 지수는 밀렸지만 케빈 워시 의장 기자회견 뒤 낙폭을 만회해 지수는 제자리로 돌아왔습니다. 대신 속은 크게 갈렸습니다. 반도체지수(SOX)가 3.29% 오르며 마이크론 +11.11%, 엔비디아 +2.28%가 끌었고, 어도비 -5.66%, 세일즈포스 -4.70%, 테슬라 -4.30%는 반대로 갔습니다. 인상을 했는데 10년물은 4.92%로 9bp 내렸습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/09 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>50,735.17</b> (-0.01%, -3.63pt)<br>
+S&amp;P 500 <b>7,258.07</b> (+0.01%, +0.99pt)<br>
+나스닥 종합 <b>24,063.38</b> (+0.16%, +37.28pt)<br>
+필라델피아 반도체(SOX) <b>9,228.15</b> (+3.29%)<br>
+미 10년물 <b>4.92%</b> (-9bp) · 2년물 <b>4.78%</b> (-5bp)<br>
+원·달러 <b>1,319.90원</b> (12/9 서울 종가)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>지수는 보합, 속은 두 갈래</b>였습니다. 반도체지수 +3.29%와 소프트웨어 -4~5%가 같은 날 나왔습니다.<br>
+2. <b>마이크론 +11.11%</b>($739.08)는 실적이 아니라 달력이 만든 급등입니다. 12월 9일 CHIPS법 자사주 매입 제한이 만료됐습니다.<br>
+3. <b>금리를 올렸는데 10년물은 4.92%</b>로 9bp 내렸습니다. 2년물도 4.78%로 5bp 하락해 시장은 인상의 끝을 보고 있습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-10-1.png" alt="아침 햇살이 드는 나무 책상 위의 노트와 계산기 — 2026년 12월 9일 미국 증시 마감 정리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 9일 마감, 책상 위 기록</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/cards-us-2026-12-10-all.png" alt="카드뉴스 1장 — 금리 인상에도 10년물 4.92% 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/09 마감 카드뉴스 1</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">무슨 일이 있었나 · 매파적 결정, 보합 마감</h2>
+
+<p style="font-size:16.5px;line-height:1.85">12월 FOMC는 만장일치(12대 0)로 기준금리를 4.00~4.25%로 25bp 인상했습니다. 함께 나온 점도표의 2027년 말 중간값은 4.6%로, 9월의 4.1%에서 올라갔습니다. 최소 두 번의 추가 인상을 남겨 둔 셈입니다. 성명서가 나온 직후 3대 지수는 0.7~0.8% 밀렸습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">흐름이 바뀐 것은 케빈 워시 연준 의장의 기자회견 뒤였습니다. 그는 점도표를 직접 제출하지 않았고, 앞으로는 다른 방식(different practice)으로 소통하겠다는 뜻을 밝혔습니다. 시장은 이 발언을 다음 경로에 대한 불확실성이 줄어드는 신호로 받아들였고, 지수는 낙폭을 거의 모두 되돌렸습니다. 결과적으로 세 지수는 -0.01%에서 +0.16% 사이, 사실상 제자리에서 하루를 마쳤습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">표면은 0%, 속은 ±3% — 반도체와 소프트웨어가 갈렸습니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">지수 숫자만 보면 조용한 하루였지만, 그 안에서는 업종별로 10%포인트 넘는 격차가 났습니다. 반도체지수(SOX)는 3.29% 올랐고, 마이크론은 11.11% 오른 739.08달러로 마감했습니다. 엔비디아 +2.28%(132.82달러), 반도체 ETF(SMH) +3.04%(435.76달러)가 뒤를 따랐고, 장 마감 후 브로드컴도 1%대 강세를 보였습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">마이크론의 급등은 실적이 아니라 달력에서 나왔습니다. 12월 9일부로 CHIPS법에 걸려 있던 자사주 매입 제한이 만료되면서, 그동안 묶여 있던 매입 여력이 풀렸습니다. 같은 반도체 안에서도 실적 시즌이 아닌데 11%가 움직였다는 점은, 이날 상승이 업황 기대보다 수급 이벤트에 가깝다는 뜻입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">반대편에서는 소프트웨어가 무너졌습니다. 어도비가 5.66% 내렸고 시간외에서도 6.5% 넘게 밀렸습니다. 세일즈포스 -4.70%, 테슬라 -4.30%도 같은 방향이었습니다. 이날 10년물이 내렸다는 점을 감안하면, 소프트웨어 하락을 금리만으로 설명하기는 어렵습니다. 제가 보기엔 금리라는 공통 재료보다 개별 실적·수급 재료가 업종 안에서 따로 움직인 하루였습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">숫자로 본 하루</h2>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">12/09 마감 숫자</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">마감·등락</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">50,735.17 (-0.01%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">3.63pt 차이로 제자리, 결정 전후 변동만 컸습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,258.07 (+0.01%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">보합 마감, 업종 안에서 갈렸습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥 종합</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">24,063.38 (+0.16%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">반도체가 지수를 지탱했습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>반도체지수(SOX)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">9,228.15 (+3.29%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">마이크론 자사주 매입 제한 만료가 촉매</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">4.92% (-9bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">인상에도 장기물은 하락, 2년물은 4.78%</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원·달러</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,319.90원</td>
+<td style="padding:10px 4px;word-break:keep-all;">서울 종가 기준, 12/10 고시는 1,316.80원</td>
+</tr>
+</tbody>
+</table>
+
+<p style="font-size:16.5px;line-height:1.85">금리 쪽이 이날 가장 중요한 신호였습니다. 정책금리를 올렸는데 10년물은 4.92%로 9bp 내렸고 2년물도 4.78%로 5bp 하락했습니다. 두 금리의 차이는 14bp로 정상적인 우상향을 유지하고 있습니다. 인상은 했지만 시장은 그 인상이 사이클의 끝에 가깝다고 보고 있다는 뜻이고, 그래서 성장주 밸류에이션에 걸리던 압력도 이날만큼은 풀렸습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">원·달러는 서울환시 종가 1,319.90원으로 마감했고, 12월 10일 고시환율은 1,316.80원으로 3.1원 낮아졌습니다. 달러 강세가 진정되는 흐름이 이어지면 외국인 수급에는 우호적이지만, 하루치 숫자로 추세를 단정하지는 않으려고 합니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-10-2.png" alt="저녁 빛이 비치는 미니멀한 사무실 창가와 의자 — 금리 경로를 다시 적는 자리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">금리 경로를 다시 적는 자리</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">제가 보는 세 가지</h2>
+
+<p style="font-size:16.5px;line-height:1.85">첫째, <b>결정보다 회견이 시장을 움직였습니다</b>. 점도표는 매파적이었는데 지수가 제자리로 돌아온 이유는 워시 의장의 소통 방식 발언이었습니다. 앞으로 연준 발언의 무게가 문서보다 회견 쪽으로 옮겨간다면, 저는 성명서 문장보다 회견의 표현을 먼저 기록해 두려고 합니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">둘째, <b>11% 급등은 수급 이벤트로 읽어야 합니다</b>. 마이크론 상승의 방아쇠가 자사주 매입 제한 만료였다면, 이 재료는 한 번 쓰이고 마는 성격입니다. 업황이 좋아져서 올랐는지, 매입 여력이 풀려서 올랐는지는 다음 실적에서 갈립니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">셋째, <b>10년물 4.92%가 유지되는지</b>입니다. 인상에도 금리가 내렸다는 사실은 시장이 인상의 끝을 본 결과인데, 이 해석이 틀리면 가장 먼저 되돌아오는 것이 장기금리입니다. 저는 지수보다 이 숫자를 먼저 확인할 생각입니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 10년물 4.92% 유지 여부 · 4.9% 아래로 내려가면 성장주에 우호적, 다시 5%를 넘으면 해석이 틀린 것입니다.<br>
+2. 마이크론 자사주 매입 실제 시행 · 11.11% 급등이 업황이 아니라 수급이었는지 다음 실적에서 확인합니다.<br>
+3. 소프트웨어 낙폭 진정 여부 · 어도비 -5.66%, 세일즈포스 -4.70%가 하루로 끝나는지 봅니다.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">금리를 올린 날 금리가 내렸다는 사실은 처음 보면 앞뒤가 맞지 않습니다. 그래서 저는 이날 지수보다 10년물과 업종 격차를 먼저 적어 두었습니다. 기록해 두면 이 해석이 맞았는지 다음 주에 스스로 채점할 수 있지만, 기억에만 두면 늘 그날의 결론이 옳았던 것으로 남기 때문입니다.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">참고: 2026년 12월 9일 미국 정규장 마감 데이터, 연준 FOMC 성명서·점도표, 서울외환시장 종가. 이 글은 개인 투자 기록이며 특정 종목의 매수·매도를 권유하지 않습니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">함께 보면 좋은 글<br>
+· <a href="https://infj.tistory.com/284">[12/10 FOMC] 기준금리 4.00~4.25% 만장일치 인상, 점도표는 2027년 두 번 더</a><br>
+· <a href="https://infj.tistory.com/278">[12/09 미국증시] 나스닥 +0.84% 반등, 소프트웨어가 끌고 반도체는 혼조</a></p>
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 기준금리를 올렸는데 10년물 금리는 왜 내렸나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 인상이 이미 시장에 반영돼 있었기 때문입니다. 이날 10년물은 4.92%로 9bp, 2년물은 4.78%로 5bp 내렸습니다. 시장은 25bp 인상 자체보다 인상 사이클의 끝이 가까워졌다는 쪽에 무게를 실었습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 마이크론이 11% 넘게 오른 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 12월 9일 CHIPS법상 자사주 매입 제한이 만료된 것이 직접적인 촉매였습니다. 마이크론은 11.11% 오른 739.08달러에 마감했고, 같은 날 반도체지수(SOX)는 3.29% 올랐습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 지수는 보합인데 왜 반도체는 오르고 소프트웨어는 내렸나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 업종 안의 재료가 서로 달랐기 때문입니다. 마이크론 +11.11%, 엔비디아 +2.28%로 반도체가 오른 반면 어도비 -5.66%, 세일즈포스 -4.70%, 테슬라 -4.30%는 내렸습니다. 지수 등락률 0.16% 안에 10%포인트 넘는 격차가 숨어 있었습니다.</p>
