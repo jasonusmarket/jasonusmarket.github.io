@@ -1,0 +1,71 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;color:#1a1a1a;">
+
+<p><b>2026年12月10日の米国市場（ET16:00終値）は、米10年債利回りが4.93%と前日比1bp上昇しただけで、ナスダック総合は3.03%安の23,334.34、S&amp;P500は2.91%安の7,046.57、ダウは3.13%安（1,586.58ポイント安）の49,148.59で引けました。11月CPIは予想通り。売られたのは債券ではなく、AIの資金調達でした。</b>（出典：2026年12月10日 米国通常取引の終値）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-11-1.png" alt="冬の朝の光が差す木製の机とノート、毎朝の相場メモを書く場所" style="max-width:100%;height:auto;" /></p>
+
+<h2>金利は動かず、株だけが動いた</h2>
+
+<p>今週ここまで、下落の理由として最もよく挙がった数字は10年債利回りでした。12月10日はそれでは説明できません。利回りは4.92%から4.93%へ、1bp上がっただけです。1bpは実務上「動いていない」に近い水準です。債券市場は静かで、騒がしかったのは株式市場だけでした。</p>
+
+<p>しかも下げは指数の中の一箇所に偏ったものではありません。ダウ3.13%安、S&amp;P500 2.91%安、ナスダック3.03%安と、構成の異なる3指数がほぼ同じ幅で下げました。これは特定セクターの話ではなく、今年最も大きく膨らんだ部分の重みが指数全体を引いた形です。</p>
+
+<h2>CPIは予想通り、それでも売られた理由</h2>
+
+<p>11月の消費者物価は前月比-0.1%、前年比3.7%、コアは前月比+0.2%、前年比2.9%で、いずれも市場予想の範囲内でした。驚きはありません。問題は順番です。前日9日のFOMCでFRBは政策金利を25bp引き上げて4.00〜4.25%とし、2027年に2回の追加利上げの可能性を示唆しました。その翌日に確認した3.7%と2.9%は、目標2%との距離が縮んでいないという確認になります。</p>
+
+<p>予想に一致した指標は安心材料であって、上昇材料ではありません。市場は「悪くない」に値を付けず、最も多くの資金を必要とする側の評価を引き下げました。</p>
+
+<h2>変わった変数は「AIの資金調達コスト」</h2>
+
+<p>フィラデルフィア半導体指数は4.69%安の8,794.95、半導体ETFのSMHは5.11%安でした。エヌビディアは5.46%安の125.57ドル、AMDは6.94%安、マイクロンは3.97%安です。データセンター向けの電力・冷却を手がけるバーティブは7.87%安、アルファベットは3.75%安、パランティアは4.00%安、サービスナウは4.80%安でした。</p>
+
+<p>これまでAI関連株を押し上げた問いは「どれだけ多く建てるか」でした。12月10日に市場が投げた問いは「その資金をどこから、どの金利で調達するか」です。政策金利が4.00〜4.25%の環境では、調達コストはそのまま将来利益の割引率になります。設備投資が大きい企業ほど評価は敏感になります。</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-11-2.png" alt="夜明けの雨に濡れた窓越しの静かな街並み、3%下落の翌朝" style="max-width:100%;height:auto;" /></p>
+
+<h2>数字を1つの表に</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+  <thead>
+    <tr style="background:#f4efe4;">
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">指標</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">終値・変化</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">一行の解釈</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ダウ</td><td style="border:1px solid #ddd;padding:8px;">49,148.59（-3.13%）</td><td style="border:1px solid #ddd;padding:8px;">11月5日以降で最大の下げ</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P500</td><td style="border:1px solid #ddd;padding:8px;">7,046.57（-2.91%）</td><td style="border:1px solid #ddd;padding:8px;">7,100割れ</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ナスダック</td><td style="border:1px solid #ddd;padding:8px;">23,334.34（-3.03%）</td><td style="border:1px solid #ddd;padding:8px;">3指数で最も大きい下げ</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">半導体指数</td><td style="border:1px solid #ddd;padding:8px;">8,794.95（-4.69%）</td><td style="border:1px solid #ddd;padding:8px;">指数の約2倍の下げ</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">VIX</td><td style="border:1px solid #ddd;padding:8px;">26台へ上昇</td><td style="border:1px solid #ddd;padding:8px;">変動性が一段上へ</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.93%（+1bp）</td><td style="border:1px solid #ddd;padding:8px;">実質は横ばい</td></tr>
+  </tbody>
+</table>
+
+<h2>次に確認すること</h2>
+
+<p><b>1つ目は10年債が4.93%付近でとどまるか。</b>再び上昇すれば今回は金利の話になり、見方は変わります。</p>
+
+<p><b>2つ目は半導体が8,794から反発するか。</b>反発ならセクター内の再計算で終わり、続落なら指数全体へ広がる可能性があります。</p>
+
+<p><b>3つ目は次の物価指標の方向。</b>政策金利4.00〜4.25%のもとでは、コア物価が2%へ近づく速さが金利経路を決めます。新NISAで米国株を積み立てる立場でも、この3点は毎回同じ順番で見ています。</p>
+
+<h2>よくある質問</h2>
+
+<p><b>金利が動いていないのにナスダックが3%下がったのはなぜですか。</b><br/>12月10日の米10年債は1bpしか動いていません。売りは資金調達に依存するAI・半導体に集中し、エヌビディアは5.46%安、バーティブは7.87%安でした。</p>
+
+<p><b>CPIが予想通りなのに株が下がったのはなぜですか。</b><br/>前日9日のFOMCで25bpの利上げ（4.00〜4.25%）と2027年の追加2回が示されました。前年比3.7%、コア2.9%は目標2%との距離が縮んでいない確認として読まれました。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">データ：2026年12月10日 米国通常取引終値（ET16:00）、米労働統計局11月CPI、2026年12月9日 FOMC声明。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連記事：<a href="https://jasonusmarketjp.blogspot.com/2026/12/129-104921111.html">米国株 12/9 利上げの日に10年債は4.92%へ低下</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"米国株 12/10 10年債は4.93%で横ばい、ナスダック-3.03% AI資金調達が売られた","datePublished":"2026-12-11T08:15:00+09:00","dateModified":"2026-12-11T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"12月10日の米国市場は10年債が4.93%（+1bp）と横ばいの中、ナスダックが3.03%下落しました。11月CPIは予想通りで、売られたのはAI関連の資金調達コストでした。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"金利が動いていないのにナスダックが3%下がったのはなぜですか。","acceptedAnswer":{"@type":"Answer","text":"12月10日の米10年債は1bpしか動いていません。売りは資金調達に依存するAI・半導体に集中し、エヌビディアは5.46%安、バーティブは7.87%安でした。"}},{"@type":"Question","name":"CPIが予想通りなのに株が下がったのはなぜですか。","acceptedAnswer":{"@type":"Answer","text":"前日9日のFOMCで25bpの利上げと2027年の追加2回が示されました。前年比3.7%、コア2.9%は目標2%との距離が縮んでいない確認として読まれました。"}}]}
+</script>
+</div>
