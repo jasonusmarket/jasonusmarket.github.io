@@ -28,9 +28,9 @@ VIX <b>26선 돌파</b> · 미 10년물 <b>4.93%</b> (+1bp)<br>
 </p>
 </div>
 
-<!-- IMG C1: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 1장 — 나스닥 -3.03%, 금리는 제자리 표지) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-11-1.png" alt="카드뉴스 1장 — 나스닥 -3.03%, 금리는 제자리 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/10 마감 카드뉴스 1</figcaption></figure>
 
-<!-- IMG C2: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 2장 — 지수와 금리 숫자 정리) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-11-2.png" alt="카드뉴스 2장 — 지수와 금리 숫자 정리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/10 마감 카드뉴스 2</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">금리는 제자리였는데 주식만 3% 빠졌습니다</h2>
 
@@ -89,7 +89,7 @@ VIX <b>26선 돌파</b> · 미 10년물 <b>4.93%</b> (+1bp)<br>
 
 <p style="font-size:16.5px;line-height:1.85">여기에 원·달러 환율도 조용히 올랐습니다. 12월 10일 15시 30분 기준 1,321.2원으로 전일보다 1.3원 올랐습니다. 원화 약세와 높은 미국 금리가 같이 가는 구간에서는, 국내 투자자 입장의 달러 표시 자산 가격이 환율만큼 더 흔들립니다. 지수의 등락률과 내 계좌의 등락률이 같지 않은 이유입니다.</p>
 
-<!-- IMG C3: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 3장 — CPI는 예상에 부합, AI·반도체 낙폭) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-11-3.png" alt="카드뉴스 3장 — CPI는 예상에 부합, AI·반도체 낙폭" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/10 마감 카드뉴스 3</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">AI 자금조달이라는 새 변수</h2>
 
@@ -99,7 +99,7 @@ VIX <b>26선 돌파</b> · 미 10년물 <b>4.93%</b> (+1bp)<br>
 
 <p style="font-size:16.5px;line-height:1.85">제가 보기엔 이번 하락은 'AI가 끝났다'는 신호가 아니라 'AI에 들어가는 돈의 가격이 올랐다'는 신호입니다. 둘은 대응이 전혀 다릅니다. 전자라면 업종을 통째로 다시 봐야 하고, 후자라면 같은 업종 안에서도 현금을 스스로 벌어 투자하는 쪽과 빌려서 투자하는 쪽을 구분해서 봐야 합니다.</p>
 
-<!-- IMG C4: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-11-4.png" alt="카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/10 마감 카드뉴스 4</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">이런 날 제가 다시 보는 세 가지</h2>
 
@@ -109,11 +109,11 @@ VIX <b>26선 돌파</b> · 미 10년물 <b>4.93%</b> (+1bp)<br>
 
 <p style="font-size:16.5px;line-height:1.85">셋째, <b>다음 거래일의 채권과 반도체를 함께 봅니다</b>. 주식이 3% 빠진 다음 날 10년물이 같이 오르면 금리 문제로 번진 것이고, 금리가 다시 잠잠해지는데 반도체만 약하면 업종 안의 재계산이 이어지는 것입니다. 같은 하락이라도 다음 날 어디서 이어지는지가 성격을 알려줍니다.</p>
 
-<!-- IMG P1: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 겨울 아침 빛이 드는 나무 책상 위의 노트와 펜 — 2026년 12월 10일 미국 증시 마감 정리) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-11-1.png" alt="겨울 아침 빛이 드는 나무 책상 위의 노트와 펜 — 2026년 12월 10일 미국 증시 마감 정리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 10일 마감, 책상 위 기록</figcaption></figure>
 
 <p style="font-size:16.5px;line-height:1.85">지수가 하루에 3%씩 빠지면 화면의 빨간 숫자가 먼저 눈에 들어옵니다. 저는 그 숫자보다, 그 숫자가 어디서 시작됐는지를 먼저 적어 두려고 합니다. 금리가 조용한 날의 급락은 대개 지수 전체의 문제가 아니라 가장 멀리 달려온 쪽의 문제입니다.</p>
 
-<!-- IMG P2: 사진 업로드 후 --image-urls 로 src를 채웁니다 (alt: 비에 젖은 창밖으로 보이는 새벽 도시 — 금리와 밸류에이션을 다시 계산하는 아침) -->
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-11-2.png" alt="비에 젖은 창밖으로 보이는 새벽 도시 — 금리와 밸류에이션을 다시 계산하는 아침" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">금리와 밸류에이션을 다시 계산하는 아침</figcaption></figure>
 
 <h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
 
