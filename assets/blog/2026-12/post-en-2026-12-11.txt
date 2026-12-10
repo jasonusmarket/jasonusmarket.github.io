@@ -1,0 +1,71 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 10, 2026, the US 10-year Treasury yield closed at 4.93%, up just one basis point. The Nasdaq Composite still fell 3.03% to 23,334.34, the S&amp;P 500 dropped 2.91% to 7,046.57, and the Dow Jones lost 3.13% (1,586.58 points), its largest one-day decline since November 5. November CPI matched forecasts. What sold off was not the bond market. It was AI financing.</b> (Source: US regular session close, 4:00 p.m. ET, December 10, 2026.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-11-1.png" alt="Winter morning light on a wooden desk with a notebook and pen, where the daily market note is written" style="max-width:100%;height:auto;" /></p>
+
+<h2>Rates stood still. Stocks did not.</h2>
+
+<p>For most of this week the number cited as the reason for weakness was the 10-year yield. On December 10 that explanation did not fit. The 10-year moved from 4.92% to 4.93%. One basis point is, for practical purposes, no move at all. The bond market was quiet; only the equity market was loud.</p>
+
+<p>The decline was also broad inside the index rather than concentrated in one corner. The Dow fell 3.13%, the S&amp;P 500 2.91%, and the Nasdaq 3.03%. When three indices of different composition fall by nearly the same amount, the weight that dragged them is the part of the market that has grown largest this year, not a single sector story.</p>
+
+<h2>CPI came in line. That was not enough.</h2>
+
+<p>November consumer prices came in at -0.1% month over month and 3.7% year over year, with core CPI at +0.2% month over month and 2.9% year over year. Nothing in the release surprised the market. The problem was the calendar: a day earlier the Federal Reserve raised its policy rate by 25 basis points to 4.00-4.25% and signaled two more hikes in 2027. Against a 2% target, 3.7% and 2.9% read as confirmation that the distance has not closed.</p>
+
+<p>A reading that matches expectations is relief, not fuel. Investors did not pay up for "less bad"; they marked down the part of the market that needs the most capital at the highest price.</p>
+
+<h2>The variable that changed: the cost of AI funding</h2>
+
+<p>The Philadelphia Semiconductor Index fell 4.69% to 8,794.95, and the semiconductor ETF SMH lost 5.11%. Nvidia dropped 5.46% to $125.57, AMD 6.94%, Micron 3.97%. Vertiv, which supplies power and cooling for data centers, fell 7.87%. Alphabet lost 3.75%, Palantir 4.00% and ServiceNow 4.80%.</p>
+
+<p>Until now the question driving AI shares was how much capacity would be built. On December 10 the question was where that money comes from, and at what rate. With the policy rate at 4.00-4.25%, financing cost is the discount rate on future earnings. The heavier the capital spending, the more sensitive the valuation. That is a different problem from "AI is over," and it calls for a different response: separating companies that fund investment from cash flow from those that fund it with debt.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-11-2.png" alt="Rain-specked window at dawn over a muted city, the morning after a three percent decline" style="max-width:100%;height:auto;" /></p>
+
+<h2>The numbers, one table</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+  <thead>
+    <tr style="background:#f4efe4;">
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">Indicator</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">Close / change</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">One-line read</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dow Jones</td><td style="border:1px solid #ddd;padding:8px;">49,148.59 (-3.13%)</td><td style="border:1px solid #ddd;padding:8px;">Largest drop since Nov 5</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P 500</td><td style="border:1px solid #ddd;padding:8px;">7,046.57 (-2.91%)</td><td style="border:1px solid #ddd;padding:8px;">Below the 7,100 line</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nasdaq Composite</td><td style="border:1px solid #ddd;padding:8px;">23,334.34 (-3.03%)</td><td style="border:1px solid #ddd;padding:8px;">Steepest of the three</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Philadelphia Semis</td><td style="border:1px solid #ddd;padding:8px;">8,794.95 (-4.69%)</td><td style="border:1px solid #ddd;padding:8px;">Nearly double the index move</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">VIX</td><td style="border:1px solid #ddd;padding:8px;">Above 26</td><td style="border:1px solid #ddd;padding:8px;">Volatility up another notch</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.93% (+1bp)</td><td style="border:1px solid #ddd;padding:8px;">Unchanged in substance</td></tr>
+  </tbody>
+</table>
+
+<h2>What I check next</h2>
+
+<p><b>First, whether the 10-year holds near 4.93%.</b> If yields rise again, this becomes a rate story after all and the playbook changes.</p>
+
+<p><b>Second, whether semiconductors bounce from 8,794.</b> A rebound keeps this as a repricing inside one sector; a further slide suggests it spreads to the index.</p>
+
+<p><b>Third, the direction of the next inflation print.</b> With the policy rate at 4.00-4.25%, the speed at which core inflation approaches 2% is what sets the rate path.</p>
+
+<h2>FAQ</h2>
+
+<p><b>Why did the Nasdaq fall 3% if yields did not move?</b><br/>The 10-year rose only one basis point on December 10, so the trigger was not rates. Selling was concentrated in AI and semiconductor names that depend on financing, with Nvidia down 5.46% and Vertiv down 7.87%.</p>
+
+<p><b>Why did stocks fall when CPI matched expectations?</b><br/>The Fed had raised rates 25bp to 4.00-4.25% the previous day and signaled two more hikes in 2027. Headline CPI at 3.7% and core at 2.9% confirmed the distance from the 2% target rather than closing it.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 10, 2026; BLS November CPI; Federal Reserve FOMC statement December 9, 2026. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/fed-hikes-yields-fall-s-500-flat-at.html">Fed Hikes, Yields Fall: S&amp;P 500 Flat at 7,258.07</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Yields Stood Still at 4.93 Percent, the Nasdaq Fell 3.03 Percent: What Sold Off Was AI Financing","datePublished":"2026-12-11T08:15:00+09:00","dateModified":"2026-12-11T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"The 10-year yield closed at 4.93 percent, up one basis point, while the Nasdaq fell 3.03 percent on December 10. November CPI matched forecasts; AI financing costs drove the selling.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did the Nasdaq fall 3 percent if yields did not move?","acceptedAnswer":{"@type":"Answer","text":"The 10-year rose only one basis point on December 10, so the trigger was not rates. Selling was concentrated in AI and semiconductor names that depend on financing, with Nvidia down 5.46 percent and Vertiv down 7.87 percent."}},{"@type":"Question","name":"Why did stocks fall when CPI matched expectations?","acceptedAnswer":{"@type":"Answer","text":"The Fed raised rates 25bp to 4.00-4.25 percent the previous day and signaled two more hikes in 2027. Headline CPI at 3.7 percent and core at 2.9 percent confirmed the distance from the 2 percent target."}}]}
+</script>
+</div>
