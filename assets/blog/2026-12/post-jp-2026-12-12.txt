@@ -1,0 +1,71 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Hiragino Sans',sans-serif;line-height:1.8;color:#1a1a1a;">
+
+<p><b>2026年12月11日の米国市場（ET16:00終値）は、指数が真っ二つに分かれました。ダウは0.31%安の48,993.88、S&amp;P500は0.28%高の7,066.17、ナスダック総合は1.09%高の23,587.96です。フィラデルフィア半導体指数は4.24%高の9,167.83で、構成30銘柄がすべて上昇しました。市場を分けたのは金利ではなく原油で、WTIは6.06%安の76.95ドル、エネルギーセクターは4.9%下落しました。</b>（出典：2026年12月11日 米国通常取引の終値）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-12-1.png" alt="冬の朝の光が差す木製の机、開いたノートとペン、ブラックコーヒー" style="max-width:100%;height:auto;" /></p>
+
+<h2>半導体は前日の下落を一日で取り戻した</h2>
+
+<p>フィラデルフィア半導体指数は4.24%高の9,167.83で引け、30銘柄すべてが上昇しました。ブロードコムがAI売上高ガイダンスを引き上げて8.72%高、マイクロンが車載向けLPDDR6のサンプル出荷を発表して6.62%高、ASMLが5.30%高、アプライドマテリアルズ4.37%高、AMD3.15%高、インテル2.57%高、テキサス・インスツルメンツ2.25%高でした。</p>
+
+<p>前日の半導体4.69%安を招いたのは需要ではなく資金調達でした。エヌビディアが出資するNscaleが、アンソロピック向け計算資源を供給する予定だったウェストバージニア州のデータセンター建設を一時停止すると発表し、11月から続く「AIの建設費を誰がどの金利で調達するのか」という懸念が再燃しました。その翌日に同じセクターが4%以上戻したことになります。</p>
+
+<h2>ダウを押し下げたのは原油だった</h2>
+
+<p>この日いちばん大きく動いた価格は株ではなく原油でした。WTIは6.06%安の76.95ドル、ブレントは6%前後安の84.77ドルで引けました。米下院がイランとの交戦終結を求める決議を可決し、イスラエルの首相が交代したことで、3月から原油に乗っていた地政学プレミアムが剥がれました。</p>
+
+<p>原油安は買う側にはコスト減、売る側には減収です。エネルギーセクターは4.9%安と11セクターで最も弱く、エクソンモービル5.3%安、シェブロン5.6%安が指数を押し下げました。一方でユナイテッド航空は10.81%高でした。S&amp;P500の銀行指数は0.8%安で、8月中旬の高値から20.6%下回り弱気相場入りが確認されています。</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-12-2.png" alt="冬の夕方、窓辺に置かれたノートと電卓、静かな光" style="max-width:100%;height:auto;" /></p>
+
+<h2>金利は下がったが、FRBはむしろタカ派だった</h2>
+
+<p>債券は全体的に買われ、2年債利回りは4bp低下の4.74%、10年債は5bp低下の4.88%、30年債は4bp低下の5.26%となりました。原油6%安は期待インフレを直接押し下げる材料で、債券はそれに反応しています。</p>
+
+<p>一方でFRB関係者の発言は逆方向でした。ウォラー理事は2027年に2〜3回の追加利上げという見通しを「非常にタカ派的なシグナル」であり「自分が見たかったもの」と述べ、クック理事も「2〜3回の追加利上げが必要」と語りました。グールズビー・シカゴ連銀総裁はサービス価格の上昇を「境界線まで来ている」と表現しています。この発言を受けて終盤に上げ幅を縮め、週間ではS&amp;P500が3.2%、ナスダックが2.5%、ダウが3.5%下落しました。VIXは23.25（11.36%安）です。</p>
+
+<h2>数字を1つの表に</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+  <thead>
+    <tr style="background:#f4efe4;">
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">指標</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">終値・変化</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">一行の解釈</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ダウ</td><td style="border:1px solid #ddd;padding:8px;">48,993.88（-0.31%）</td><td style="border:1px solid #ddd;padding:8px;">エネルギーが足を引っ張る</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P500</td><td style="border:1px solid #ddd;padding:8px;">7,066.17（+0.28%）</td><td style="border:1px solid #ddd;padding:8px;">技術セクター+1.2%が相殺</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ナスダック</td><td style="border:1px solid #ddd;padding:8px;">23,587.96（+1.09%）</td><td style="border:1px solid #ddd;padding:8px;">前日-3.03%の3分の1を戻す</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">半導体指数</td><td style="border:1px solid #ddd;padding:8px;">9,167.83（+4.24%）</td><td style="border:1px solid #ddd;padding:8px;">30銘柄すべて上昇</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.88%（-5bp）</td><td style="border:1px solid #ddd;padding:8px;">原油安が期待インフレを低下</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">WTI原油</td><td style="border:1px solid #ddd;padding:8px;">76.95ドル（-6.06%）</td><td style="border:1px solid #ddd;padding:8px;">地政学プレミアムが剥落</td></tr>
+  </tbody>
+</table>
+
+<h2>次に確認すること</h2>
+
+<p><b>第一に、WTIが76ドル台を維持するか。</b> 緩和が続けば、指数が保たれてもエネルギーはもう一段下げる可能性があります。</p>
+
+<p><b>第二に、半導体指数が9,167を守るか。</b> 守れば前日の下落は資金調達リスクの再評価で終わり、崩れればセクター全体の下方修正になります。</p>
+
+<p><b>第三に、FRBが2027年の利上げ回数をどう語るか。</b> 10年債が4.88%まで下げたのは原油のためで、FRBが緩んだからではありません。</p>
+
+<h2>よくある質問</h2>
+
+<p><b>原油が6%安なのに、なぜS&amp;P500は上昇したのですか？</b><br/>エネルギーが4.9%下げてダウを0.31%押し下げた一方、技術セクターが1.2%高、半導体指数が4.24%高となり、S&amp;P500は0.28%高の7,066.17で引けました。</p>
+
+<p><b>半導体はなぜ一日で4%以上戻したのですか？</b><br/>ブロードコムが8.72%高、マイクロンが6.62%高となり、構成30銘柄がすべて上昇しました。前日の4.69%安をほぼ取り戻した形です。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">データ：2026年12月11日 米国通常取引の終値（ET16:00）、CME・ICE原油決済価格、米財務省利回り曲線。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連：<a href="https://jasonusmarketjp.blogspot.com/2026/12/1210-10493-303-ai.html">米国株 12/10 10年債は4.93%で横ばい、ナスダック-3.03%</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"米国株 12/11 半導体は+4.24%の反発、ダウは-0.31% 原油6%安が分けた二つの市場","datePublished":"2026-12-12T08:15:00+09:00","dateModified":"2026-12-12T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"2026年12月11日の米国市場は半導体指数が4.24%上昇する一方、原油6%安でエネルギーが4.9%下げダウは0.31%安。10年債は4.88%へ5bp低下しました。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"原油が6%安なのに、なぜS&P500は上昇したのですか？","acceptedAnswer":{"@type":"Answer","text":"エネルギーが4.9%下げてダウを0.31%押し下げた一方、技術セクターが1.2%高、半導体指数が4.24%高となり、S&P500は0.28%高の7,066.17で引けました。"}},{"@type":"Question","name":"半導体はなぜ一日で4%以上戻したのですか？","acceptedAnswer":{"@type":"Answer","text":"ブロードコムが8.72%高、マイクロンが6.62%高となり、構成30銘柄がすべて上昇しました。前日の4.69%安をほぼ取り戻した形です。"}}]}
+</script>
+</div>
