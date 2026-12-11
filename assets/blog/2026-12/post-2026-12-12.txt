@@ -1,0 +1,146 @@
+<p style="font-size:17px;line-height:1.8">12월 11일(금) 뉴욕증시는 지수가 갈렸습니다. 다우존스는 0.31% 내린 48,993.88, S&amp;P 500은 0.28% 오른 7,066.17, 나스닥 종합은 1.09% 오른 23,587.96으로 마감했습니다. 필라델피아 반도체지수는 4.24% 오른 9,167.83이었습니다. (출처: 2026년 12월 11일 미국 정규장 마감 데이터, ET 16:00)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+전날 3% 빠졌던 반도체가 하루 만에 4.24% 올랐고, 다우는 0.31% 내렸습니다. 제가 보기엔 이날 지수를 갈라놓은 것은 금리도 경기도 아니라 유가였습니다. 국제유가가 6% 빠지면서 에너지 업종이 4.9% 밀려 다우를 눌렀고, 같은 날 반도체는 전날의 자금조달 공포를 가격에 다시 반영했습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/11 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>48,993.88</b> (-0.31%, -154.71pt)<br>
+S&amp;P 500 <b>7,066.17</b> (+0.28%)<br>
+나스닥 종합 <b>23,587.96</b> (+1.09%)<br>
+필라델피아 반도체 <b>9,167.83</b> (+4.24%)<br>
+VIX <b>23.25</b> (-11.36%) · 미 10년물 <b>4.88%</b> (-5bp)<br>
+WTI <b>76.95달러</b> (-6.06%) · 원/달러 <b>1,327.7원</b> (12/11 15:30 KST, +6.5원)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>반도체 +4.24%</b>. 구성종목 30개가 모두 올랐습니다. 브로드컴 +8.72%, 마이크론 +6.62%였습니다.<br>
+2. <b>유가 -6%</b>. WTI가 76.95달러로 내리며 에너지 업종이 4.9% 빠졌고, 이게 다우를 끌어내렸습니다. 반대로 항공주는 급등했습니다.<br>
+3. <b>10년물 4.88%</b>(-5bp). 금리는 내렸지만 연준 인사들은 2027년 2~3회 추가 인상을 다시 언급했고, 장 후반 상승분을 일부 반납했습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-12-1.png" alt="카드뉴스 1장 — 반도체 +4.24%, 다우 -0.31% 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/11 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-12-2.png" alt="카드뉴스 2장 — 지수와 금리 숫자 정리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/11 마감 카드뉴스 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">반도체는 하루 만에 되돌렸습니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">필라델피아 반도체지수는 4.24% 오른 9,167.83으로 마감했습니다. 지수 구성종목 30개가 하나도 빠짐없이 상승했습니다. 브로드컴이 AI 매출 가이던스를 올리며 8.72% 뛰었고, 마이크론은 차량용 LPDDR6 샘플 출하 소식에 6.62% 올랐습니다. ASML +5.30%, 어플라이드머티어리얼즈 +4.37%, AMD +3.15%, 인텔 +2.57%, 텍사스인스트루먼트 +2.25%도 같은 방향이었습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">전날 반도체를 4.69% 밀어낸 재료는 AI 데이터센터 자금조달에 대한 불안이었습니다. 엔비디아가 지원하는 Nscale이 앤스로픽에 컴퓨팅을 공급하려던 웨스트버지니아 데이터센터 건설을 중단한다는 소식이 방아쇠였습니다. 그런데 하루 만에 같은 업종이 4% 넘게 반등했습니다. 이 하루가 알려주는 것은 AI가 다시 좋아졌다는 것이 아니라, 시장이 AI 안에서도 두 종류의 회사를 구분하기 시작했다는 점입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">칩을 만들어 파는 회사와, 데이터센터를 짓는 데 돈을 쓰는 회사는 같은 AI라도 현금흐름의 방향이 반대입니다. 금리가 높아지면 앞쪽은 이익이 그대로 남고, 뒤쪽은 조달 비용이 먼저 늘어납니다. 12월 9일 연준이 기준금리를 4.00~4.25%로 올린 뒤로 이 구분이 가격에 반영되기 시작했다고 저는 봅니다.</p>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">12/11 마감 숫자</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">마감·등락</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">48,993.88 (-0.31%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">에너지 업종 4.9% 하락이 발목을 잡았습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,066.17 (+0.28%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">기술 +1.2%가 에너지 약세를 상쇄했습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥 종합</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">23,587.96 (+1.09%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">전날 낙폭 3.03%의 3분의 1을 되돌렸습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>필라델피아 반도체</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">9,167.83 (+4.24%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">30개 구성종목이 모두 상승했습니다</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">4.88% (-5bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">유가 급락이 기대 인플레이션을 눌렀습니다</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>WTI</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">76.95달러 (-6.06%)</td>
+<td style="padding:10px 4px;word-break:keep-all;">지정학 프리미엄이 빠진 하루였습니다</td>
+</tr>
+</tbody>
+</table>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다우를 끌어내린 것은 유가였습니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이날 가장 크게 움직인 가격은 주식이 아니라 기름이었습니다. WTI는 6.06% 내린 76.95달러, 브렌트유는 6% 안팎 내린 84.77달러로 마감했습니다. 미국 하원이 대이란 교전 종식을 촉구하는 결의안을 가결하고 이스라엘 총리가 교체되면서, 3월부터 유가에 붙어 있던 지정학 프리미엄이 빠진 결과입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">유가가 빠지면 업종별로 결과가 정반대로 갈립니다. 기름을 사서 쓰는 항공사에는 원가 하락이고, 기름을 팔아 매출을 만드는 에너지 회사에는 매출 감소입니다. 이날 에너지 업종은 4.9% 하락해 11개 업종 중 가장 약했고, 엑슨모빌 -5.3%, 셰브론 -5.6%가 지수를 눌렀습니다. 반대로 유나이티드항공은 10.81% 급등했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">같은 뉴스 하나가 한쪽에는 이익, 다른 한쪽에는 손실입니다. 지수 숫자만 보면 '미국 증시는 보합'이지만, 그 안에서는 원가가 내려간 회사와 매출이 줄어든 회사가 갈렸습니다. 저는 이런 날일수록 지수보다 업종을 먼저 봅니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-12-3.png" alt="카드뉴스 3장 — 유가 6% 급락과 업종별 갈림" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/11 마감 카드뉴스 3</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">금리는 내렸는데 연준은 더 매파적이었습니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">국채 금리는 전 구간에서 내렸습니다. 2년물 4.74%(-4bp), 5년물 4.73%(-5bp), 10년물 4.88%(-5bp), 30년물 5.26%(-4bp)입니다. 10년물과 2년물의 격차는 14bp로 좁아진 상태가 이어졌습니다. 유가가 6% 빠진 날 기대 인플레이션이 함께 내려간 것으로 읽을 수 있습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">그런데 같은 날 연준 인사들의 말은 반대 방향이었습니다. 크리스토퍼 월러 이사는 2027년 두세 차례 추가 인상 전망이 '매우 매파적인 신호'라며 자신이 보고 싶었던 것이라고 했고, 리사 쿡 이사도 '두세 차례 인상이 더 필요하다'고 말했습니다. 오스틴 굴스비 시카고 연은 총재는 서비스 물가 상승이 '경계가 갈 정도'라며 더 공격적인 대응 가능성을 열어 뒀습니다. 이 발언들이 나온 뒤 장 후반 상승분이 일부 반납됐습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">주간으로 보면 반등의 크기는 작습니다. 이번 주 S&amp;P 500은 3.2%, 나스닥은 2.5%, 다우는 3.5% 하락했습니다. 은행주 지수는 이날 0.8% 빠지며 8월 중순 고점 대비 20.6% 아래에 머물러, 약세장 조건을 채웠습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 반등은 추세 전환의 신호가 아니라 전날 과매도에 대한 가격 되돌림에 가깝습니다. 주간 누적으로는 세 지수가 모두 2.5~3.5% 빠졌고, 연준이 던진 말은 오히려 더 매파적으로 바뀌었기 때문입니다. 반등의 폭보다 반등이 어디까지 이어지는지를 보려 합니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-12-4.png" alt="카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/11 마감 카드뉴스 4</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">이런 날 제가 다시 보는 세 가지</h2>
+
+<p style="font-size:16.5px;line-height:1.85">첫째, <b>가장 크게 움직인 자산이 무엇인지 먼저 확인합니다</b>. 이날 주식보다 유가의 움직임이 컸습니다. 유가가 움직인 이유가 공급(지정학)인지 수요(경기)인지에 따라 다음 날 볼 업종이 달라집니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">둘째, <b>같은 뉴스를 업종별로 나눠 적습니다</b>. 유가 하락은 항공에는 원가 하락, 에너지에는 매출 감소입니다. 지수 하나로 정리하면 이 차이가 사라지고, 다음에 같은 뉴스가 나왔을 때 또 놓칩니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">셋째, <b>하루 등락보다 주간 누적을 봅니다</b>. 나스닥이 1.09% 오른 날도 주간으로는 2.5% 하락했습니다. 하루의 방향과 주간의 방향이 다를 때, 제 기록은 주간 쪽에 맞춰 둡니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-12-1.png" alt="겨울 아침 빛이 드는 나무 책상 위의 노트와 펜 — 2026년 12월 11일 미국 증시 마감 정리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 11일 마감, 책상 위 기록</figcaption></figure>
+
+<p style="font-size:16.5px;line-height:1.85">지수가 갈린 날은 판단하기가 오히려 쉽습니다. 무엇이 한쪽을 올리고 다른 쪽을 내렸는지가 숫자에 그대로 드러나기 때문입니다. 저는 오늘도 어느 쪽이 옳았는지보다, 두 방향을 만든 재료가 하나였다는 사실을 먼저 적어 두려 합니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-12-2.png" alt="겨울 저녁 창가에 놓인 노트와 계산기 — 유가와 금리를 함께 적는 저녁" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">유가와 금리를 함께 적는 저녁</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. WTI가 76달러대에서 머무는지 · 지정학 완화가 이어지면 에너지 업종의 하락이 한 번 더 나올 수 있습니다.<br>
+2. 반도체지수가 9,167선 위를 지키는지 · 전날 공포가 되돌림으로 끝나는지, 아니면 다시 자금조달 논쟁으로 번지는지.<br>
+3. 연준 인사들의 2027년 인상 횟수 발언이 이어지는지 · 금리가 4.88% 아래로 더 내려가는지.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">12월 11일의 제 기록은 이렇게 남습니다. 반도체는 4.24% 올랐고 다우는 0.31% 내렸으며, 그 사이에는 6% 빠진 기름 한 통이 있었습니다. 지수가 갈릴 때는 지수를 의심하기보다 지수를 만든 재료를 세어 보는 편이 낫다고 생각합니다.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">참고: 2026년 12월 11일 미국 정규장 마감 데이터(ET 16:00), 미국 에너지정보청·CME 원유 결제가, 미 재무부 국채 수익률. 이 글은 개인 투자 기록이며 특정 종목의 매수·매도를 권유하지 않습니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">함께 보면 좋은 글<br>
+· <a href="https://infj.tistory.com/289">[12/11 미국증시] 나스닥 -3.03% 급락, 10년물은 4.93% 제자리 — 팔린 건 금리가 아니었다</a><br>
+· <a href="https://infj.tistory.com/285">[12/10 미국증시] 금리 올린 날 10년물은 4.92%로 내렸다 — 지수 보합, 마이크론 +11.11%</a></p>
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 유가가 6% 빠졌는데 왜 미국 지수는 보합이었나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 에너지 업종이 4.9% 하락해 다우를 0.31% 끌어내렸지만, 기술 업종이 1.2% 오르고 반도체지수가 4.24% 상승해 S&amp;P 500은 0.28% 오른 7,066.17로 마감했습니다. 업종 안에서 방향이 갈린 하루였습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 반도체지수가 하루 만에 4.24% 오른 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 브로드컴이 AI 매출 가이던스를 올리며 8.72% 상승했고, 마이크론이 차량용 LPDDR6 샘플 출하 소식에 6.62% 올랐습니다. 지수 구성종목 30개가 모두 상승하며 9,167.83으로 마감했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 10년물 금리는 내렸는데 연준은 왜 매파적인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 10년물은 유가 6% 급락으로 기대 인플레이션이 낮아지며 4.88%(-5bp)로 내렸습니다. 반면 월러·쿡 이사는 2027년 두세 차례 추가 인상이 필요하다고 말했고, 이 때문에 주간으로는 S&amp;P 500이 3.2% 하락했습니다.</p>
