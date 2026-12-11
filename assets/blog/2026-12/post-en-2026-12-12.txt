@@ -1,0 +1,73 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 11, 2026, the indices split. The Dow fell 0.31% to 48,993.88 while the S&amp;P 500 added 0.28% to 7,066.17 and the Nasdaq Composite gained 1.09% to 23,587.96. The Philadelphia Semiconductor Index rose 4.24% to 9,167.83, with all 30 constituents higher. What divided the tape was not rates but oil: WTI fell 6.06% to $76.95 and the energy sector lost 4.9%.</b> (Source: US regular session close, 4:00 p.m. ET, December 11, 2026.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-12-1.png" alt="Winter morning light on a wooden desk with an open notebook, a pen and a cup of black coffee" style="max-width:100%;height:auto;" /></p>
+
+<h2>Chips erased Thursday's slide in a single session</h2>
+
+<p>The Philadelphia Semiconductor Index closed at 9,167.83, up 4.24%, and every one of its 30 components advanced. Broadcom rose 8.72% after raising its AI sales guidance, Micron gained 6.62% on news that it is shipping automotive-grade LPDDR6 samples, and ASML added 5.30%, Applied Materials 4.37%, AMD 3.15%, Intel 2.57% and Texas Instruments 2.25%.</p>
+
+<p>The trigger for Thursday's 4.69% semiconductor drop was not demand but financing. Nvidia-backed Nscale said it would pause construction of a West Virginia data center meant to supply computing power to Anthropic, reviving the concern that has weighed on AI shares since November: who pays for the build-out, and at what rate. The day after, the same sector rose more than 4%.</p>
+
+<p>That round trip says less about AI enthusiasm than about differentiation. A company that sells chips and a company that borrows to build data centers are both "AI," but a higher policy rate of 4.00-4.25% helps the first and hurts the second. The market appears to be pricing that split now rather than treating AI as one trade.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-12-2.png" alt="Winter evening light by a window with a small notebook and a pocket calculator on the sill" style="max-width:100%;height:auto;" /></p>
+
+<h2>Oil, not rates, dragged the Dow down</h2>
+
+<p>The largest move of the day was crude. WTI settled 6.06% lower at $76.95 and Brent fell about 6% to $84.77 after the US House passed a resolution calling for an end to hostilities with Iran and Benjamin Netanyahu was ousted as Israel's prime minister, draining the geopolitical premium that had held since March.</p>
+
+<p>Cheaper oil helps whoever buys it and hurts whoever sells it. The energy sector fell 4.9%, the worst of the S&amp;P 500's 11 sectors, with Exxon Mobil down 5.3% and Chevron 5.6%. Airlines moved the other way: United Airlines jumped 10.81%. The S&amp;P 500 bank index slipped 0.8% and sits 20.6% below its mid-August record, which confirms a bear market for that group.</p>
+
+<h2>Yields fell while the Fed turned more hawkish</h2>
+
+<p>Treasuries rallied across the curve: the 2-year yield fell 4bp to 4.74%, the 10-year 5bp to 4.88%, the 30-year 4bp to 5.26%, leaving the 10-year minus 2-year spread at 14bp. A 6% drop in crude is a straightforward hit to expected inflation, and bonds priced it.</p>
+
+<p>Fed speakers went the other way. Governor Christopher Waller called the projection of two or three more hikes in 2027 "a very hawkish signal" and what he "needed to see." Governor Lisa Cook said "two or three more hikes are in order," and Chicago Fed President Austan Goolsbee described the rise in services prices as "borderline disturbing." Index gains faded into the close. For the week the S&amp;P 500 lost 3.2%, the Nasdaq 2.5% and the Dow 3.5%; the VIX ended at 23.25, down 11.36% on the day.</p>
+
+<h2>The numbers, one table</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+  <thead>
+    <tr style="background:#f4efe4;">
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">Indicator</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">Close / change</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">One-line read</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dow Jones</td><td style="border:1px solid #ddd;padding:8px;">48,993.88 (-0.31%)</td><td style="border:1px solid #ddd;padding:8px;">Energy held it back</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P 500</td><td style="border:1px solid #ddd;padding:8px;">7,066.17 (+0.28%)</td><td style="border:1px solid #ddd;padding:8px;">Tech +1.2% offset energy</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nasdaq Composite</td><td style="border:1px solid #ddd;padding:8px;">23,587.96 (+1.09%)</td><td style="border:1px solid #ddd;padding:8px;">A third of Thursday's drop recovered</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Philadelphia Semis</td><td style="border:1px solid #ddd;padding:8px;">9,167.83 (+4.24%)</td><td style="border:1px solid #ddd;padding:8px;">All 30 members advanced</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.88% (-5bp)</td><td style="border:1px solid #ddd;padding:8px;">Oil pulled inflation expectations down</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">WTI crude</td><td style="border:1px solid #ddd;padding:8px;">$76.95 (-6.06%)</td><td style="border:1px solid #ddd;padding:8px;">Geopolitical premium removed</td></tr>
+  </tbody>
+</table>
+
+<h2>What I check next</h2>
+
+<p><b>First, whether WTI holds in the $76 area.</b> If de-escalation continues, energy can lose more ground even as the broad index holds.</p>
+
+<p><b>Second, whether semiconductors defend 9,167.</b> A hold keeps Thursday's move as a repricing of financing risk; a fresh slide would make it a sector-wide de-rating.</p>
+
+<p><b>Third, how many 2027 hikes Fed officials keep naming.</b> The 10-year fell to 4.88% on oil, not on a softer Fed, and that gap is what the next week will test.</p>
+
+<h2>FAQ</h2>
+
+<p><b>Why did the S&amp;P 500 finish higher when oil fell 6%?</b><br/>Energy dropped 4.9% and dragged the Dow 0.31% lower, but technology added 1.2% and the semiconductor index gained 4.24%, leaving the S&amp;P 500 up 0.28% at 7,066.17.</p>
+
+<p><b>Why did chip stocks rebound more than 4% in one day?</b><br/>Broadcom rose 8.72% on higher AI guidance and Micron 6.62% on automotive LPDDR6 samples, and all 30 semiconductor constituents closed higher, reversing the prior session's 4.69% decline.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 11, 2026; CME and ICE crude settlements; US Treasury par yield curve. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/yields-stood-still-at-493-nasdaq-fell.html">Yields Stood Still at 4.93%, the Nasdaq Fell 3.03%</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Chips +4.24% in a One-Day Reversal, Dow -0.31%: Why Oil Split the Market","datePublished":"2026-12-12T08:15:00+09:00","dateModified":"2026-12-12T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Dec 11, 2026: chips rose 4.24% while the Dow fell 0.31%, as oil dropped 6% and energy lost 4.9%. The 10-year yield eased 5bp to 4.88%.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did the S&P 500 finish higher when oil fell 6 percent?","acceptedAnswer":{"@type":"Answer","text":"Energy dropped 4.9 percent and dragged the Dow 0.31 percent lower, but technology added 1.2 percent and the semiconductor index gained 4.24 percent, leaving the S&P 500 up 0.28 percent at 7,066.17."}},{"@type":"Question","name":"Why did chip stocks rebound more than 4 percent in one day?","acceptedAnswer":{"@type":"Answer","text":"Broadcom rose 8.72 percent on higher AI guidance and Micron 6.62 percent on automotive LPDDR6 samples, and all 30 semiconductor constituents closed higher, reversing the prior session's 4.69 percent decline."}}]}
+</script>
+</div>
