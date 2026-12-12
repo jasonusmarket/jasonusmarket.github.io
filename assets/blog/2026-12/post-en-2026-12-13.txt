@@ -1,0 +1,63 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p>On December 11, 2026, Alphabet (GOOGL) closed at $268.85, down 1.15%, after trading as low as $262.07, its 52-week low. Its market value of $3.295 trillion makes it the second-largest company listed in the United States. This is the third entry in the US Market Cap Top 100 series, after the index overview and Apple, and it covers what Alphabet produced and what it spent in the September quarter, plus why the stock fell to a one-year low. Figures come from Alphabet's 8-K, the Q3 2026 earnings release and call, and public market data at the December 11 close.</p>
+
+<h2>A $3.3 trillion company, in four numbers</h2>
+<p>Alphabet trails Apple ($4.934 trillion) by $1.639 trillion, but the second place itself is thin. Microsoft sits at $3.267 trillion, a gap of $28 billion, or 0.85%. Nvidia is fourth at $3.074 trillion and Amazon fifth at $2.725 trillion, so the whole group from second to fourth fits inside $600 billion. A single strong week can reorder it, which is why the December 20 episode is subject to a re-check on the December 18 close.</p>
+<p>The stock is near the bottom of its range. The 52-week band runs from $262.07 to $408.61 and the December 11 close sits $7 above the low, with a one-year return of about -13%. Market value fell 5.8% in the week from December 4, while Nvidia lost 8.1% and Microsoft 2.2%. This is a broad de-rating of AI infrastructure names, not an Alphabet-specific event.</p>
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-13-1.png" alt="A linen notebook, a fountain pen and a cup of coffee on a wooden desk in winter morning light" style="max-width:100%;height:auto;" /></p>
+
+<h2>Q3 2026: revenue +25%, net income -24%</h2>
+<p>Third-quarter revenue reached $127.58 billion, up 25%, and operating income $40.58 billion, up 30%, for a 31.8% operating margin. Net income, however, fell 24% to $26.47 billion and diluted EPS dropped 26% to $2.12. The cause was not the core business: an $8.66 billion loss on equity investments, mostly stakes in SpaceX and Anthropic, hit other income and pulled net income down by itself.</p>
+<p>The same mechanism worked in reverse last quarter, when $99 billion of unrealized gains on those stakes inflated earnings. That is why the trailing P/E looks like 14.0x. Strip out the one-time items and the forward P/E is 19.6x, in line with other large technology companies. Reading a single multiple here produces opposite conclusions two quarters apart.</p>
+<p>Revenue also missed: the consensus was $128.22 billion, and adjusted EPS of $2.67 compared with an expected $3.02. It was the first quarter in roughly four years in which both revenue and profit missed, and the stock fell more than 10% the next session.</p>
+
+<h2>Cloud +103%, capex $51.4 billion</h2>
+<p>Google Cloud made the quarter. Revenue rose 103% to $30.71 billion and operating income reached $11.12 billion, more than triple the $3.59 billion of a year earlier, lifting the segment margin from 23.7% to 36.2%. Management said Google Cloud Platform led growth and that sales of TPU systems, Alphabet's own AI chips, contributed meaningfully. The cloud backlog stands at $561 billion, with slightly more than half expected to be recognized as revenue within 24 months.</p>
+<p>Search grew 12% to $63.35 billion, YouTube ads 9% to $11.21 billion and subscriptions, platforms and devices 11% to $14.29 billion. By region, US revenue rose 39% to $67.68 billion and produced about three quarters of the total increase; EMEA grew 9% and APAC 12%.</p>
+<p>The cost side is where the story turns. Capital expenditure reached $51.36 billion, more than double a year earlier and above the $42.29 billion of operating cash flow, so free cash flow came in at -$9.07 billion against +$24.46 billion a year earlier. Management guides 2026 capex to $195-205 billion and says 2027 will rise meaningfully from there; some on the sell side model more than $300 billion.</p>
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-13-2.png" alt="A glass office tower reflected in still water at dusk" style="max-width:100%;height:auto;" /></p>
+
+<h2>Why the stock fell to a one-year low</h2>
+<p>First, the structural risk in search advertising. On December 11 Piper Sandler trimmed its target to $342 from $345 while keeping Overweight, but the reasoning mattered more than the number: its sixth US advertiser survey found Alphabet the clear loser, with advertisers shifting budget away from search formats and 88% of respondents flagging structural AI risk to Google search. The note cut its 2027 search revenue growth estimate by one percentage point to 1%. Search growth has already slowed from 19.1% in Q1 to 12.0% in Q3.</p>
+<p>Second, the cash-flow burden. When capex exceeds operating cash flow, the money returned to shareholders shrinks. Alphabet bought back no stock in the quarter, against $11.5 billion a year earlier, and raised $12.37 billion through at-the-market share sales, $42.87 billion year to date. Long-term debt rose to $125.1 billion, up 479% in a year. Cash and equivalents of $265.1 billion still exceed total debt of $150.3 billion, but the direction has clearly changed.</p>
+<p>Third, rates and positioning. The Fed raised its policy rate 25bp to 4.00-4.25% on December 9 and core CPI at 2.9% pushed cut expectations back, while AI infrastructure names sold off together. Large institutions hold more than 80% of the Class A shares, and there was no clear bargain-hunting signal in this stretch.</p>
+<p>The other side exists too. The average analyst target is $392.16, 46% above the close, with a Strong Buy consensus, and JPMorgan named Alphabet a 2027 best idea. Those are targets, not results, and should be read that way.</p>
+
+<h2>Valuation, and what to watch</h2>
+<p>At the December 11 close Alphabet trades at 14.0x trailing earnings, 19.6x forward earnings and about 7.0x sales. The dividend is $0.22 a quarter, $0.88 a year, a 0.33% yield, with the ex-date on December 7 and payment on December 14. A rising dividend alongside zero buybacks reads as a choice to put cash into infrastructure first.</p>
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+  <thead>
+    <tr style="background:#f4efe4;">
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">Metric</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">Dec 11, 2026</th>
+      <th style="border:1px solid #ddd;padding:8px;text-align:left;">How to read it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Market cap</td><td style="border:1px solid #ddd;padding:8px;">$3.295 trillion</td><td style="border:1px solid #ddd;padding:8px;">No. 2 in the US, 0.85% ahead</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Close</td><td style="border:1px solid #ddd;padding:8px;">$268.85 (-1.15%)</td><td style="border:1px solid #ddd;padding:8px;">52-week low $262.07</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Q3 revenue</td><td style="border:1px solid #ddd;padding:8px;">$127.58B (+25%)</td><td style="border:1px solid #ddd;padding:8px;">Operating income $40.58B (+30%)</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Google Cloud</td><td style="border:1px solid #ddd;padding:8px;">$30.71B (+103%)</td><td style="border:1px solid #ddd;padding:8px;">36.2% operating margin</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Free cash flow</td><td style="border:1px solid #ddd;padding:8px;">-$9.07B</td><td style="border:1px solid #ddd;padding:8px;">Capex $51.36B exceeded cash flow</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Forward P/E</td><td style="border:1px solid #ddd;padding:8px;">19.6x</td><td style="border:1px solid #ddd;padding:8px;">14x is a one-off earnings optical illusion</td></tr>
+  </tbody>
+</table>
+<p>Three things to watch: how fast the $561 billion cloud backlog converts into revenue and profit, whether 12% search growth holds as advertiser budgets move, and how 2027 capex is confirmed on the February call. None of them resolves with a single quarter of data.</p>
+
+<h2>FAQ</h2>
+<p><b>How large is Alphabet and how far ahead of Microsoft is it?</b><br/>It closed December 11 with a $3.295 trillion market value, second in the US. Microsoft is third at $3.267 trillion, a gap of $28 billion, or 0.85%.</p>
+<p><b>Revenue rose 25% but net income fell 24%?</b><br/>An $8.66 billion loss on equity investments hit other income and cut net income to $26.47 billion, while operating income rose 30% to $40.58 billion. The core business improved.</p>
+<p><b>Is a 14x P/E cheap compared with other big tech?</b><br/>It is flattered by $99 billion of one-time gains booked in Q2. Excluding them the forward P/E is 19.6x, in line with large technology peers.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: SEC 8-K Exhibit 99.1 (October 28, 2026), Alphabet Q3 2026 earnings release and call, stockanalysis.com at the December 11 close, Throne market-cap table, CNBC and Piper Sandler coverage (December 11). This is a personal investment journal and not a recommendation to buy or sell any security.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Alphabet at $3.3 Trillion: Cloud Grew 103% While Free Cash Flow Turned Negative","datePublished":"2026-12-13T08:15:00+09:00","dateModified":"2026-12-13T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Alphabet closed at $268.85 on December 11 with a $3.295 trillion market value, second in the US. Q3 revenue rose 25% to $127.6 billion and cloud grew 103%, while $51.4 billion of AI capex turned free cash flow to -$9.1 billion.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How large is Alphabet and how far ahead of Microsoft is it?","acceptedAnswer":{"@type":"Answer","text":"It closed December 11 with a 3.295 trillion dollar market value, second in the US. Microsoft is third at 3.267 trillion dollars, a gap of 28 billion dollars, or 0.85 percent."}},{"@type":"Question","name":"Why did revenue rise 25 percent while net income fell 24 percent?","acceptedAnswer":{"@type":"Answer","text":"An 8.66 billion dollar loss on equity investments hit other income and cut net income to 26.47 billion dollars, while operating income rose 30 percent to 40.58 billion dollars."}},{"@type":"Question","name":"Is a 14x price-to-earnings ratio cheap compared with other big tech?","acceptedAnswer":{"@type":"Answer","text":"It is flattered by 99 billion dollars of one-time gains booked in the second quarter. Excluding them the forward P/E is 19.6x, in line with large technology peers."}}]}
+</script>
+</div>
