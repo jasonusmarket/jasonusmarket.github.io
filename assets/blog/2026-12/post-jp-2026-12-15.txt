@@ -1,0 +1,61 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans','Yu Gothic',sans-serif;line-height:1.85;color:#1a1a1a;">
+
+<p><b>2026年12月14日、ナスダック総合は寄り付き直後の+1.4%をすべて返上し、1.18%安の23,308.75で取引を終えました。S&amp;P500は1.15%安の6,984.58、ダウは1.01%安の48,499.55です。フィラデルフィア半導体指数は3.07%安の8,886.08となり、銀行株も2〜3%下落しました。売られたのは金利の水準ではなく、AIインフラの資金調達の線そのものでした。10年債利回りはむしろ5.0bp低下し4.845%です。</b>（出典：2026年12月14日 米国通常取引の終値、東部時間16:00）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-15-1.png" alt="冬の朝の光が差す木製の机、開いたノートとペン、コーヒーカップ" style="max-width:100%;height:auto;" /></p>
+
+<h2>半導体と銀行が同じ日に下げました</h2>
+
+<p>半導体と銀行は普段、同じ方向に動く組み合わせではありません。金利が上がれば銀行の利ざやは改善し、成長株は割引率の上昇で不利になります。金利上昇日にこの二つが分かれるのが教科書的な形です。ところが12月14日は逆でした。半導体指数が3.07%下げる間に、JPモルガンは2.91%、バンク・オブ・アメリカは2.36%、ウェルズ・ファーゴは2%超下落しています。</p>
+
+<p>金利も逆方向に動きました。10年債は4.845%（-5.0bp）、2年債は4.715%（-4.6bp）へ低下しています。金利低下は通常、成長株にとって追い風と読まれます。それでもナスダックは1.18%下げました。この食い違いがこの日の本質だと私は見ています。二つの業種を結ぶのは、AIデータセンターを建てる資金の調達構造です。データセンターは社債やレバレッジローン、プライベートクレジットで建てられ、その資金を仲介し保有するのが銀行です。AIインフラの資金繰りに疑問が生じれば、チップの将来需要と銀行の信用エクスポージャーが同時に計算し直されます。</p>
+
+<h2>引き金はデータセンター建設の一時停止</h2>
+
+<p>午後の売りは、エヌビディアが支援するデータセンター開発会社エヌスケールが、アンソロピックへ計算資源を供給する計画の建設を一時停止したという報道の前後から始まりました。前週に半導体を揺らしたのと同じ材料であり、市場がまだ消化しきれていないことを示します。さらに前週のFRBは政策金利を引き上げ、来年に2回の追加利上げがあり得るという信号を出しました。長期にわたる高い調達コストという前提は、借入で建てるプロジェクトの損益分岐点を変えます。10年債が一晩で5bp下がっても、その計算は変わりません。金融システムへのサイバー攻撃への懸念も、銀行株に運用リスクを上乗せしました。</p>
+
+<p>下落の順序もこの解釈と合います。インテルが5.11%安、クアルコムが4.69%安、SKハイニックスADRが3.66%安、ASML ADRが3.16%安、AMDが2.80%安、TSMC ADRが2.35%安、マイクロンが2.26%安となる一方、ブロードコムは0.76%安にとどまりました。メタは4.03%安、マイクロソフトは2.66%安、アップルは1.77%安、アルファベットは0.84%安、テスラは0.02%安です。資金を使う側と貸す側が売られ、現金を生む側は持ちこたえた形です。</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-15-2.png" alt="曇り空の冬の午後、金融街のガラス張りの高層ビルを見上げた写真" style="max-width:100%;height:auto;" /></p>
+
+<h2>金利が下がったのに株が下がった理由</h2>
+
+<p>4.845%という10年債利回りは直近では低い水準です。それでも株が売られたのは、金利の高さと信用の出しやすさが別の変数だからです。金利が少し下がってもクレジットスプレッドが広がり新規融資が細れば、借入で建てる事業は資金調達そのものが難しくなります。同日、ドル指数は0.38%上昇して105.912、WTIは77.31ドルで持ちこたえました。景気後退懸念が主因の日は原油が先に崩れることが多く、今回は成長の期待ではなく、成長を支える調達構造が売られたと読んでいます。</p>
+
+<p>新NISAで米国株や半導体ETFを積み立てている方にとって、この日の下げは保有銘柄の含み損として見えます。ただ、下げの理由が金利の水準ではなく資金調達の線にあるなら、次に見るべきは長期金利の水準ではなく、社債スプレッドと大手銀行の与信コメントです。東京時間の今夜から明日にかけては、12月15日のアンソロピックのロックアップ解除（3億株超）と、12月17日のマイクロン決算が焦点になります。</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">指標</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">終値</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">一言</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ダウ</td><td style="border:1px solid #ddd;padding:8px;">48,499.55 (-1.01%)</td><td style="border:1px solid #ddd;padding:8px;">銀行株が指数を押し下げ</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P500</td><td style="border:1px solid #ddd;padding:8px;">6,984.58 (-1.15%)</td><td style="border:1px solid #ddd;padding:8px;">6,900台を維持して引け</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ナスダック</td><td style="border:1px solid #ddd;padding:8px;">23,308.75 (-1.18%)</td><td style="border:1px solid #ddd;padding:8px;">寄りの+1.4%を全額返上</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">半導体指数</td><td style="border:1px solid #ddd;padding:8px;">8,886.08 (-3.07%)</td><td style="border:1px solid #ddd;padding:8px;">業種別で最大の下落</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.845% (-5.0bp)</td><td style="border:1px solid #ddd;padding:8px;">金利は低下、株は下落</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ドル指数</td><td style="border:1px solid #ddd;padding:8px;">105.912 (+0.38%)</td><td style="border:1px solid #ddd;padding:8px;">上昇したのはドルだけ</td></tr>
+  </tbody>
+</table>
+
+<h2>次に確認すること</h2>
+
+<p><b>第一に、12月15日のアンソロピックのロックアップ解除です。</b>3億株超が売却可能になり、上場後初の大きな供給となります。この需給をどう消化するかが、AI資金調達論争の次の章を示します。</p>
+
+<p><b>第二に、12月17日のマイクロン決算です。</b>メモリ価格とAIサーバー需要が一つの数字で出ます。2.26%下落した状態で決算を迎えるため、ガイダンス次第で半導体指数8,886.08の方向が決まります。</p>
+
+<h2>FAQ</h2>
+
+<p><b>10年債利回りが下がったのにナスダックが1.18%下落したのはなぜですか。</b><br/>問題は金利の水準ではなく資金調達の線でした。10年債は5.0bp低下して4.845%となりましたが、エヌスケールの建設停止でAIインフラの資金繰り懸念が再燃し、ナスダックは23,308.75まで1.18%下落しました。</p>
+
+<p><b>半導体と銀行株が同じ日に下げたのはなぜですか。</b><br/>AIデータセンターは社債とレバレッジローンで建てられ、それを仲介するのが銀行だからです。12月14日は半導体指数が3.07%、JPモルガンが2.91%、バンク・オブ・アメリカが2.36%下落しました。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">データ：2026年12月14日 米国通常取引の終値（東部時間16:00）、米財務省の国債利回り曲線、CME原油決済価格。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連記事：<a href="https://jasonusmarketjp.blogspot.com/2026/12/1211-424-031-6.html">米国株 12/11 半導体は+4.24%の反発、ダウは-0.31%</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"エヌビディア-3.07%・銀行-2.9%、なぜ同時に下げたか","datePublished":"2026-12-15T08:15:00+09:00","dateModified":"2026-12-15T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"12月14日の米国株はナスダックが1.18%安の23,308.75。半導体3.07%安と銀行2〜3%安が同時に進み、10年債は4.845%へ5bp低下しました。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"10年債利回りが下がったのにナスダックが下落したのはなぜですか","acceptedAnswer":{"@type":"Answer","text":"問題は金利の水準ではなく資金調達の線でした。10年債は5.0bp低下して4.845%となりましたが、エヌスケールの建設停止でAIインフラの資金繰り懸念が再燃し、ナスダックは23,308.75まで1.18%下落しました。"}},{"@type":"Question","name":"半導体と銀行株が同じ日に下げたのはなぜですか","acceptedAnswer":{"@type":"Answer","text":"AIデータセンターは社債とレバレッジローンで建てられ、それを仲介するのが銀行だからです。12月14日は半導体指数が3.07%、JPモルガンが2.91%、バンク・オブ・アメリカが2.36%下落しました。"}}]}
+</script>
+</div>
