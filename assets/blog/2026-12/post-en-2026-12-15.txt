@@ -1,0 +1,67 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 14, 2026, the Nasdaq Composite gave back an early 1.4% gain and closed 1.18% lower at 23,308.75, while the S&amp;P 500 fell 1.15% to 6,984.58 and the Dow dropped 1.01% to 48,499.55. The Philadelphia Semiconductor Index lost 3.07% to 8,886.08 and bank stocks fell 2% to 3%. What was sold was not the level of rates but the funding line under AI infrastructure: the 10-year Treasury yield actually fell 5.0bp to 4.845%.</b> (Source: US regular session close, 4:00 p.m. ET, December 14, 2026.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-15-1.png" alt="Winter morning light on a pale oak desk with an open notebook, a pen and a cup of coffee" style="max-width:100%;height:auto;" /></p>
+
+<h2>Chips and banks fell on the same day</h2>
+
+<p>Semiconductors and banks usually do not move together. Higher yields tend to help bank margins and hurt long-duration growth stocks, so a split between the two is the textbook pattern on a day when rates rise. December 14 was not that day: the semiconductor index fell 3.07% while JPMorgan lost 2.91%, Bank of America 2.36% and Wells Fargo more than 2%.</p>
+
+<p>Yields moved the other way as well. The 10-year fell to 4.845% (-5.0bp) and the 2-year to 4.715% (-4.6bp). Lower yields are usually read as a tailwind for growth stocks, yet the Nasdaq closed 1.18% lower. That divergence is the story of the session.</p>
+
+<p>What links the two sectors is how the AI build-out is financed. Data centers are funded with corporate bonds, leveraged loans and private credit, and the institutions that arrange and hold that debt are banks. When the funding line for AI infrastructure is questioned, both the future demand for chips and the credit exposure of lenders get repriced at once. That is why two unrelated sectors can be sold in the same afternoon.</p>
+
+<h2>The trigger was a data center pause</h2>
+
+<p>The afternoon selling began around news that Nscale, a data center developer backed by Nvidia, paused construction of a project intended to supply computing capacity to Anthropic. It was the same material that shook semiconductors the previous week, which suggests the market has not finished digesting it.</p>
+
+<p>Last week's Federal Reserve decision compounded it. The Fed raised its policy rate and signaled two more hikes next year, which means higher rates for longer. Because most AI infrastructure is built with borrowed money, a long stretch of elevated funding costs changes project break-evens. A 5bp overnight decline in the 10-year does not change that arithmetic. Concerns about a cyber attack on the financial system added a second, operational risk to bank shares on the same day.</p>
+
+<p>The order of declines fits that reading. Intel fell 5.11%, Qualcomm 4.69%, SK Hynix ADR 3.66%, ASML ADR 3.16%, AMD 2.80%, TSMC ADR 2.35% and Micron 2.26%, while Broadcom slipped only 0.76%. Meta lost 4.03%, Microsoft 2.66%, Apple 1.77%, Alphabet 0.84% and Tesla 0.02%. The companies that spend the capital and the institutions that lend it fell hardest; the ones generating cash held up better.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-15-2.png" alt="Glass office towers of a financial district seen from street level under an overcast winter sky" style="max-width:100%;height:auto;" /></p>
+
+<h2>Why stocks fell while yields fell</h2>
+
+<p>A 4.845% 10-year is low by recent standards, yet equities were sold. The reason is that the level of rates and the availability of credit are different variables. Yields can ease a little while credit spreads widen and new lending slows, and a business that builds with borrowed money then faces a funding problem rather than a discount-rate problem. I read December 14 as a credit and funding session, not a rate session.</p>
+
+<p>I do not read it as a growth scare either. The dollar index rose 0.38% to 105.912 and WTI held at $77.31. On days when recession fears dominate, crude usually breaks first. What was repriced here was the structure that finances growth, not the expectation of growth itself.</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Metric</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Close</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dow</td><td style="border:1px solid #ddd;padding:8px;">48,499.55 (-1.01%)</td><td style="border:1px solid #ddd;padding:8px;">Banks dragged the average down</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P 500</td><td style="border:1px solid #ddd;padding:8px;">6,984.58 (-1.15%)</td><td style="border:1px solid #ddd;padding:8px;">Closed above 6,900</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nasdaq</td><td style="border:1px solid #ddd;padding:8px;">23,308.75 (-1.18%)</td><td style="border:1px solid #ddd;padding:8px;">Gave back an early 1.4% gain</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Philadelphia Semis</td><td style="border:1px solid #ddd;padding:8px;">8,886.08 (-3.07%)</td><td style="border:1px solid #ddd;padding:8px;">Largest drop among sectors</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.845% (-5.0bp)</td><td style="border:1px solid #ddd;padding:8px;">Yields eased, equities still sold</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dollar index</td><td style="border:1px solid #ddd;padding:8px;">105.912 (+0.38%)</td><td style="border:1px solid #ddd;padding:8px;">The dollar was the only gainer</td></tr>
+  </tbody>
+</table>
+
+<h2>What I check next</h2>
+
+<p><b>First, the Anthropic lockup expiry on December 15.</b> More than 300 million shares become eligible, the first large block since listing, and how that supply is absorbed will say a lot about the next chapter of the AI funding debate.</p>
+
+<p><b>Second, Micron's earnings on December 17.</b> Memory pricing and AI server demand arrive in one report, and with Micron down 2.26% into the print, a single guidance line can reset the direction of the 8,886 level.</p>
+
+<p><b>Third, whether Oracle's after-hours gain holds.</b> Oracle reported strong results after the close and rose in extended trading. A company that spends heavily on AI infrastructure beating estimates suggests demand is intact even while financing is questioned.</p>
+
+<h2>FAQ</h2>
+
+<p><b>Why did the Nasdaq fall 1.18% when the 10-year yield dropped?</b><br/>Because the issue was the funding line, not the level of rates. The 10-year eased 5.0bp to 4.845%, but the Nscale data center pause revived concerns about financing AI infrastructure and the Nasdaq closed at 23,308.75, down 1.18%.</p>
+
+<p><b>Why did chip and bank stocks fall together?</b><br/>AI data centers are financed with corporate bonds and leveraged loans that banks arrange and hold. On December 14 the semiconductor index fell 3.07%, JPMorgan 2.91% and Bank of America 2.36% on the same funding concern.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 14, 2026; US Treasury par yield curve; CME crude settlement. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/chips-424-in-one-day-reversal-dow-031.html">Chips +4.24% in a One-Day Reversal, Dow -0.31%</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Nvidia -3.07%, JPMorgan -2.91%: Why Chips and Banks Fell Together","datePublished":"2026-12-15T08:15:00+09:00","dateModified":"2026-12-15T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Dec 14, 2026: the Nasdaq fell 1.18% to 23,308.75 as chips lost 3.07% and banks 2%, while the 10-year eased 5bp to 4.845%. AI funding was sold.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did the Nasdaq fall 1.18 percent when the 10-year yield dropped?","acceptedAnswer":{"@type":"Answer","text":"The issue was the funding line rather than the level of rates. The 10-year eased 5.0bp to 4.845 percent, but the Nscale data center pause revived financing concerns and the Nasdaq closed at 23,308.75, down 1.18 percent."}},{"@type":"Question","name":"Why did chip and bank stocks fall together on December 14?","acceptedAnswer":{"@type":"Answer","text":"AI data centers are financed with corporate bonds and leveraged loans that banks arrange and hold. The semiconductor index fell 3.07 percent, JPMorgan 2.91 percent and Bank of America 2.36 percent on the same funding concern."}}]}
+</script>
+</div>
