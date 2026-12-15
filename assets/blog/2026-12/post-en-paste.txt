@@ -1,0 +1,69 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 15, 2026, the Dow fell 1.62% to 47,713.51 for a fifth straight decline and the S&amp;P 500 lost 1.30% to 6,893.46, its lowest close in eight months, while the Nasdaq Composite slipped 0.87% to 23,106.43 and the Philadelphia Semiconductor Index fell only 0.52%. Inside the same AI trade, Oracle jumped 9.86% and Nvidia dropped 3.59% to $119.18, a 2026 low. The gap between the two was 13.45 percentage points.</b> (Source: US regular session close, 4:00 p.m. ET, December 15, 2026.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-16-1.png" alt="Winter dawn light falling on a wooden desk with an open notebook, a pen and a cup of coffee" style="max-width:100%;height:auto;" /></p>
+
+<h2>One sector, a 13-point gap</h2>
+
+<p>Index-level numbers described an ordinary risk-off session. The Dow lost 1.62%, the S&amp;P 500 1.30% and the Nasdaq 0.87%, and semiconductors outperformed the broad market with a 0.52% decline. What made the day informative was inside the averages: Oracle rose 9.86% while SK Hynix ADR fell 5.38% on the same tape.</p>
+
+<p>My reading is that the split was not a verdict on AI demand. It was a difference in timing between two kinds of numbers. One company reported that contracted backlog grew, and the other was reported to be shipping less and collecting later.</p>
+
+<h2>Oracle +9.86%: backlog ahead of debt</h2>
+
+<p>Oracle's numbers came in three lines. Cloud revenue grew 80%, infrastructure revenue grew 146%, and the company disclosed $42 billion of new contracts with Google and Meta. For investors worried that AI spending is peaking, that combination is direct evidence that the buyers of compute are still signing.</p>
+
+<p>The balance sheet is the other half. Oracle carries about $135 billion of debt, because it builds data centers with borrowed money and earns revenue on top of them. Every new contract makes the revenue line larger and the financing requirement larger at the same time. The market decided the contracts were growing faster than the debt burden, and the 9.86% move is that calculation. If it is wrong, the first place it shows is interest expense.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-16-2.png" alt="Glass office towers in a business district at dusk with warm lit windows under an overcast sky" style="max-width:100%;height:auto;" /></p>
+
+<h2>Nvidia -3.59%: shipments and payments slipped together</h2>
+
+<p>Nvidia closed at $119.18, the lowest level of the year. Two reports drove it. Shipments of some AI chips to China were said to be halted, which touches what the company sells, and Amazon was reported to have deferred payments by a year, which touches when the company gets paid. A delayed shipment and a delayed collection both push cash further into the future, even when the order book is unchanged.</p>
+
+<p>The rest of the group did not move together. AMD rose 1.78%, Broadcom 0.53% and Micron 0.49%, while Intel fell 1.04% and SK Hynix ADR 5.38%. What was sold was not the category but the specific company whose shipments and collections were reported to be late.</p>
+
+<h2>Core PPI +0.4%: the funding cost variable</h2>
+
+<p>November producer prices fell 0.1% month over month, in line with expectations. Core PPI, however, rose 0.4% against a 0.2% consensus, twice the forecast. New York Fed President John Williams suggested further tightening next year, and CME FedWatch put the odds of a January hike at roughly 80%.</p>
+
+<p>Rates moved the other way. The 10-year Treasury yield fell 2 to 3bp to 4.83% and the 2-year fell 5bp to 4.68%. An 80% hike probability with lower yields can be read as a hike that is already priced. The dollar index broke above 106 during the session and the dollar-won rate rose 22.1 won to 1,344.4, which matters more than the policy rate for anyone funding construction in borrowed dollars.</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Asset</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Close</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Oracle</td><td style="border:1px solid #ddd;padding:8px;">+9.86%</td><td style="border:1px solid #ddd;padding:8px;">Cloud +80%, $42B of contracts</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nvidia</td><td style="border:1px solid #ddd;padding:8px;">$119.18 (-3.59%)</td><td style="border:1px solid #ddd;padding:8px;">2026 low on shipment and payment news</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dow</td><td style="border:1px solid #ddd;padding:8px;">47,713.51 (-1.62%)</td><td style="border:1px solid #ddd;padding:8px;">Fifth consecutive decline</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P 500</td><td style="border:1px solid #ddd;padding:8px;">6,893.46 (-1.30%)</td><td style="border:1px solid #ddd;padding:8px;">Lowest close in eight months</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.83% (-2~3bp)</td><td style="border:1px solid #ddd;padding:8px;">Yields eased despite the PPI surprise</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dollar-won</td><td style="border:1px solid #ddd;padding:8px;">1,344.4 (+22.1)</td><td style="border:1px solid #ddd;padding:8px;">Dollar index broke 106</td></tr>
+  </tbody>
+</table>
+
+<h2>What I check next</h2>
+
+<p><b>First, Oracle's interest expense.</b> The financing terms on $135 billion of debt will show up in the next quarterly report. If interest expense grows faster than the $42 billion of new contracts, the backlog is revenue and the debt is a cost.</p>
+
+<p><b>Second, Nvidia's shipment guidance.</b> The question is whether the China halt is a one-off regulatory event and how much of the fourth-quarter revenue outlook it removes. A payment deferral would appear in the cash flow statement before anywhere else.</p>
+
+<p><b>Third, next month's core PPI.</b> Whether the 0.4% is a single month or a trend decides how much weight the 80% January probability carries. The dollar-won rate at 1,344.4 is the same signal in another market.</p>
+
+<h2>FAQ</h2>
+
+<p><b>Why did Oracle rise 9.86%?</b><br/>Cloud revenue grew 80% and infrastructure 146%, with $42 billion of new contracts from Google and Meta. The backlog grew faster than the burden of $135 billion of debt, and the stock closed up 9.86%.</p>
+
+<p><b>Why did Nvidia fall 3.59% while AMD rose 1.78%?</b><br/>Reports that some AI chip shipments to China were halted and that Amazon deferred payments by a year hit Nvidia specifically. It closed at $119.18, a 2026 low, while AMD rose 1.78% and Broadcom 0.53% on the same day.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 15, 2026; US Bureau of Labor Statistics November PPI; CME FedWatch. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/nvidia-307-jpmorgan-291-why-chips-and.html">Nvidia -3.07%, JPMorgan -2.91%: Why Chips and Banks Fell Together</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Oracle +9.86%, Nvidia -3.59%: Why the Same AI Trade Split","datePublished":"2026-12-16T08:15:00+09:00","dateModified":"2026-12-16T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Dec 15, 2026: the Dow fell 1.62% and the S&P 500 1.30%, yet Oracle rose 9.86% and Nvidia fell 3.59% to $119.18 as core PPI came in at +0.4%.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did Oracle rise 9.86 percent on December 15?","acceptedAnswer":{"@type":"Answer","text":"Cloud revenue grew 80 percent and infrastructure 146 percent, with 42 billion dollars of new contracts from Google and Meta. The backlog grew faster than the burden of 135 billion dollars of debt."}},{"@type":"Question","name":"Why did Nvidia fall 3.59 percent while AMD rose?","acceptedAnswer":{"@type":"Answer","text":"Reports that some AI chip shipments to China were halted and that Amazon deferred payments by a year hit Nvidia specifically. It closed at 119.18 dollars, a 2026 low, while AMD rose 1.78 percent."}}]}
+</script>
+</div>
