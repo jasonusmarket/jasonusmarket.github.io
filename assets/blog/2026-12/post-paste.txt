@@ -114,12 +114,6 @@ S&amp;P 500 <b>6,893.46</b> (-1.30%, 8개월 최저)<br>
 </p>
 </div>
 
-<p style="font-size:16.5px;line-height:1.85">첫째, <b>오라클의 이자비용</b>입니다. 부채 1,350억 달러의 조달 조건이 다음 분기에 어떻게 표시되는지 봅니다. 계약이 420억 달러 늘어도 이자비용이 그보다 빠르게 늘면, 계약은 매출이고 부채는 부담으로 남습니다.</p>
-
-<p style="font-size:16.5px;line-height:1.85">둘째, <b>엔비디아의 출하 가이던스</b>입니다. 중국 일부 출하 중단이 규제에 따른 일회성인지, 4분기 매출 전망에서 얼마나 깎이는지 확인합니다. 대금 유예 보도가 사실이라면 현금흐름표에서 먼저 보입니다.</p>
-
-<p style="font-size:16.5px;line-height:1.85">셋째, <b>근원 PPI의 다음 달 숫자</b>입니다. +0.4%가 한 달짜리인지 두 달 연속인지에 따라 1월 인상 확률 80%의 무게가 달라집니다. 원/달러 1,344.4원이 1,350원 위로 더 가는지도 같은 방향의 신호입니다.</p>
-
 <figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-16-1.png" alt="차분한 에디토리얼 사진 — 새벽 창가 책상과 노트" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/15 마감 블로그 사진 1</figcaption></figure>
 
 <figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-16-2.png" alt="차분한 에디토리얼 사진 — 해 질 무렵 도시의 빌딩 숲" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/15 마감 블로그 사진 2</figcaption></figure>
