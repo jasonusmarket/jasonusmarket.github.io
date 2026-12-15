@@ -1,0 +1,69 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;color:#1a1a1a;">
+
+<p><b>2026年12月15日（米国時間）のNY市場は、ダウが1.62%安の47,713.51（5営業日連続下落）、S&amp;P500が1.30%安の6,893.46（8カ月ぶり安値）、ナスダック総合が0.87%安の23,106.43、フィラデルフィア半導体指数が0.52%安で引けました。同じAI関連の中で、オラクルは9.86%高、エヌビディアは3.59%安の119.18ドルと2026年の安値を更新しています。2銘柄の差は13.45ポイントでした。</b>（出所：米国通常取引の終値、ET16:00、2026年12月15日）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-16-1.png" alt="冬の朝の光が差し込む木製の机、開いたノートとペン、コーヒーカップ" style="max-width:100%;height:auto;" /></p>
+
+<h2>同じAI関連で13ポイントの差</h2>
+
+<p>指数だけを見れば普通のリスクオフの一日です。ダウ1.62%安、S&amp;P500 1.30%安、ナスダック0.87%安で、半導体指数の下げは0.52%にとどまりました。情報があったのは指数の中身です。同じ日にオラクルが9.86%高、SKハイニックスADRが5.38%安となっています。</p>
+
+<p>私の見方では、この差はAI需要の判定ではありません。数字の種類と順序の違いです。一方は受注残が増えたと発表し、もう一方は出荷と代金回収が遅れていると報じられました。</p>
+
+<h2>オラクル+9.86%、受注残が債務を上回った日</h2>
+
+<p>オラクルの数字は3行でした。クラウド売上が80%増、インフラ部門が146%増、そしてグーグルとメタとの420億ドル規模の新規契約です。AI投資がピークだという懸念に対して、計算資源を買う側がまだ契約を結んでいるという直接の証拠になります。</p>
+
+<p>一方で負債は約1,350億ドルあります。データセンターを借入で建て、その上で売上を立てる構造なので、契約が増えるほど調達も増えます。市場は契約の伸びが債務の負担を上回ると判断し、9.86%の上昇になりました。この判断が誤りなら、最初に表れるのは支払利息です。</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-16-2.png" alt="夕暮れのビジネス街、灯りのともるガラス張りの高層ビル群" style="max-width:100%;height:auto;" /></p>
+
+<h2>エヌビディア-3.59%、出荷と回収が同時に遅れた</h2>
+
+<p>エヌビディアは119.18ドルで今年の安値を付けました。中国向けAIチップの一部出荷が停止したという報道は売る数字に、アマゾンが代金支払いを1年猶予したという報道は受け取る数字に影響します。出荷が遅れ、回収も遅れれば、同じ売上でも現金になる時期は後ろにずれます。</p>
+
+<p>同じAI半導体でもAMDは1.78%高、ブロードコムは0.53%高、マイクロンは0.49%高でした。売られたのは「AI半導体」という括りではなく、出荷と回収が遅れた特定企業の数字です。</p>
+
+<h2>コアPPI +0.4%、調達コストを再計算させる数字</h2>
+
+<p>同日発表の11月生産者物価は前月比-0.1%で予想通りでした。問題はコアPPIで、+0.4%と予想（+0.2%）の2倍でした。ニューヨーク連銀のウィリアムズ総裁は来年の追加引き締めに言及し、CMEフェドウォッチの1月利上げ確率は約80%に上がっています。</p>
+
+<p>金利の反応は逆でした。米10年債利回りは4.83%へ2〜3bp低下し、政策期待を映す2年債は4.68%へ5bp下げています。確率80%で金利が下がるのは、利上げがすでに価格に入っているという読み方もできます。ただドル指数は取引中に106を突破し、ドルウォンは1,344.4ウォンへ22.1ウォン上昇しました。借入で建てる側には、政策金利よりもこの為替と調達コストが先に効いてきます。</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">指標</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">終値・変化</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">一言</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">オラクル</td><td style="border:1px solid #ddd;padding:8px;">+9.86%</td><td style="border:1px solid #ddd;padding:8px;">クラウド+80%、契約420億ドル</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">エヌビディア</td><td style="border:1px solid #ddd;padding:8px;">119.18ドル（-3.59%）</td><td style="border:1px solid #ddd;padding:8px;">出荷・回収の報道で年初来安値</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ダウ</td><td style="border:1px solid #ddd;padding:8px;">47,713.51（-1.62%）</td><td style="border:1px solid #ddd;padding:8px;">5営業日連続下落</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P500</td><td style="border:1px solid #ddd;padding:8px;">6,893.46（-1.30%）</td><td style="border:1px solid #ddd;padding:8px;">8カ月ぶり安値</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.83%（-2〜3bp）</td><td style="border:1px solid #ddd;padding:8px;">PPI上振れでも金利は低下</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ドルウォン</td><td style="border:1px solid #ddd;padding:8px;">1,344.4（+22.1）</td><td style="border:1px solid #ddd;padding:8px;">ドル指数は106突破</td></tr>
+  </tbody>
+</table>
+
+<h2>次に確認すること</h2>
+
+<p><b>第一に、オラクルの支払利息。</b>1,350億ドルの負債の調達条件が次の四半期にどう表れるかを見ます。契約が420億ドル増えても、利息がそれより速く増えれば負担として残ります。</p>
+
+<p><b>第二に、エヌビディアの出荷ガイダンス。</b>中国の一部出荷停止が規制による一過性か、第4四半期の売上見通しがどれだけ削られるかを確認します。代金猶予が事実なら、先にキャッシュフロー計算書に出ます。</p>
+
+<p><b>第三に、来月のコアPPI。</b>+0.4%が1カ月だけか2カ月続くかで、1月利上げ確率80%の重みが変わります。新NISAで米株を持つ日本の投資家にとっては、ドルウォンではなくドル円の水準も同じ意味を持ちます。</p>
+
+<h2>FAQ</h2>
+
+<p><b>オラクルが9.86%上昇した理由は？</b><br/>クラウド売上が80%増、インフラが146%増え、グーグルとメタから420億ドルの新規契約を得たためです。1,350億ドルの負債負担を上回るペースで受注残が増えたと評価されました。</p>
+
+<p><b>同じAI半導体でエヌビディアだけが3.59%下落した理由は？</b><br/>中国向けAIチップの一部出荷停止と、アマゾンによる代金1年猶予の報道が重なったためです。119.18ドルで年初来安値を付け、同日AMDは+1.78%、ブロードコムは+0.53%でした。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">出所：2026年12月15日 米国通常取引の終値（ET16:00）、米労働統計局11月生産者物価、CMEフェドウォッチ。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連記事：<a href="https://jasonusmarketjp.blogspot.com/2026/12/307-29.html">エヌビディア-3.07%・銀行-2.9%、なぜ同時に下げたか</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"オラクル+9.86%、エヌビディア-3.59% 同じAIでなぜ分かれたか","datePublished":"2026-12-16T08:15:00+09:00","dateModified":"2026-12-16T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"12月15日のNY市場はダウ-1.62%、S&P500-1.30%と5日続落する中、オラクルは+9.86%、エヌビディアは-3.59%と分かれました。コアPPI+0.4%が予想の2倍となった日の記録です。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"オラクルが9.86%上昇した理由は何ですか","acceptedAnswer":{"@type":"Answer","text":"クラウド売上が80%増、インフラが146%増え、グーグルとメタから420億ドルの新規契約を得たためです。1,350億ドルの負債負担を上回るペースで受注残が増えたと評価されました。"}},{"@type":"Question","name":"同じAI半導体でエヌビディアだけが下落した理由は何ですか","acceptedAnswer":{"@type":"Answer","text":"中国向けAIチップの一部出荷停止と、アマゾンによる代金1年猶予の報道が重なったためです。119.18ドルで年初来安値を付け、同日AMDは1.78%高でした。"}}]}
+</script>
+</div>
