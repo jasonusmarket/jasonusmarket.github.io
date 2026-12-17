@@ -1,0 +1,63 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 16, 2026, the Dow rose 0.43% to 47,916.42, snapping a five-day losing streak, while the S&amp;P 500 gained 1.17% to 6,974.08 and the Nasdaq Composite climbed 1.48% to 23,448.50. The Philadelphia Semiconductor Index surged 5.99% with all 30 components up. The same day, the 10-year Treasury yield rose to 4.90% and the dollar-won rate closed at 1,350.0.</b> (Source: US regular session close, 4:00 p.m. ET, December 16, 2026.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-17-1.png" alt="Winter dawn light falling on a wooden desk with an open notebook, a pen and a cup of coffee" style="max-width:100%;height:auto;" /></p>
+
+<h2>One rally, two speeds</h2>
+
+<p>The whole market rose, but not at the same speed. The Dow, light on semiconductors, added only 0.43%, and the S&amp;P 500 still sits 10.8% below its October 6 record of 7,818.93. What moved the day was concentrated in chips. My reading: the rally has two kinds of fuel, a confirmed contract and unconfirmed expectations, and telling them apart is the whole job this week.</p>
+
+<h2>Micron +7.87%: the Apple contract</h2>
+
+<p>The headline was an $8.5 billion agreement between Apple and Micron for memory used in Apple's in-house 5G modems. It covers the first US production of LPDDR5X at Micron's Manassas, Virginia plant, with output beginning in 2028 and running beyond 2030. Micron will add more than $1 billion in Virginia, taking its total there past $3.5 billion and supporting over 3,100 jobs. Micron closed 7.87% higher at $801.79, and SK Hynix ADR rose 9.27%.</p>
+
+<p>The contract is real, but the supply starts in 2028. What the stock price reflects today is the demand signal, and that signal gets tested the next morning: Micron reports on December 18, Korea time, against guidance set in September of $61.5 billion in revenue (plus or minus $1.5 billion) and $38.15 in adjusted EPS (plus or minus $1.00).</p>
+
+<h2>Nvidia +3.41%: a bounce off a 52-week low</h2>
+
+<p>Nvidia closed at $123.28, up 3.41%, a day after touching a 52-week low. Around it, AMD rose 9.30%, Qualcomm 7.69% and Intel 4.50%. Jabil surged 20.99% after raising full-year guidance. Bloomberg reported that Anthropic is in talks to raise $17 billion to purchase Nvidia chips, which is a demand story, while a report via China's Foreign Ministry that President Trump signaled intent to expand semiconductor exports to China at the G20 summit is still an expectation. The White House has not officially confirmed the remark.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-17-2.png" alt="Glass office towers in a business district at dusk with warm lit windows under an overcast sky" style="max-width:100%;height:auto;" /></p>
+
+<h2>Rates and the dollar did not ease</h2>
+
+<p>Stocks rallied while funding conditions tightened. The 10-year Treasury yield rose 6bp to 4.90% and the 2-year to 4.71%, with the odds of a January hike around 82%. The dollar index touched 106.65 intraday, a 21-month high, and the dollar-won rate rose 5.6 won to 1,350.0 after touching 1,356.7. WTI crude rose about 3%. For anyone building with borrowed dollars, the cost side of the ledger did not improve with the tape.</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Asset</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Close</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Micron</td><td style="border:1px solid #ddd;padding:8px;">$801.79 (+7.87%)</td><td style="border:1px solid #ddd;padding:8px;">$8.5B Apple deal, supply from 2028</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">SOX</td><td style="border:1px solid #ddd;padding:8px;">9,369.93 (+5.99%)</td><td style="border:1px solid #ddd;padding:8px;">All 30 components up</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nvidia</td><td style="border:1px solid #ddd;padding:8px;">$123.28 (+3.41%)</td><td style="border:1px solid #ddd;padding:8px;">Bounce after a 52-week low</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Jabil</td><td style="border:1px solid #ddd;padding:8px;">+20.99%</td><td style="border:1px solid #ddd;padding:8px;">Raised guidance did the lifting</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dow</td><td style="border:1px solid #ddd;padding:8px;">47,916.42 (+0.43%)</td><td style="border:1px solid #ddd;padding:8px;">Five-day losing streak snapped</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.90% (+6bp)</td><td style="border:1px solid #ddd;padding:8px;">Yields rose into the rally</td></tr>
+  </tbody>
+</table>
+
+<h2>Three checks for the account</h2>
+
+<p><b>First, separate contract from expectation.</b> The Apple-Micron deal is signed and numbered. The China export remarks are a statement reported by China's Foreign Ministry, awaiting official confirmation, and the Anthropic raise is a Bloomberg report of talks. A rebound priced on all three at once is more fragile than it looks.</p>
+
+<p><b>Second, do not chase ahead of earnings.</b> Micron reports on December 18 KST. The test is simple: actual results against the September guidance of $61.5 billion (±$1.5 billion) in revenue and $38.15 (±$1.00) in adjusted EPS.</p>
+
+<p><b>Third, watch whether rates and the dollar let the rally breathe.</b> A 4.90% 10-year yield and a 1,350-won dollar are the same signal in two markets. If they keep climbing, the parts of the rally standing on expectation alone move first.</p>
+
+<h2>FAQ</h2>
+
+<p><b>Why did Micron jump 7.87%?</b><br/>Apple and Micron announced an $8.5 billion agreement for US-made memory for Apple's 5G modems, with production at the Manassas, Virginia plant starting in 2028. Micron closed at $801.79.</p>
+
+<p><b>Why did yields rise on a rally day?</b><br/>Rate-hike expectations held. The 10-year rose 6bp to 4.90%, the January hike probability sits near 82%, and the dollar index touched a 21-month high of 106.65 intraday while the dollar-won rate closed at 1,350.0.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 16, 2026; Apple and Micron press materials; China Foreign Ministry readout via reports; US Treasury yields; CME FedWatch. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/oracle-986-nvidia-359-why-same-ai-trade.html">Oracle +9.86%, Nvidia -3.59%: Why the Same AI Trade Split</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Micron +7.87% on $8.5B Apple Deal: Why Semiconductors Rebounded While Rates Rose","datePublished":"2026-12-17T08:15:00+09:00","dateModified":"2026-12-17T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Dec 16, 2026: the Dow rose 0.43% and the S&P 500 1.17% as the SOX jumped 5.99% on Apple's $8.5B Micron deal, while the 10-year yield rose to 4.90%.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did Micron jump 7.87 percent on December 16?","acceptedAnswer":{"@type":"Answer","text":"Apple and Micron announced an 8.5 billion dollar agreement for US-made memory for Apple's 5G modems, with production at the Manassas, Virginia plant starting in 2028. Micron closed at 801.79 dollars, up 7.87 percent."}},{"@type":"Question","name":"Why did Treasury yields rise on a rally day?","acceptedAnswer":{"@type":"Answer","text":"Rate-hike expectations held. The 10-year yield rose 6 basis points to 4.90 percent, the January hike probability sits near 82 percent, and the dollar index touched a 21-month high of 106.65 intraday."}}]}
+</script>
+</div>
