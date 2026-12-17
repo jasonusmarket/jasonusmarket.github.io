@@ -1,0 +1,141 @@
+<p style="font-size:17px;line-height:1.8">12월 16일(수) 뉴욕증시는 세 지수가 모두 올랐습니다. 다우존스는 0.43% 오른 47,916.42로 5거래일 연속 하락을 끊었고, S&amp;P 500은 1.17% 오른 6,974.08, 나스닥 종합은 1.48% 오른 23,448.50으로 마감했습니다. 반도체는 필라델피아 지수 기준 5.99% 올라 30개 구성 종목이 전부 상승했습니다. 그런데 같은 날 미 10년물은 4.90%로 올랐고 원/달러는 1,350.0원이었습니다. (2026년 12월 16일 미국 정규장 ET 16:00 종가 기준)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+애플이 마이크론과 미국 내 5G 모뎀용 메모리 85억 달러 계약을 맺은 날입니다(2028년 공급 시작). 마이크론은 +7.87%, AMD는 +9.30%, 어제 52주 신저가를 기록했던 엔비디아는 +3.41%로 반등했습니다. 다만 미 10년물은 4.90%(+6bp), 달러인덱스는 장중 106.65로 21개월 최고라 조달 환경은 그대로입니다. 반등의 재료가 계약인지 기대인지 구분하는 것이 이날의 확인 지점이었습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/16 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>47,916.42</b> (+0.43%, 5거래일 연속 하락 끊음)<br>
+S&amp;P 500 <b>6,974.08</b> (+1.17%)<br>
+나스닥 종합 <b>23,448.50</b> (+1.48%)<br>
+필라델피아 반도체 <b>9,369.93</b> (+5.99%, 30개 종목 전부 상승)<br>
+미 10년물 <b>4.90%</b> (+6bp) · 2년물 <b>4.71%</b> (+4bp)<br>
+원/달러 <b>1,350.0원</b> (+5.6원, 이틀 연속 상승) · 달러인덱스 장중 <b>106.65</b> (21개월 최고)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>마이크론 +7.87%</b> ($801.79). 애플과 85억 달러 규모 메모리 계약(버지니아 매너서스 공장, 2028년 생산 시작, LPDDR5X 첫 미국 생산)이 나왔습니다.<br>
+2. <b>반도체 지수 +5.99%</b>. AMD +9.30%·퀄컴 +7.69%·SK하이닉스 ADR +9.27%·재블 +20.99%였고, 어제 52주 신저가였던 엔비디아도 +3.41%로 돌아섰습니다.<br>
+3. <b>금리·달러는 그대로</b>. 10년물 4.90%(+6bp), 1월 인상 확률 82% 안팎, 달러인덱스 장중 106.65(21개월 최고), 원/달러 1,350.0원(+5.6원). 유가(WTI)는 약 3% 올랐습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-17-1.png" alt="카드뉴스 1장 — 반도체 +5.99%와 마이크론 +7.87% 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/16 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-17-2.png" alt="카드뉴스 2장 — 계약이 만든 숫자와 기대가 만든 숫자" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/16 마감 카드뉴스 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">반도체 +5.99%, 하루 만에 방향이 바뀐 이유 세 가지</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이틀 연속 하락하던 장이 세 지수 동반 상승으로 돌아선 날입니다. 재료는 세 가지였습니다. 첫째는 애플과 마이크론의 85억 달러 계약, 둘째는 G20 회담 자리에서 트럼프 대통령이 중국에 반도체를 더 수출할 뜻을 밝혔다는 보도(중국 외교부 발언 기준, 백악관 공식 확인 전), 셋째는 AI 서버 제조사 재블의 연간 가이던스 상향과 앤트로픽이 엔비디아 칩 구매 자금 170억 달러 조달을 논의한다는 보도까지입니다. 제가 보기엔 첫째는 계약이고, 둘째와 셋째는 아직 기대입니다.</p>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">12/16 마감 숫자</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">종목·지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">마감·등락</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>마이크론</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$801.79 (+7.87%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">애플 85억 달러 계약, 2028년 공급 시작</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>반도체(SOX)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">9,369.93 (+5.99%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">30개 종목 전부 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>엔비디아</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$123.28 (+3.41%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">52주 신저가 다음 날 반등</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>재블</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">+20.99%</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">가이던스 상향이 직접 만든 숫자</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">47,916.42 (+0.43%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5일 연속 하락 끊음</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원/달러</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,350.0원 (+5.6원)</td>
+<td style="padding:10px 4px;word-break:keep-all;">달러 강세에 이틀 연속 상승</td>
+</tr>
+</tbody>
+</table>
+
+<p style="font-size:16.5px;line-height:1.85">다만 온도 차는 분명했습니다. 반도체 비중이 작은 다우는 0.43% 오르는 데 그쳤고, S&amp;P 500은 여전히 10월 6일 고점(7,818.93)보다 10.8% 아래에 있습니다. 반등이 반도체 한 업종에 몰려 있다는 뜻입니다. 지수가 얼마나 올랐는지보다, 올라간 종목들의 이유가 무엇인지가 이날의 정보였습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">마이크론 +7.87%, 계약 다음은 내일 아침 실적입니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">계약 내용은 이렇습니다. 애플이 자체 5G 모뎀에 들어갈 메모리를 마이크론 버지니아 매너서스 공장에서 조달하는데, 규모는 약 85억 달러입니다. 마이크론의 1알파 공정으로 만드는 LPDDR5X로, 미국에서 처음 생산되는 저전력 DRAM입니다. 생산은 2028년에 시작해 2030년 이후까지 이어지며, 마이크론은 버지니아에 10억 달러 이상을 추가 투자해 주 내 총 투자를 35억 달러 이상으로 늘킵니다. 3,100여 개 일자리를 만든다는 설명도 함께 나왔습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">시장이 이 계약에서 읽은 것은 '계산 자원 수요가 메모리로도 이어진다'는 신호였습니다. 마이크론은 801.79달러로 마쳤고, 메모리 쪽에서는 SK하이닉스 ADR이 9.27% 올랐습니다. 다만 이 계약의 실제 공급은 2028년부터입니다. 지금 주가에 반영된 것은 계약이 아니라 계약이 시사하는 수요 기대이고, 그 기대는 내일 아침 실적에서 시험대에 오릅니다. 마이크론 실적 발표는 한국시간 18일(목) 아침입니다. 회사가 9월에 제시한 가이던스는 매출 615억 달러(±15억), 조정 EPS 38.15달러(±1.00)입니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-17-3.png" alt="카드뉴스 3장 — 10년물 4.90%와 원/달러 1,350원" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/16 마감 카드뉴스 3</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">엔비디아 +3.41%, 신저가 다음 날 반등은 무엇이 달랐나</h2>
+
+<p style="font-size:16.5px;line-height:1.85">엔비디아는 전날 52주 신저가를 기록한 뒤 3.41% 오른 123.28달러로 마쳤습니다. 전날까지 갈라졌던 방향이 뒤집힌 날이라, 같은 섹터 안에서도 이유가 제각각이었습니다. AMD +9.30%, 퀄컴 +7.69%, 인텔 +4.50%, 재블 +20.99%입니다. 앞서 언급한 앤트로픽 170억 달러 조달 보도는 엔비디아 칩 구매 자금이라는 점에서 직접적인 수요 이야기고, 중국 수출 발언은 아직 기대에 가깝습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">반등했지만 금리와 달러는 그대로입니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">주가는 올랐는데 조달 환경은 안 완화됐습니다. 미 10년물은 4.90%로 6bp 올랐고, 2년물은 4.71%입니다. CME 페드워치 기준 1월 인상 확률은 82% 안팎입니다. 달러인덱스는 장중 106.65까지 올라 지난해 3월 이후 21개월 만에 최고를 썼고, 원/달러는 1,350.0원으로 5.6원 더 올라 이틀간 약 30원 상승분을 만들었습니다. 장중 고점은 1,356.7원이었습니다. 유가도 WTI 기준 약 3% 올라 인플레이션 쪽 부담은 유지되고 있습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 반등은 'AI 수요 확인'과 '정책 기대'가 한 장에 같이 담긴 하루입니다. 계약은 숫자로 확인됐지만, 수출 완화와 앤트로픽 조달은 아직 발언과 보도 단계입니다. 그래서 저는 오늘 방향을 정하는 대신, 이 차이를 계좌에서 확인하는 순서를 적어 두겠습니다. 이번 3부작의 마지막입니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-17-4.png" alt="카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/16 마감 카드뉴스 4</figcaption></figure>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 이번 주에 확인할 세 가지</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>마이크론 실적(18일 아침)</b>. 매출 가이던스 615억 달러(±15억) 대비 결과와, 애플 계약이 가이던스에 이미 반영됐는지 여부입니다.<br>
+2. <b>중국 수출 발언의 공식화</b>. 중국 외교부 발언만 있는 상태입니다. 백악관이나 상무부의 공식 확인이 나오는지, 품목과 규제 변경이 구체화되는지 봅니다.<br>
+3. <b>금리·달러의 다음 방향</b>. 10년물 4.90%와 원/달러 1,350원이 안정되는지, 더 올라 반등의 발목을 잡는지입니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-17-1.png" alt="차분한 에디토리얼 사진 — 겨울 아침 창가 책상과 노트" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/16 마감 블로그 사진 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-17-2.png" alt="차분한 에디토리얼 사진 — 해 질 무렵 도시의 빌딩 숲" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/16 마감 블로그 사진 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 마이크론 실적(한국시간 18일 아침)이 매출 가이던스 615억 달러(±15억)·조정 EPS 38.15달러(±1.00)를 충족하는지.<br>
+2. 중국 반도체 수출 완화 발언이 백악관 공식 입장으로 확인되는지, 품목·규제가 구체화되는지.<br>
+3. 미 10년물 4.90%와 원/달러 1,350.0원의 방향이 반등을 지탱하는지 아닌지.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">하루에 반도체가 6% 넘게 오르면 사고 싶어지는 게 보통입니다. 저는 오늘 그 충동 대신 세 가지를 적어 두었습니다. 반등의 재료가 계약인지 기대인지, 기대라면 어떤 숫자가 나와야 확인이 되는지, 그리고 금리와 달러가 그 기대를 지탱해 주는지. 방향은 실적이 알려주겠지요.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">참고: 2026년 12월 16일 미국 정규장 마감 데이터(ET 16:00), 애플·마이크론 공식 보도자료, 중국 외교부 발언 보도, 미 재무부 금리, CME 페드워치. 이 글은 개인 투자 기록이며 특정 종목의 매수·매도를 권유하지 않습니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">함께 보면 좋은 글<br>
+· <a href="https://infj.tistory.com/311">오라클 +9.86%, 엔비디아 -3.59% 왜 갈렸나 (AI 자금조달 ②)</a><br>
+· <a href="https://infj.tistory.com/305">엔비디아 -3.07%·은행 -2.9%, 왜 함께 빠졌나 (AI 자금조달 ①)</a></p>
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 마이크론이 7.87% 오른 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 애플과 미국 내 5G 모뎀용 메모리 85억 달러 계약을 맺었기 때문입니다. 버지니아 매너서스 공장 제품으로 2028년 공급이 시작되고, 마이크론은 801.79달러로 마쳤습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 반도체지수가 하루에 5.99%나 오를 수 있었던 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 30개 구성 종목이 전부 상승했습니다. 애플 계약과 G20 회담 자리의 중국 수출 완화 발언(아직 공식 확인 전), 재블 가이던스 상향이 겹쳤고 지수는 9,369.93에 도달했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 주가가 올랐는데 금리와 달러는 왜 그대로인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 금리 인상 기대가 유지됐기 때문입니다. 10년물은 4.90%(+6bp), 1월 인상 확률은 82% 안팎이고 달러인덱스는 장중 106.65로 21개월 최고, 원/달러는 1,350.0원을 기록했습니다.</p>
