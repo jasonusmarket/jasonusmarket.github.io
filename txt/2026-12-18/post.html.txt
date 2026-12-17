@@ -1,0 +1,137 @@
+<p style="font-size:17px;line-height:1.8">12월 17일(목) 뉴욕증시는 네 지수가 모두 크게 올랐습니다. 다우존스는 2.21% 오른 48,973.79, S&amp;P 500은 3.19% 오른 7,196.60으로 올해 두 번째로 큰 일간 상승폭을 기록했습니다. 나스닥 종합은 4.14% 오른 24,420.18, 필라델피아 반도체 지수는 8.65% 오른 10,180.03입니다. 그런데 장이 끝난 뒤 마이크론이 시간외에서 5~6% 밀렸습니다. 회계 분기 매출이 636억 달러로 사상 최대였던 날이었습니다. (2026년 12월 17일 미국 정규장 ET 16:00 종가 기준, 시간외는 이후 흐름)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+삼성전자의 미국 텍사스 반도체 투자 확대(최대 1,330억 달러) 발표와 대중국 수출 통제 완화 기대가 겹치며 AI·반도체주가 이틀째 급등했습니다. 엔비디아는 +11.75%($137.77), AMD +11.60%, 마이크론 +7.24%($859.81)였습니다. 그런데 마감 뒤 마이크론은 1분기 매출 636억 달러(+366% YoY)와 2분기 가이던스 680억 달러를 내고도 시간외에서 5~6% 빠졌습니다. 좋은 숫자와 오른 가격은 같은 말이 아니라는 것을 보여준 하루입니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/17 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>48,973.79</b> (+2.21%, +1,057.37p)<br>
+S&amp;P 500 <b>7,196.60</b> (+3.19%, +222.52p, 올해 두 번째 큰 상승)<br>
+나스닥 종합 <b>24,420.18</b> (+4.14%, +971.68p)<br>
+필라델피아 반도체 <b>10,180.03</b> (+8.65%, +810.10p, 이틀 연속 급등)<br>
+미 10년물 <b>4.99%</b> (+9bp, 5% 목전)<br>
+WTI <b>81.51달러</b> · 원/달러(17일 주간 마감) <b>1,344.8원</b> (-5.2원)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>나스닥 +4.14%</b>. 반도체 지수는 +8.65%로 10,180.03을 기록했고, 엔비디아 +11.75%·AMD +11.60%·브로드컴 +7.87%·SK하이닉스 ADR +6.60%가 함께 올랐습니다.<br>
+2. <b>재료는 투자 발표와 기대</b>. 삼성전자의 텍사스 투자 확대(최대 1,330억 달러)는 발표된 계획이고, 중국 수출 통제 완화는 아직 기대 단계입니다.<br>
+3. <b>마이크론 시간외 -5~6%</b>. 1분기 매출 636억 달러(전년 대비 +366%)·2분기 가이던스 680억 달러에도 차익실현과 웰스파고 투자의견 하향으로 $809~814선까지 밀렸습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-18-1.png" alt="카드뉴스 1장 — 나스닥 +4.14%와 마이크론 시간외 -6% 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/17 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-18-2.png" alt="카드뉴스 2장 — 같은 날 오른 숫자와 오르지 못한 가격" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/17 마감 카드뉴스 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">하루에 4% 넘게 오른 날, 재료는 두 갈래였습니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이날 상승의 출발점은 공급 쪽 뉴스였습니다. 삼성전자가 미국 텍사스 반도체 투자를 최대 1,330억 달러까지 늘리는 계획을 내놓았고, 여기에 대중국 수출 통제가 완화될 수 있다는 기대가 붙었습니다. 전날부터 이어진 AI·반도체 매수세가 여기에 힘을 받아 지수 전체를 끌어올렸습니다. 반도체 비중이 작은 다우도 2% 넘게 올랐다는 점에서, 이날은 업종 순환이 아니라 지수 전체의 위험 선호 회복에 가까웠습니다.</p>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">12/17 마감 숫자</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">종목·지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">마감·등락</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">24,420.18 (+4.14%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">+971.68p, 네 지수 중 최대 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>반도체(SOX)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">10,180.03 (+8.65%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">이틀 연속 급등, 1만 선 회복</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>엔비디아</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$137.77 (+11.75%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">이틀째 두 자릿수 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>마이크론</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$859.81 (+7.24%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">정규장 상승 뒤 시간외 -5~6%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">4.99% (+9bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">주가와 함께 금리도 상승</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원/달러</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,344.8원 (-5.2원)</td>
+<td style="padding:10px 4px;word-break:keep-all;">주간 마감 기준 원화 강세</td>
+</tr>
+</tbody>
+</table>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 상승은 두 갈래 재료가 한 방향으로 겹친 결과입니다. 하나는 실제로 집행될 투자 계획이고, 다른 하나는 아직 문서로 확인되지 않은 기대입니다. 둘 다 주가를 올리는 데는 유효하지만, 확인되는 시점과 속도가 다릅니다. 그래서 저는 지수 등락보다 종목별로 어느 재료에 올랐는지를 먼저 적어 두는 편입니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">마이크론 636억 달러, 실적은 사상 최대인데 시간외 -6%</h2>
+
+<p style="font-size:16.5px;line-height:1.85">마이크론은 정규장에서 7.24% 오른 859.81달러로 마감했습니다. 그리고 마감 뒤 1분기 매출 636억 달러(전년 대비 +366%), 2분기 가이던스 680억 달러를 내놓았습니다. 숫자만 보면 시장 예상을 웃도는 호실적입니다. 그런데 주가는 시간외에서 809~814달러선까지 밀리며 5~6% 하락했습니다. 최근 급등분에 대한 차익실현과 웰스파고의 투자의견 하향이 겹친 결과로 보도됐습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">같은 시간 엔비디아와 AMD도 시간외에서 소폭 약세로 돌아섰습니다. 실적이 나쁘지 않은데 팔린 이유는 하나입니다. 이날 정규장까지 오른 가격이 이미 그 숫자를 상당 부분 반영하고 있었기 때문입니다. 실적 발표는 과거 분기의 확인이고, 주가는 다음 분기의 기대를 먼저 사는 시장입니다. 이날 마이크론은 확인과 기대의 간격을 숫자로 보여줬습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-18-3.png" alt="카드뉴스 3장 — 마이크론 실적과 시간외 하락, 금리 4.99%" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/17 마감 카드뉴스 3</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">금리 4.99%, 주가와 같이 올랐다는 점을 봐야 합니다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이날 미 10년물은 4.99%로 9bp 올라 5%에 거의 닿았습니다. 보통 금리 상승은 성장주에 부담인데, 이날은 주가와 금리가 같은 방향으로 움직였습니다. 유가는 WTI 기준 81.51달러였고, 원/달러는 주간 마감 기준 1,344.8원으로 5.2원 내렸습니다. 달러 약세와 위험 선호가 함께 나타난 하루였다는 뜻입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">다만 10년물 4.99%는 5% 문턱에 붙어 있는 수준입니다. 투자 발표와 수출 완화 기대가 가라앉고 금리가 다시 위로 향하면, 이틀 동안 오른 가격이 먼저 흔들릴 수 있습니다. 저는 이 조합을 다음 주에 확인할 첫 번째 조건으로 두고 있습니다. 지수가 얼마나 더 오르는지보다, 금리가 5%를 넘어서는지가 먼저 보일 것 같습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-18-4.png" alt="카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/17 마감 카드뉴스 4</figcaption></figure>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 다음에 확인할 세 가지</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>마이크론 시간외 하락이 정규장으로 이어지는지</b>. 636억 달러 매출과 680억 달러 가이던스에도 팔렸다면, 다음 분기 가이던스 상향 여지가 남았는지를 봅니다.<br>
+2. <b>10년물 5% 돌파 여부</b>. 4.99%에서 5%를 넘고 유지되면, 이틀 오른 성장주 가격에 부담이 먼저 닿습니다.<br>
+3. <b>수출 통제 완화의 문서화</b>. 발표·보도 단계인 재료가 실제 규정 변경으로 확인되는지가 삼성 투자 계획의 수혜 범위를 가릅니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-18-1.png" alt="차분한 에디토리얼 사진 — 새벽 창가 책상과 계산기" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/17 마감 블로그 사진 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-18-2.png" alt="차분한 에디토리얼 사진 — 해 질 무렵 도시의 빌딩 숲" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/17 마감 블로그 사진 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 마이크론 주가가 시간외 809~814달러 흐름을 정규장에서 회복하는지, 아니면 차익실현이 이어지는지.<br>
+2. 미 10년물 4.99%가 5%를 넘어서는지, 넘어서면 성장주 가격이 어떻게 반응하는지.<br>
+3. 중국 수출 통제 완화가 보도·발언 단계를 지나 실제 규정 변경으로 확인되는지.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">지수가 4% 오르면 계좌가 좋아 보입니다. 저는 오늘 그 숫자보다 마이크론 시간외 -6%를 더 오래 봤습니다. 사상 최대 실적에도 팔렸다는 사실은, 가격이 얼마나 먼저 올라 있었는지를 알려주는 신호이기 때문입니다. 다음에 같은 장이 오면 저는 오른 이유의 종류부터 적어 두려고 합니다.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">참고: 2026년 12월 17일 미국 정규장 마감 데이터(ET 16:00), 삼성전자 투자 계획 발표 보도, 마이크론 실적 발표 보도, 미 재무부 금리, 주간 환율 마감. 이 글은 개인 투자 기록이며 특정 종목의 매수·매도를 권유하지 않습니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">함께 보면 좋은 글<br>
+· <a href="https://infj.tistory.com/317">마이크론 +7.87%, 반도체 +6% 반등에서 계좌가 지킬 세 가지 (AI 자금조달 ③)</a><br>
+· <a href="https://infj.tistory.com/311">오라클 +9.86%, 엔비디아 -3.59% 왜 갈렸나 (AI 자금조달 ②)</a></p>
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 나스닥이 하루에 4.14%나 오른 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 삼성전자의 텍사스 반도체 투자 확대(최대 1,330억 달러)와 대중국 수출 통제 완화 기대가 겹쳤기 때문입니다. 나스닥은 24,420.18(+4.14%), 반도체 지수는 10,180.03(+8.65%)으로 마감했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 마이크론은 좋은 실적을 냈는데 왜 시간외에서 빠졌나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 1분기 매출 636억 달러(+366%)와 2분기 가이던스 680억 달러가 이미 주가에 반영돼 있었기 때문입니다. 정규장에서 7.24% 오른 859.81달러로 마친 뒤 시간외에서 809~814달러선까지 5~6% 밀렸습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 금리가 5%에 가까운데 주가가 오르는 게 이상하지 않나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 이날은 주가와 금리가 같이 올랐습니다. 10년물은 4.99%(+9bp)였고 원/달러는 1,344.8원으로 5.2원 내렸습니다. 달러 약세와 위험 선호가 겹치면 금리 상승이 곧 하락 요인은 아니라는 것을 보여준 사례입니다.</p>
