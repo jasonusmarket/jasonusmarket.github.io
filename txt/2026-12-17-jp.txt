@@ -1,0 +1,63 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;color:#1a1a1a;">
+
+<p><b>2026年12月16日（米国時間）のNY市場は、主要3指数がそろって上昇しました。ダウは0.43%高の47,916.42で5営業日続落を止め、S&amp;P500は1.17%高の6,974.08、ナスダック総合は1.48%高の23,448.50。フィラデルフィア半導体株指数（SOX）は5.99%高の9,369.93で、構成30銘柄がすべて上昇しました。ただし米10年債利回りは4.90%（+6bp）へ上昇し、ドル/ウォンは1,350.0ウォンで終えています。</b>（出所：米国通常取引の終値、ET16:00、2026年12月16日）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-17-1.png" alt="冬の朝の光が差し込む木製の机、開いたノートとペン、コーヒーカップ" style="max-width:100%;height:auto;" /></p>
+
+<h2>同じ上昇でも速度が違う</h2>
+
+<p>市場全体は上がりましたが、上がり方は一様ではありません。半導体の比率が低いダウは0.43%にとどまり、S&amp;P500は10月6日の最高値（7,818.93）からまだ10.8%低い位置にあります。動いたのは半導体に集中していました。私の見方では、この反発には「確定した契約」と「未確認の期待」という2種類の燃料があり、この2つを切り分けることが今週の確認ポイントです。</p>
+
+<h2>マイクロン+7.87%、アップルとの85億ドル契約</h2>
+
+<p>最大の材料は、アップルが自社製5Gモデム用メモリをマイクロンと85億ドル規模で調達する契約です。バージニア州マナサス工場でLPDDR5Xの米国初生産を行い、生産は2028年に始まり2030年以降も続きます。マイクロンは同州に10億ドル以上を追加投資し、州内総投資は35億ドル超、3,100人以上の雇用が生まれる見込みです。マイクロンは7.87%高の801.79ドル、SKハイニックスADRは9.27%高で終えました。</p>
+
+<p>契約自体は確定ですが、供給開始は2028年です。いま株価に織り込まれているのは需要の期待であり、その期待は翌朝の決算で試されます。マイクロンの決算発表は韓国時間の18日朝。9月に提示されたガイダンスは売上高615億ドル（±15億ドル）、調整後EPS 38.15ドル（±1.00ドル）です。</p>
+
+<h2>エヌビディア+3.41%、52週安値の翌日に反発</h2>
+
+<p>エヌビディアは前日に52週安値を付けた後、3.41%高の123.28ドルで反発しました。周囲ではAMDが+9.30%、クアルコムが+7.69%、インテルが+4.50%。ジェイビルは通年ガイダンス引き上げで+20.99%です。ブルームバーグは、アンソロピックがエヌビディアチップ購入のために170億ドルの調達を協議していると報じました。これは需要の話です。一方、G20の夕食会でトランプ大統領が中国向け半導体輸出拡大の意向を示したというのは中国外務省の発言をもとにした報道で、ホワイトハウスの公式確認はまだありません。</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-17-2.png" alt="夕暮れのビジネス街、灯りのともるガラス張りの高層ビル群" style="max-width:100%;height:auto;" /></p>
+
+<h2>金利とドルは易くなっていない</h2>
+
+<p>株価は上がりましたが、調達環境は緩んでいません。米10年債利回りは4.90%（+6bp）、2年債は4.71%で、1月利上げ確率は82%前後です。ドルインデックスは取引中に106.65（21カ月ぶり高値）をつけ、ドル/ウォンは一時1,356.7ウォンまで上がった後、1,350.0ウォン（+5.6ウォン）で終えました。WTI原油も約3%上昇しています。借入で作る側には、この金利と為替が先に効いてきます。</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">指標</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">終値・変化</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">一言</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">マイクロン</td><td style="border:1px solid #ddd;padding:8px;">801.79ドル（+7.87%）</td><td style="border:1px solid #ddd;padding:8px;">アップル85億ドル契約、2028年供給開始</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">半導体（SOX）</td><td style="border:1px solid #ddd;padding:8px;">9,369.93（+5.99%）</td><td style="border:1px solid #ddd;padding:8px;">構成30銘柄すべて上昇</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">エヌビディア</td><td style="border:1px solid #ddd;padding:8px;">123.28ドル（+3.41%）</td><td style="border:1px solid #ddd;padding:8px;">52週安値の翌日に反発</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ジェイビル</td><td style="border:1px solid #ddd;padding:8px;">+20.99%</td><td style="border:1px solid #ddd;padding:8px;">ガイダンス引き上げが直接の材料</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ダウ</td><td style="border:1px solid #ddd;padding:8px;">47,916.42（+0.43%）</td><td style="border:1px solid #ddd;padding:8px;">5営業日続落を止める</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.90%（+6bp）</td><td style="border:1px solid #ddd;padding:8px;">反発の日にも利回りは上昇</td></tr>
+  </tbody>
+</table>
+
+<h2>口座で確認する3つのこと</h2>
+
+<p><b>第一に、契約と期待を切り分ける。</b>アップルとマイクロンの契約は署名済みの数字です。中国輸出の発言は外務省の説明を伝えた報道で公式確認前、アンソロピックの調達も協議の報道段階です。3つをまとめて買われた反発は、見た目より壊れやすい。</p>
+
+<p><b>第二に、決算前の追随しない。</b>マイクロンは韓国時間18日に発表。9月のガイダンス（売上高615億ドル±15億、調整後EPS 38.15ドル±1.00）に対する実績を確認してから判断します。</p>
+
+<p><b>第三に、金利とドルが反発を支えるかを見る。</b>10年債4.90%とドル/ウォン1,350ウォンは、同じ合図を別の市場が示しているだけです。さらに上がれば、期待だけで立っている部分が先に揺れます。</p>
+
+<h2>FAQ</h2>
+
+<p><b>マイクロンが7.87%上昇した理由は？</b><br/>アップルと米国産メモリの85億ドル契約を結んだためです。バージニア州マナサス工場から2028年に供給が始まり、終値は801.79ドルでした。</p>
+
+<p><b>上昇した日に金利はなぜ上がったのですか？</b><br/>利上げ観測が変わらなかったためです。10年債は+6bpの4.90%、1月利上げ確率は82%前後で、ドルインデックスは一時106.65と21カ月ぶりの高値をつけました。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">出所：2026年12月16日 米国通常取引の終値（ET16:00）、アップル・マイクロン発表資料、中国外務省発言の報道、米財務省、CMEフェドウォッチ。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連記事：<a href="https://jasonusmarketjp.blogspot.com/2026/12/307-29.html">エヌビディア-3.07%・銀行-2.9%、なぜ同時に下げたか</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"マイクロン+7.87% アップルと85億ドル契約、半導体が5.99%反発した日","datePublished":"2026-12-17T08:15:00+09:00","dateModified":"2026-12-17T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"12月16日の米国市場は半導体主導で反発、SOXは+5.99%。アップルとマイクロンの85億ドル契約でマイクロンは+7.87%、10年債利回りは4.90%へ。口座対応の3原則を整理しました。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"マイクロンが7.87%上昇した理由は何ですか","acceptedAnswer":{"@type":"Answer","text":"アップルと米国産メモリの85億ドル契約を結んだためです。バージニア州マナサス工場から2028年に供給が始まり、終値は801.79ドルでした。"}},{"@type":"Question","name":"上昇した日に米国の金利はなぜ上がったのですか","acceptedAnswer":{"@type":"Answer","text":"利上げ観測が変わらなかったためです。10年債は6bp上昇の4.90%、1月利上げ確率は82%前後で、ドルインデックスは一時106.65と21カ月ぶりの高値をつけました。"}}]}
+</script>
+</div>
