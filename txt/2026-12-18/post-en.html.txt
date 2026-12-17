@@ -1,0 +1,61 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 17, 2026, the Nasdaq Composite jumped 4.14% to 24,420.18 and the Philadelphia Semiconductor Index surged 8.65% to 10,180.03 as Samsung's expanded Texas chip investment and hopes of easier US curbs on China chip exports lifted AI names. The S&amp;P 500 rose 3.19% to 7,196.60, its second-biggest daily gain this year, and the Dow added 2.21% to 48,973.79. After the close, Micron fell 5 to 6% to about $809-814 despite record quarterly revenue of $63.6 billion.</b> (Source: US regular session close, 4:00 p.m. ET, December 17, 2026; after-hours prices are later trading.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-18-1.png" alt="Winter dawn light on a wooden desk with a closed notebook, a calculator and a cup of coffee" style="max-width:100%;height:auto;" /></p>
+
+<h2>A 4% day built on two kinds of news</h2>
+
+<p>The move started on the supply side. Samsung said it will expand its Texas semiconductor investment to as much as $133 billion, and that announcement landed alongside expectations that US export controls on China could be eased. AI and chip buying that began the previous session then spread across the tape: the Dow, which carries little semiconductor weight, still gained more than 2%.</p>
+
+<p>Nvidia rose 11.75% to $137.77, its second straight double-digit session. AMD added 11.60%, Broadcom 7.87%, Micron 7.24% to $859.81, and SK Hynix ADR 6.60%. Among megacaps, Alphabet gained 5.23%, Microsoft 4.00%, Meta 3.82%, Amazon 3.65% and Tesla 3.43%. My reading: one of these drivers is a capital plan that will be executed, the other is an expectation that has not been written into a rule yet, and the market priced both on the same day.</p>
+
+<h2>Micron: record revenue, lower price</h2>
+
+<p>Micron closed the regular session up 7.24% at $859.81, then reported fiscal first-quarter revenue of $63.6 billion, up 366% from a year earlier, with guidance of $68 billion for the second quarter. Both topped consensus. The stock still fell 5 to 6% after hours to roughly $809-814, as profit-taking after the recent run met a Wells Fargo downgrade. Nvidia and AMD also slipped modestly after the bell.</p>
+
+<p>That is the useful part of the day. Good numbers and a good price are not the same statement. Earnings confirm the quarter that ended; a stock price pays in advance for the quarter ahead. When the price has already run, a confirmed number becomes a reason to sell rather than a reason to buy.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-18-2.png" alt="City skyline at dusk seen from a high window in soft muted blue and warm grey tones" style="max-width:100%;height:auto;" /></p>
+
+<h2>Rates rose with stocks, and that matters</h2>
+
+<p>The 10-year Treasury yield rose 9 basis points to 4.99%, essentially at the 5% threshold, on the same day equities rallied. WTI crude settled at $81.51, and the dollar-won rate closed the week at 1,344.8, down 5.2 won. A softer dollar and stronger risk appetite can coexist with higher yields, but the combination is less comfortable than a rally with falling rates.</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Asset</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Close</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nasdaq</td><td style="border:1px solid #ddd;padding:8px;">24,420.18 (+4.14%)</td><td style="border:1px solid #ddd;padding:8px;">Biggest gain of the four indices</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">SOX</td><td style="border:1px solid #ddd;padding:8px;">10,180.03 (+8.65%)</td><td style="border:1px solid #ddd;padding:8px;">Second day of gains, back above 10,000</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nvidia</td><td style="border:1px solid #ddd;padding:8px;">$137.77 (+11.75%)</td><td style="border:1px solid #ddd;padding:8px;">Two straight double-digit sessions</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Micron</td><td style="border:1px solid #ddd;padding:8px;">$859.81 (+7.24%)</td><td style="border:1px solid #ddd;padding:8px;">Record revenue, then -5~6% after hours</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.99% (+9bp)</td><td style="border:1px solid #ddd;padding:8px;">Yields near 5% while stocks rallied</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">USD/KRW</td><td style="border:1px solid #ddd;padding:8px;">1,344.8 (-5.2 won)</td><td style="border:1px solid #ddd;padding:8px;">Weekly close, won stronger</td></tr>
+  </tbody>
+</table>
+
+<h2>Three things worth watching next</h2>
+
+<p><b>First, whether Micron's after-hours slide carries into the regular session.</b> Revenue of $63.6 billion and $68 billion of forward guidance were not enough to hold the price, so the question becomes how much room is left in the next guidance raise.</p>
+
+<p><b>Second, whether the 10-year clears 5%.</b> At 4.99%, the threshold is a basis point away. If it breaks and holds, the parts of this rally priced on expectations feel it first.</p>
+
+<p><b>Third, whether the export-control easing becomes an official rule.</b> A remark and a report are not a regulation change. Until the paperwork appears, the scope of the benefit from Samsung's Texas plan stays unclear.</p>
+
+<h2>FAQ</h2>
+
+<p><b>Why did the Nasdaq rise 4.14% on December 17?</b><br/>Samsung's expanded Texas semiconductor investment, reported at up to $133 billion, combined with expectations of easier US export controls on China. The Nasdaq closed at 24,420.18 and the SOX at 10,180.03, up 8.65%.</p>
+
+<p><b>Why did Micron fall after reporting record revenue?</b><br/>The numbers were already in the price. Micron closed up 7.24% at $859.81, then reported $63.6 billion in quarterly revenue and $68 billion of guidance, and fell 5 to 6% after hours to about $809-814 on profit-taking and a Wells Fargo downgrade.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 17, 2026; Samsung investment plan as reported; Micron results as reported; US Treasury yields; weekly FX close. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/micron-787-on-85b-apple-deal-why.html">Micron +7.87% on $8.5B Apple Deal: Why Semiconductors Rebounded While Rates Rose</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Nasdaq +4.14% on Samsung's $133B Texas Bet, Yet Micron Fell 6% After Hours","datePublished":"2026-12-18T08:15:00+09:00","dateModified":"2026-12-18T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Dec 17, 2026: Nasdaq +4.14% and SOX +8.65% on Samsung's $133B Texas plan and China curbs hopes, while Micron fell 6% after hours despite $63.6B revenue.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did the Nasdaq rise 4.14 percent on December 17, 2026?","acceptedAnswer":{"@type":"Answer","text":"Samsung's expanded Texas semiconductor investment, reported at up to 133 billion dollars, combined with expectations of easier US export controls on China. The Nasdaq closed at 24,420.18 and the Philadelphia Semiconductor Index at 10,180.03, up 8.65 percent."}},{"@type":"Question","name":"Why did Micron fall after reporting record revenue?","acceptedAnswer":{"@type":"Answer","text":"The numbers were already in the price. Micron closed up 7.24 percent at 859.81 dollars, then reported 63.6 billion dollars in quarterly revenue and 68 billion dollars of guidance, and fell 5 to 6 percent after hours to about 809 to 814 dollars on profit-taking and a Wells Fargo downgrade."}}]}
+</script>
+</div>
