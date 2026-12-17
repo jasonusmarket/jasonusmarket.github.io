@@ -1,0 +1,61 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;color:#1a1a1a;">
+
+<p><b>2026年12月17日の米国市場は、サムスンのテキサス半導体投資拡大（最大1,330億ドル）と対中輸出規制緩和への期待が重なり、ナスダック総合が4.14%高の24,420.18、フィラデルフィア半導体指数（SOX）が8.65%高の10,180.03で引けました。S&amp;P500は3.19%高の7,196.60で今年2番目に大きい上昇、ダウは2.21%高の48,973.79でした。一方、引け後にマイクロンは四半期売上高636億ドル（前年比+366%）という過去最高を発表しながら、時間外で5〜6%下落し809〜814ドル前後まで下げました。</b>（出所：2026年12月17日 米国通常取引の終値、東部時間16:00。時間外はその後の取引）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-18-1.png" alt="冬の朝の光が差す木製の机、閉じたノートと電卓、コーヒーカップ" style="max-width:100%;height:auto;" /></p>
+
+<h2>4%高の日を作った二種類の材料</h2>
+
+<p>起点は供給側のニュースでした。サムスンがテキサスの半導体投資を最大1,330億ドルまで拡大する計画を示し、米国による対中半導体輸出規制が緩む可能性への期待が重なりました。前日から続いていたAI・半導体への買いが全体に広がり、半導体の比率が小さいダウでも2%を超える上昇になりました。</p>
+
+<p>エヌビディアは11.75%高の137.77ドルと2日連続の二桁上昇、AMDは11.60%高、ブロードコム7.87%高、マイクロン7.24%高の859.81ドル、SKハイニックスADRは6.60%高でした。大型株もアルファベット5.23%高、マイクロソフト4.00%高、メタ3.82%高、アマゾン3.65%高、テスラ3.43%高と揃って上昇しています。私の見方では、実行される投資計画と、まだ規則になっていない期待が同じ日に価格へ入った一日です。</p>
+
+<h2>マイクロン：過去最高の売上高、下がった株価</h2>
+
+<p>マイクロンは通常取引で7.24%高の859.81ドルで引けた後、第1四半期売上高636億ドル（前年比+366%）、第2四半期ガイダンス680億ドルを発表しました。いずれも市場予想を上回る数字です。それでも時間外で5〜6%下落し809〜814ドル前後まで下げました。最近の上昇に対する利益確定と、ウェルズファーゴの投資判断引き下げが重なったと報じられています。同じ時間にエヌビディアとAMDも時間外で小幅に反落しました。</p>
+
+<p>ここがこの日の要点です。良い数字と良い価格は同じ意味ではありません。決算は終わった四半期の確認であり、株価は次の四半期を先に買う市場です。価格がすでに上がっていれば、確認された数字は買いの理由ではなく売りの理由になります。</p>
+
+<h2>株式と一緒に上がった金利</h2>
+
+<p>米10年債利回りは9bp上昇して4.99%と、5%の目前にあります。WTI原油は81.51ドル、ドル・ウォンは週間終値で1,344.8ウォンと5.2ウォン下落しました。ドル安とリスク選好が同時に進んだ一日ですが、金利が上昇する中の上昇は、金利が下がる中の上昇より足元が不安定です。</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">指標</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">終値</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">一言</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ナスダック</td><td style="border:1px solid #ddd;padding:8px;">24,420.18 (+4.14%)</td><td style="border:1px solid #ddd;padding:8px;">4指数で最大の上昇</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">SOX</td><td style="border:1px solid #ddd;padding:8px;">10,180.03 (+8.65%)</td><td style="border:1px solid #ddd;padding:8px;">2日連続高、1万台回復</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">エヌビディア</td><td style="border:1px solid #ddd;padding:8px;">$137.77 (+11.75%)</td><td style="border:1px solid #ddd;padding:8px;">2日連続の二桁上昇</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">マイクロン</td><td style="border:1px solid #ddd;padding:8px;">$859.81 (+7.24%)</td><td style="border:1px solid #ddd;padding:8px;">最高売上高の後、時間外5〜6%安</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.99% (+9bp)</td><td style="border:1px solid #ddd;padding:8px;">株高と同時に金利上昇</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ドル・ウォン</td><td style="border:1px solid #ddd;padding:8px;">1,344.8 (-5.2)</td><td style="border:1px solid #ddd;padding:8px;">週間終値、ウォン高</td></tr>
+  </tbody>
+</table>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-18-2.png" alt="夕暮れの高層ビル群を高い窓から望む、落ち着いた青と灰色の色調" style="max-width:100%;height:auto;" /></p>
+
+<h2>次に確認したい三つ</h2>
+
+<p><b>一つ目、マイクロンの時間外下落が通常取引に続くか。</b>売上高636億ドルとガイダンス680億ドルでも価格が維持できなかったわけですから、次のガイダンス引き上げ余地が問われます。</p>
+
+<p><b>二つ目、10年債が5%を超えるか。</b>4.99%から1bpの距離です。超えて定着すれば、期待だけで上がった部分から先に影響が出ます。</p>
+
+<p><b>三つ目、輸出規制緩和が規則として確認されるか。</b>発言と報道は規則の変更ではありません。書類が出るまで、サムスンのテキサス計画の恩恵範囲は確定しません。</p>
+
+<h2>よくある質問</h2>
+
+<p><b>12月17日にナスダックが4.14%上昇した理由は？</b><br/>サムスンのテキサス半導体投資拡大（最大1,330億ドル）と、対中輸出規制緩和への期待が重なりました。ナスダックは24,420.18、SOXは8.65%高の10,180.03で引けています。</p>
+
+<p><b>過去最高の売上高でもマイクロンが下落したのはなぜ？</b><br/>数字がすでに株価に入っていたためです。859.81ドル（+7.24%）で引けた後、売上高636億ドルとガイダンス680億ドルを発表し、利益確定とウェルズファーゴの投資判断引き下げで時間外に809〜814ドル前後まで下げました。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">出所：2026年12月17日 米国通常取引の終値（東部時間16:00）、サムスン投資計画の報道、マイクロンの決算発表、米財務省金利、週間為替終値。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連記事：<a href="https://jasonusmarketjp.blogspot.com/2026/12/787-85599.html">マイクロン+7.87% アップルと85億ドル契約、半導体が5.99%反発した日</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"ナスダック+4.14% サムスン1,330億ドル投資でもマイクロンは時間外6%安","datePublished":"2026-12-18T08:15:00+09:00","dateModified":"2026-12-18T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"12月17日の米国株はサムスンのテキサス投資と対中規制緩和期待でナスダック+4.14%、SOX+8.65%。マイクロンは636億ドルの最高売上高でも時間外6%安でした。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"12月17日にナスダックが4.14%上昇した理由は？","acceptedAnswer":{"@type":"Answer","text":"サムスンのテキサス半導体投資拡大（最大1,330億ドル）と対中輸出規制緩和への期待が重なりました。ナスダックは24,420.18、SOXは8.65%高の10,180.03で引けました。"}},{"@type":"Question","name":"過去最高の売上高でもマイクロンが下落したのはなぜ？","acceptedAnswer":{"@type":"Answer","text":"数字がすでに株価に入っていたためです。859.81ドルで引けた後、売上高636億ドルとガイダンス680億ドルを発表し、時間外に809〜814ドル前後まで下げました。"}}]}
+</script>
+</div>
