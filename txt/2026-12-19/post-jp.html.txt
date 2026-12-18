@@ -1,0 +1,59 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.8;color:#1a1a1a;">
+
+<p><b>2026年12月18日の米国市場は、S&amp;P500が1.46%高の7,301.33、ナスダック総合が1.92%高の24,888.18、ダウが1.23%高の49,574.63で引けました。S&amp;P500の全11セクターが上昇し、マグニフィセント7もそろって高くなりました。過去最大8.3兆ドル規模のクアドラプル・ウィッチング（先物・オプションの同時満期）と、年末の損出し売りの一服が重なった一日です。一方、マイクロンは四半期売上高636億1,000万ドルという過去最高を出しながら6.22%安の806.37ドル、ナイキも6.65%安の31.75ドルでした。</b>（出所：2026年12月18日 米国通常取引の終値、東部時間16:00。VIXはCboe終値、ハイイールド・スプレッドはFREDの12月17日基準）</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-19-1.png" alt="朝のやわらかな光が差す木製の机、開いたノートとペン" style="max-width:100%;height:auto;" /></p>
+
+<h2>11セクターすべて上昇、過去最大8.3兆ドルの満期日</h2>
+
+<p>上昇は一角に偏りませんでした。S&amp;P500の全11セクターがプラスで終え、通信（+2.58%）、エネルギー（+2.32%）、一般消費財（+2.00%）が先行しました。マグニフィセント7も全銘柄が上昇し、テスラ+4.60%（393.33ドル）、マイクロソフト+2.95%（452.15ドル）、アップル+2.75%（337.76ドル）、エヌビディア+2.50%（141.22ドル）でした。フィラデルフィア半導体指数（SOX）は前日の8.65%高の反動で+0.1%の小幅高にとどまり、ラッセル2000は+0.71%でした。</p>
+
+<p>背景には需給イベントがありました。12月18日は指数オプション・個別株オプション・先物が同時に満期を迎えるクアドラプル・ウィッチングの日で、規模は過去最大の8.3兆ドルでした。加えて年末の損出し売りが一服し、売られ過ぎた銘柄への買いが入りました。私の見方では、この日の上昇のかなりの部分は企業の数字よりも満期通過後の需給が作ったものです。</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">指標</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">終値</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">一言</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">VIX</td><td style="border:1px solid #ddd;padding:8px;">17.39 (-14.67%)</td><td style="border:1px solid #ddd;padding:8px;">20を下回り、変動期待が落ち着く</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">米10年債</td><td style="border:1px solid #ddd;padding:8px;">4.98% (-1bp)</td><td style="border:1px solid #ddd;padding:8px;">5%目前で一服</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ハイイールド・スプレッド</td><td style="border:1px solid #ddd;padding:8px;">3.71% (12/17)</td><td style="border:1px solid #ddd;padding:8px;">FRED基準、信用市場は落ち着き</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">10Y-2Y</td><td style="border:1px solid #ddd;padding:8px;">+17bp</td><td style="border:1px solid #ddd;padding:8px;">2年4.81%・10年4.98%、正常な曲線</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P500</td><td style="border:1px solid #ddd;padding:8px;">7,301.33 (+1.46%)</td><td style="border:1px solid #ddd;padding:8px;">全11セクター上昇</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ナスダック</td><td style="border:1px solid #ddd;padding:8px;">24,888.18 (+1.92%)</td><td style="border:1px solid #ddd;padding:8px;">週間+5.51%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ダウ</td><td style="border:1px solid #ddd;padding:8px;">49,574.63 (+1.23%)</td><td style="border:1px solid #ddd;padding:8px;">週間+1.19%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">マイクロン</td><td style="border:1px solid #ddd;padding:8px;">$806.37 (-6.22%)</td><td style="border:1px solid #ddd;padding:8px;">最高売上高でも下落</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ナイキ</td><td style="border:1px solid #ddd;padding:8px;">$31.75 (-6.65%)</td><td style="border:1px solid #ddd;padding:8px;">四半期売上高-11%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">ドル・ウォン</td><td style="border:1px solid #ddd;padding:8px;">1,338.1 (-6.7)</td><td style="border:1px solid #ddd;padding:8px;">ソウル15:30終値</td></tr>
+  </tbody>
+</table>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-19-2.png" alt="夕暮れのオフィスビル、まばらに灯る窓と落ち着いた青灰色の色調" style="max-width:100%;height:auto;" /></p>
+
+<h2>マイクロン-6.22%、ナイキ-6.65%：数字と株価</h2>
+
+<p>指数が上がっても全銘柄が上がったわけではありません。マイクロンは6.22%安の806.37ドルで引けました。前日引け後に発表した第1四半期売上高636億1,000万ドルは過去最高でしたが、対中輸出規制や中国需要の減速、データセンター規制への懸念が再び前面に出ました。サンディスクは-4.4%、ウエスタンデジタルは-3.9%とメモリー株がそろって軟調でした。ナイキも四半期売上高が前年比11%減の110億2,000万ドルとなり、6.65%安の31.75ドルでした。</p>
+
+<h2>次に確認したい三つ</h2>
+
+<p><b>一つ目、米10年債が5.0%を超えるか。</b>4.98%から1bpの距離です。超えて5.0〜5.1%に定着すれば、成長株の価格に先に負担がかかります。</p>
+
+<p><b>二つ目、VIXが20を下回って維持されるか。</b>17.39から再び20を上回れば、今週の上昇のリスク選好が折れた信号と見ます。</p>
+
+<p><b>三つ目、ハイイールド・スプレッドが4.0%を超えるか。</b>12月17日時点の3.71%から4%を超えれば、信用市場が先に警告を出したと読みます。今週はS&amp;P500が+3.33%、ナスダックが+5.51%、ダウが+1.19%でした。</p>
+
+<h2>よくある質問</h2>
+
+<p><b>クアドラプル・ウィッチングとは何ですか？</b><br/>指数オプション、個別株オプション、指数先物、個別株先物の4種類が同じ日に同時に満期を迎える日です。2026年12月18日は過去最大の8.3兆ドルが満期となり、S&amp;P500は1.46%高の7,301.33で引けました。</p>
+
+<p><b>S&amp;P500が上がった日にマイクロンが6.22%下げたのはなぜ？</b><br/>第1四半期売上高636億1,000万ドルと過去最高でも、対中輸出規制や中国需要の減速、データセンター規制への懸念が再び浮上したためです。マイクロンは806.37ドルで引け、ナイキも6.65%安の31.75ドルでした。</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">出所：2026年12月18日 米国通常取引の終値（東部時間16:00）、週間騰落率、VIX終値、FREDハイイールド・スプレッド（12月17日基準）、ソウル外国為替市場の終値。本記事は個人の投資記録であり、特定銘柄の売買を推奨するものではありません。関連記事：<a href="https://jasonusmarketjp.blogspot.com/2026/12/414-13306.html">ナスダック+4.14% サムスン1,330億ドル投資でもマイクロンは時間外6%安</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"S&P500 7,301 全11セクター高、マイクロンは6.22%安なぜ","datePublished":"2026-12-19T08:15:00+09:00","dateModified":"2026-12-19T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason 米国株マーケット"},"description":"12月18日の米国市場は、S&P500が1.46%高の7,301.33、ナスダックが1.92%高の24,888.18となり、全11セクターが上昇しました。過去最大8.3兆ドルのクアドラプル・ウィッチングと年末の損出し一服が重なりましたが、マイクロンは6.22%安の806.37ドルでした。","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarketjp.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"クアドラプル・ウィッチングとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"指数オプション、個別株オプション、指数先物、個別株先物の4種類が同じ日に同時に満期を迎える日です。2026年12月18日は過去最大の8.3兆ドルが満期となり、S&P500は1.46%高の7,301.33で引けました。"}},{"@type":"Question","name":"S&P500が上がった日にマイクロンが6.22%下げたのはなぜ？","acceptedAnswer":{"@type":"Answer","text":"第1四半期売上高636億1,000万ドルと過去最高でも、対中輸出規制や中国需要の減速、データセンター規制への懸念が再び浮上したためです。マイクロンは806.37ドルで引け、ナイキも6.65%安の31.75ドルでした。"}}]}
+</script>
+</div>
