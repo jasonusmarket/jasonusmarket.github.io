@@ -1,0 +1,68 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 18, 2026, the S&amp;P 500 rose 1.46% to 7,301.33 and the Nasdaq Composite gained 1.92% to 24,888.18 as all 11 S&amp;P 500 sectors closed higher on a record $8.3 trillion quadruple witching expiration and fading year-end tax-loss selling. The Dow added 1.23% to 49,574.63. Even so, Micron fell 6.22% to $806.37 after record quarterly revenue, and Nike dropped 6.65% to $31.75.</b> (Source: US regular session close, 4:00 p.m. ET, December 18, 2026; weekly changes; Cboe VIX close; FRED high-yield OAS as of December 17.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-19-1.png" alt="Soft morning sunlight on a wooden desk with an open notebook and a pen" style="max-width:100%;height:auto;" /></p>
+
+<h2>A broad rally: 11 of 11 sectors higher</h2>
+
+<p>The advance was not concentrated in one corner. Communication services (+2.58%), energy (+2.32%) and consumer discretionary (+2.00%) led the sectors, and every member of the Magnificent Seven finished higher: Tesla +4.60% to $393.33, Microsoft +2.95% to $452.15, Apple +2.75% to $337.76 and Nvidia +2.50% to $141.22, followed by Amazon +1.91%, Meta +1.23% and Alphabet +0.92%. The Philadelphia Semiconductor Index added just 0.1% after Thursday's 8.65% surge, while the Russell 2000 gained 0.71%.</p>
+
+<p>Two supply events sat behind the move. Friday was a quadruple witching day, when index options, single-stock options, index futures and single-stock futures expire together, and this one was the largest on record at $8.3 trillion. At the same time, year-end tax-loss selling eased and buyers returned to beaten-down names. My reading: a good part of Friday's gain came from positioning after the expiration rather than from fresh company numbers.</p>
+
+<h2>Micron and Nike: record numbers, lower prices</h2>
+
+<p>Micron closed down 6.22% at $806.37. Its fiscal first-quarter revenue of $63.61 billion was a record, but worries about US export controls on China, softer Chinese demand and data-center regulation returned to the foreground. SanDisk fell 4.4% and Western Digital 3.9% in sympathy. Nike slipped 6.65% to $31.75 after quarterly revenue fell 11% from a year earlier to $11.02 billion. Good numbers already in the price get sold, and bad numbers fall first. I watch that temperature stock by stock before the index move.</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Indicator</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Close</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">VIX</td><td style="border:1px solid #ddd;padding:8px;">17.39 (-14.67%)</td><td style="border:1px solid #ddd;padding:8px;">Below 20, expected volatility eases</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.98% (-1bp)</td><td style="border:1px solid #ddd;padding:8px;">Pausing just under 5%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">High-yield spread</td><td style="border:1px solid #ddd;padding:8px;">3.71% (12/17)</td><td style="border:1px solid #ddd;padding:8px;">FRED OAS, credit calm</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">10Y-2Y</td><td style="border:1px solid #ddd;padding:8px;">+17bp</td><td style="border:1px solid #ddd;padding:8px;">2Y 4.81%, 10Y 4.98%, normal curve</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">S&amp;P 500</td><td style="border:1px solid #ddd;padding:8px;">7,301.33 (+1.46%)</td><td style="border:1px solid #ddd;padding:8px;">All 11 sectors higher</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nasdaq</td><td style="border:1px solid #ddd;padding:8px;">24,888.18 (+1.92%)</td><td style="border:1px solid #ddd;padding:8px;">Week +5.51%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Dow</td><td style="border:1px solid #ddd;padding:8px;">49,574.63 (+1.23%)</td><td style="border:1px solid #ddd;padding:8px;">Week +1.19%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Micron</td><td style="border:1px solid #ddd;padding:8px;">$806.37 (-6.22%)</td><td style="border:1px solid #ddd;padding:8px;">Record revenue, lower price</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Nike</td><td style="border:1px solid #ddd;padding:8px;">$31.75 (-6.65%)</td><td style="border:1px solid #ddd;padding:8px;">Quarterly revenue -11%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">USD/KRW</td><td style="border:1px solid #ddd;padding:8px;">1,338.1 (-6.7 won)</td><td style="border:1px solid #ddd;padding:8px;">Seoul 3:30 p.m. close</td></tr>
+  </tbody>
+</table>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-19-2.png" alt="City office buildings at dusk with a few lit windows in muted blue and grey tones" style="max-width:100%;height:auto;" /></p>
+
+<h2>Rates at 4.98%, VIX at 17.39, and a 3.33% week</h2>
+
+<p>The 10-year Treasury yield slipped 1 basis point to 4.98% while the 2-year held at 4.81%, leaving the 10Y-2Y spread at +17 basis points. The VIX dropped 14.67% to 17.39, back below 20. WTI crude settled at $80.11, gold at $3,668.40 and the dollar-won rate at 1,338.1, down 6.7 won. For the week, the S&amp;P 500 gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%. The S&amp;P 500's three-day gain of 5.9% was its best since April 2025.</p>
+
+<p>Three levels to watch next week: whether the 10-year clears 5.00% from 4.98%, whether the VIX holds below 20 after closing at 17.39, and whether the high-yield spread stays under 4.00% from 3.71% on December 17.</p>
+
+<h2>Conclusion</h2>
+
+<p><b>In one sentence:</b></p>
+<ul>
+<li>All 11 S&amp;P 500 sectors rose and the index closed at 7,301.33 (+1.46%) as a record $8.3 trillion quadruple witching passed.</li>
+<li>Year-end tax-loss selling eased and dip buyers stepped in, pushing the VIX down 14.67% to 17.39.</li>
+<li>Even so, Micron (-6.22%) and Nike (-6.65%) showed that numbers and prices can still move apart.</li>
+</ul>
+
+<p>Which indicator do you check first after a rally like this, and at what level? Leave it in the comments and I will cover it in the next note. If you want the daily one-minute wrap, subscribe to the blog so you do not miss the next post.</p>
+
+<h2>FAQ</h2>
+
+<p><b>What is quadruple witching?</b><br/>It is the day when index options, single-stock options, index futures and single-stock futures expire at the same time. On December 18, 2026, a record $8.3 trillion expired while the S&amp;P 500 rose 1.46% to 7,301.33.</p>
+
+<p><b>Why did Micron fall 6.22% on a day the S&amp;P 500 rose?</b><br/>Micron closed at $806.37 despite record quarterly revenue of $63.61 billion, as worries over US export controls on China, softer Chinese demand and data-center regulation returned. Nike fell 6.65% to $31.75 after revenue dropped 11% to $11.02 billion.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: US regular session close (4:00 p.m. ET) December 18, 2026; weekly changes; Cboe VIX close; FRED high-yield OAS as of December 17, 2026; Seoul FX close. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/nasdaq-414-on-samsungs-133b-texas-bet.html">Nasdaq +4.14% on Samsung's $133B Texas Bet, Yet Micron Fell 6% After Hours</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"S&P 500 7,301: Why Micron Fell 6.22% as All 11 Sectors Rose","datePublished":"2026-12-19T08:15:00+09:00","dateModified":"2026-12-19T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Dec 18: S&P 500 rose 1.46% to 7,301.33 with all 11 sectors up on record $8.3T quad witching, while Micron fell 6.22% on China worries.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is quadruple witching?","acceptedAnswer":{"@type":"Answer","text":"It is the day when index options, single-stock options, index futures and single-stock futures expire at the same time. On December 18, 2026, a record 8.3 trillion dollars expired while the S&P 500 rose 1.46 percent to 7,301.33."}},{"@type":"Question","name":"Why did Micron fall 6.22 percent on a day the S&P 500 rose?","acceptedAnswer":{"@type":"Answer","text":"Micron closed at 806.37 dollars despite record quarterly revenue of 63.61 billion dollars, as worries over US export controls on China, softer Chinese demand and data-center regulation returned. Nike fell 6.65 percent to 31.75 dollars after revenue dropped 11 percent to 11.02 billion dollars."}}]}
+</script>
+</div>
