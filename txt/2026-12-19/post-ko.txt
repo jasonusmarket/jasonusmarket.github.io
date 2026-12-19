@@ -1,0 +1,151 @@
+<p style="font-size:17px;line-height:1.8">12월 18일(금) 뉴욕증시는 세 대표 지수가 모두 상승 마감했습니다. 다우존스는 1.23% 오른 49,574.63, S&amp;P 500은 1.46% 오른 7,301.33, 나스닥 종합은 1.92% 오른 24,888.18입니다. S&amp;P 500의 11개 섹터가 모두 올랐고 매그니피센트 7도 전부 상승했습니다. 사상 최대 8.3조 달러 규모의 쿼드러플 위칭과 연말 절세용 손실매도 둔화가 겹친 하루였습니다. 그런데 마이크론은 6.22% 내린 806.37달러, 나이키는 6.65% 내린 31.75달러로 마감했습니다. (2026년 12월 18일 미국 정규장 ET 16:00 종가 기준)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+12월 18일 미국 증시는 11개 섹터가 전부 오르며 S&amp;P 500이 7,301.33(+1.46%), 나스닥이 24,888.18(+1.92%)로 마감했습니다. 사상 최대 8.3조 달러 쿼드러플 위칭과 연말 절세용 손실매도 둔화, 과매도 저가 매수세가 겹쳤습니다. 다만 마이크론은 1분기 매출 636억1천만 달러라는 사상 최대에도 -6.22%($806.37)로 밀렸고 나이키도 -6.65%($31.75)였습니다. 지수가 오른 날에도 숫자와 가격이 엇갈리는 종목은 따로 있었습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/18 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>49,574.63</b> (+1.23%, +600.84p, 주간 +1.19%)<br>
+S&amp;P 500 <b>7,301.33</b> (+1.46%, +104.73p, 주간 +3.33%)<br>
+나스닥 종합 <b>24,888.18</b> (+1.92%, +468.00p, 주간 +5.51%)<br>
+필라델피아 반도체 <b>+0.1%</b> 강보합 · 러셀 2000 +0.71%<br>
+미 10년물 <b>4.98%</b> (-1bp, 2년물 4.81%, 10Y-2Y +17bp)<br>
+VIX <b>17.39</b> (-14.67%) · WTI 80.11달러 · 금 3,668.40달러<br>
+원/달러 <b>1,338.1원</b> (-6.7원, 서울 15:30 마감)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. <b>S&amp;P 500 +1.46%</b>. 11개 섹터가 전부 상승했고 통신(+2.58%)·에너지(+2.32%)·임의소비재(+2.00%)가 앞장섰습니다. 매그니피센트 7도 모두 올라 테슬라 +4.60%·마이크로소프트 +2.95%·애플 +2.75%·엔비디아 +2.50%였습니다.<br>
+2. <b>수급 이벤트가 겹쳤습니다</b>. 사상 최대 8.3조 달러 규모 쿼드러플 위칭(옵션·선물 만기)이 지나갔고, 연말 절세용 손실매도가 둔화하며 과매도 저가 매수세가 들어왔습니다.<br>
+3. <b>그래도 마이크론 -6.22%</b>. 1분기 매출 636억1천만 달러라는 사상 최대 실적에도 대중국 수출통제·중국 수요 둔화·데이터센터 규제 우려로 $806.37에 마감했고, 나이키도 -6.65%($31.75)였습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-19-1.png" alt="카드뉴스 1장 — S&amp;P 500 +1.46%와 마이크론 -6.22% 표지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-19-2.png" alt="카드뉴스 2장 — 11개 섹터 전부 상승과 8.3조 달러 쿼드러플 위칭" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">11개 섹터가 모두 올랐다, 8.3조 달러 만기일이 지나간 자리</h2>
+
+<p style="font-size:16.5px;line-height:1.85">금요일 상승은 한쪽에 쏠린 장이 아니었습니다. S&amp;P 500의 11개 섹터가 전부 플러스로 마쳤고, 통신(+2.58%)·에너지(+2.32%)·임의소비재(+2.00%)가 앞장섰습니다. 매그니피센트 7도 모두 올랐습니다. 테슬라 +4.60%($393.33), 마이크로소프트 +2.95%($452.15), 애플 +2.75%($337.76), 엔비디아 +2.50%($141.22)였습니다. 다만 반도체 지수는 +0.1% 강보합에 그쳤습니다. 전날 8.65% 급등했던 반도체가 쉬는 동안 돈이 다른 업종으로 퍼진 하루였습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">배경에는 수급 이벤트가 있었습니다. 이날은 지수 옵션·개별주 옵션·선물이 동시에 만기되는 쿼드러플 위칭일이었고, 규모는 사상 최대인 8.3조 달러로 집계됐습니다. 여기에 연말 절세용 손실매도가 한풀 꺾이고 과매도 쪽으로 저가 매수가 들어온 점이 겹쳤습니다. 제가 보기엔 이날 상승의 상당 부분은 기업 숫자보다 만기일 이후의 수급이 만든 것입니다.</p>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">12/18 마감 숫자</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">마감·등락</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>VIX</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">17.39 (-14.67%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">20 아래로, 기대 변동성 진정</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">4.98% (-1bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5% 목전에서 숨 고르기</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>하이일드 스프레드</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">3.71% (12/17)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">FRED 기준, 신용 경계 유지</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>10Y-2Y</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">+17bp</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">2년 4.81%·10년 4.98%, 정상 곡선</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,301.33 (+1.46%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">11개 섹터 전부 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">24,888.18 (+1.92%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">주간 +5.51%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">49,574.63 (+1.23%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">주간 +1.19%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>마이크론</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$806.37 (-6.22%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">사상 최대 매출 뒤 하락</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나이키</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$31.75 (-6.65%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">분기 매출 -11%</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원/달러</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,338.1원 (-6.7원)</td>
+<td style="padding:10px 4px;word-break:keep-all;">서울 15:30 마감</td>
+</tr>
+</tbody>
+</table>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 표에서 제일 눈에 걸리는 숫자는 지수 등락이 아니라 VIX 17.39입니다. 20.38에서 하루 만에 14.67% 내려오며 20 아래로 내려앉았습니다. 지수가 오를 때 변동성이 함께 꺼지는 것은 좋은 신호지만, 이번 주 상승 속도가 워낙 빨랐던 만큼 20을 다시 넘는 순간을 기준선으로 남겨 두려고 합니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">같은 날 마이크론 -6.22%, 나이키 -6.65% — 숫자와 가격</h2>
+
+<p style="font-size:16.5px;line-height:1.85">지수가 올랐다고 모든 종목이 오른 것은 아닙니다. 마이크론은 6.22% 내린 806.37달러로 마감했습니다. 전날 장 마감 뒤 내놓은 1분기 매출 636억1천만 달러가 사상 최대였는데도, 대중국 수출 통제와 중국 수요 둔화, 데이터센터 규제 우려가 다시 부각되며 메모리 종목이 함께 눌렸습니다. 샌디스크 -4.4%, 웨스턴디지털 -3.9%가 동반 하락했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">나이키도 6.65% 빠진 31.75달러였습니다. 분기 매출이 전년 대비 11% 줄어든 110억2천만 달러로 나오면서 실적 우려가 가격에 그대로 반영됐습니다. 어제와 같은 질문이 금요일에도 반복된 셈입니다. 좋은 숫자도 이미 가격에 들어 있으면 팔리고, 나쁜 숫자는 기다리지 않고 먼저 빠집니다. 저는 지수 등락보다 이런 종목별 온도를 먼저 보려고 합니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-19-3.png" alt="카드뉴스 3장 — 마이크론 -6.22%와 나이키 -6.65%" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 3</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">금리 4.98%·VIX 17.39, 주간으로는 S&amp;P 500 +3.33%</h2>
+
+<p style="font-size:16.5px;line-height:1.85">미 10년물은 4.98%로 1bp 내렸고 2년물은 4.81%로 10Y-2Y는 +17bp를 유지했습니다. VIX는 14.67% 떨어진 17.39로 20 아래에 내려왔습니다. WTI는 80.11달러, 금은 3,668.40달러, 원/달러는 서울 마감 기준 1,338.1원으로 6.7원 내렸습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">이번 주 전체로 보면 S&amp;P 500은 +3.33%, 나스닥은 +5.51%, 다우는 +1.19%였습니다. S&amp;P 500의 최근 3일 상승률은 5.9%로 2025년 4월 이후 가장 컸습니다. 다만 상승 속도가 빨랐던 만큼, 다음 주에는 10년물이 5.0%를 넘는지와 VIX가 20 아래에서 유지되는지가 먼저 보일 것 같습니다. 하이일드 스프레드도 12월 17일 3.71%에서 4.0%를 넘어서는지 함께 보려고 합니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-19-4.png" alt="카드뉴스 4장 — 저장용 요약표와 다음에 볼 세 가지" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 4</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-19-1.png" alt="차분한 에디토리얼 사진 — 아침 햇살이 드는 창가 책상과 노트" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 블로그 사진 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-19-2.png" alt="차분한 에디토리얼 사진 — 저녁 도시의 빌딩과 불 켜진 창문" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 블로그 사진 2</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 미 10년물이 5.0%를 넘어서는지. 4.98%에서 1bp 거리이고, 넘어서 5.0~5.1%에 머물면 성장주 가격에 부담이 먼저 닿습니다.<br>
+2. VIX가 20 아래에서 유지되는지. 17.39에서 다시 20을 넘기면 이번 주 반등의 위험 선호가 꺾였다는 신호로 봅니다.<br>
+3. 하이일드 스프레드가 4.0%를 넘는지. 12월 17일 3.71%에서 4%를 넘으면 신용 시장이 먼저 경고를 보내는 것으로 읽습니다.
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">정리하면 세 가지입니다. 첫째, 이날 상승은 11개 섹터와 매그니피센트 7이 모두 오른 폭넓은 반등이었습니다. 둘째, 사상 최대 8.3조 달러 쿼드러플 위칭과 절세용 손실매도 둔화가 수급 부담을 걷어냈습니다. 셋째, 그런 날에도 마이크론 -6.22%와 나이키 -6.65%처럼 숫자와 가격이 엇갈린 종목은 따로 있었습니다. 여러분은 이번 반등에서 가장 먼저 확인하는 지표가 무엇인가요? 댓글로 남겨 주시면 다음 글에서 함께 살펴보겠습니다. 매일 아침 1분 요약이 필요하시면 아래 텔레그램 채널을 구독해 주세요.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">참고: 2026년 12월 18일 미국 정규장 마감 데이터(ET 16:00), 주간 등락률, VIX 종가, FRED 하이일드 스프레드(12월 17일 기준), 서울 외환시장 원/달러 마감. 이 글은 개인 투자 기록이며 특정 종목의 매수·매도를 권유하지 않습니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a">함께 보면 좋은 글<br>
+· <a href="https://infj.tistory.com/323">나스닥 +4.14% 급등, 마이크론 636억 실적에도 -6% 왜</a><br>
+· <a href="https://infj.tistory.com/317">마이크론 +7.87%, 반도체 +6% 반등에서 계좌가 지킬 세 가지 (AI 자금조달 ③)</a></p>
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 쿼드러플 위칭이란 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 지수 옵션·개별주 옵션·지수 선물·개별주 선물 네 가지 파생상품이 같은 날 동시에 만기되는 날입니다. 12월 18일에는 사상 최대 8.3조 달러 규모가 만기됐고, S&amp;P 500은 1.46% 오른 7,301.33에 마감했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. S&amp;P 500이 오른 날 마이크론은 왜 6.22% 빠졌나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 1분기 매출 636억1천만 달러라는 사상 최대 실적에도 대중국 수출 통제와 중국 수요 둔화, 데이터센터 규제 우려가 다시 부각됐기 때문입니다. 마이크론은 806.37달러로 마감했고 샌디스크(-4.4%)와 웨스턴디지털(-3.9%)도 함께 밀렸습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. VIX 17.39는 무엇을 말해 주나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 시장의 기대 변동성이 전날 20.38에서 14.67% 떨어진 수준입니다. 20 아래로 내려오면 단기 공포가 진정됐다는 뜻이지만, 반등이 빨랐던 만큼 다시 20을 넘는지가 다음 확인 기준선이 됩니다.</p>
