@@ -1,0 +1,188 @@
+<p style="font-size:17px;line-height:1.8">12월 18일(금) 미국 정규장에서 엔비디아(NVDA)는 141.22달러에 마감했습니다. 전일보다 2.50% 오른 값입니다. 시가총액은 3조 3,890억 달러로 미국 본토 상장 기업 가운데 3위이고, 12월 17일 상원 청문회 뒤 마이크로소프트를 제치고 3위로 올라선 자리입니다. 이 글은 「미국 시총 TOP 100」 시리즈 네 번째 편으로, 지난 분기 실적과 그 실적이 주가와 갈라진 이유를 숫자로 정리한 기록입니다. (출처: 2026년 12월 18일 미국 정규장 마감, SEC 8-K와 10-Q, CFO 코멘터리)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+엔비디아는 FY2027 3분기 매출 1,158억 달러(+103%)와 영업이익 775억 달러(+115%)를 냈고, 데이터센터는 1,076억 달러(+110%)로 사상 최대였습니다. 4분기 회사 전망도 1,300억 달러로 컨센서스를 넘었습니다. 그런데 주가는 10월 사상 최고보다 40% 넘게 낮습니다. 젠슨 황 CEO의 사임과 복귀 과정에서 드러난 거버넌스 조사, 12월 4일 공시된 내부통제 중대 취약점, 중국 수출 규제가 실적과 주가를 갈라놓았습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지표 (12/18 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+종가 <b>141.22달러</b> (+2.50%) · 52주 범위 <b>118.25~243.37달러</b><br>
+시가총액 <b>3조 3,890억 달러</b> (미국 본토 3위, 원화 약 4,575조 원)<br>
+4위 마이크로소프트 <b>3조 3,580억 달러</b> (차이 315억 달러, 0.9%)<br>
+3분기 매출 <b>1,158억 달러</b> (+103%) · 영업이익 <b>775억 달러</b> (+115%)<br>
+데이터센터 <b>1,076억 달러</b> (+110%) · 잉여현금흐름 <b>438억 달러</b><br>
+4분기 가이드 매출 <b>1,300억 달러</b> (±3%) · 매출총이익률 <b>71~72%</b>
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. 3위 자리는 1% 안에 셋이 몰려 있습니다. 2위 알파벳과 1.2%, 4위 마이크로소프트와 0.9% 차입니다.<br>
+2. 실적은 사상 최대입니다. 매출과 영업이익이 1년 만에 두 배가 넘게 늘었고 4분기 전망도 컨센서스를 웃돌았습니다.<br>
+3. 주가를 누른 것은 숫자가 아니라 거버넌스입니다. CEO 사임과 복귀, 내부통제 중대 취약점, 네 곳의 조사가 남았습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-20-1.png" alt="미국 시총 TOP 100 4회차 엔비디아 편 카드뉴스 1장, 시가총액 3.4조 달러와 2위와의 차이 1.2퍼센트" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-20-2.png" alt="엔비디아 FY2027 3분기 매출 1,158억 달러, 영업이익 775억 달러를 정리한 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 2</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-20-3.png" alt="엔비디아 고점 대비 -42퍼센트와 거버넌스 조사, 중국 수출 규제를 정리한 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 3</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-20-4.png" alt="엔비디아 한 장 요약표 카드, 종가와 시가총액, 4분기 가이드, 다음 편 안내" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/18 마감 카드뉴스 4</figcaption></figure>
+
+<p style="font-size:16.5px;line-height:1.85"><b>위치는 이렇습니다.</b> 12월 18일 종가 141.22달러, 시가총액 3조 3,890억 달러입니다. 1위 애플(4조 9,080억 달러)과 2위 알파벳(3조 4,310억 달러)에 이어 3위이고, 2위와는 1.2% 차이입니다. 4위 마이크로소프트(3조 3,580억 달러)와는 0.9% 차이로, 2위부터 4위까지가 1% 안팎에 몰려 있습니다. 한 주 수익률이 순위를 바꾸는 거리입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">한 주 동안 주가는 10.7% 올랐습니다. 같은 기간 마이크로소프트는 2.8%, 알파벳은 5.1% 올랐습니다. 12월 15일 종가 119.22달러가 52주 최저(종가 기준)였고, 12월 17일 상원 은행위원회 청문회에서 러트닉 상무장관이 엔비디아 CEO를 기소할 이유가 없다고 말한 날 하루에 11.75% 뛰었습니다. 3일 만에 18.5% 오른 반등이었습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">3분기: 매출 +103%, 영업이익 +115%</h2>
+
+<p style="font-size:16.5px;line-height:1.85">FY2027 3분기(10월 25일 종료, 11월 17일 발표) 매출은 1,158억 달러로 전년보다 103% 늘었고, 영업이익은 775억 달러로 115% 늘었습니다. 영업이익률은 66.9%입니다. 이익은 순이익 653억 달러, 희석 주당순이익 2.70달러로 각각 105%, 108% 늘었습니다. 매출은 회사 가이던스(1,080억 달러)와 시장 예상(1,091억 달러)을 모두 넘었고, 조정 주당순이익 2.68달러도 예상 2.48달러를 웃돌았습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">성장은 데이터센터가 끌었습니다. 매출 1,076억 달러로 110% 늘었고, 그 안에서 하이퍼스케일러가 601억 달러, AI 클라우드와 산업·기업이 475억 달러였습니다. 엣지 컴퓨팅은 82억 달러로 42% 늘었습니다. 영업현금흐름 483억 달러에서 설비투자 44억 달러를 빼면 잉여현금흐름이 438억 달러입니다. 같은 분기 자사주 매입 221억 달러와 배당 60억 달러를 합쳐 281억 달러를 주주에게 돌려줬습니다.</p>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">FY2027 3분기 숫자 (10월 25일 종료)</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">항목</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">값</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>매출</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,158억 달러 (+103%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">가이던스·예상 모두 상회</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>영업이익</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">775억 달러 (+115%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">영업이익률 66.9%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>순이익</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">653억 달러 (+105%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">희석 EPS 2.70달러 (+108%)</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>데이터센터</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,076억 달러 (+110%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">매출의 93%, 분기 사상 최대</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>잉여현금흐름</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">438억 달러</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">영업현금흐름 483억 달러</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>4분기 가이드</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,300억 달러 (±3%)</td>
+<td style="padding:10px 4px;word-break:keep-all;">컨센서스 1,251억 달러, 중국 0 가정</td>
+</tr>
+</tbody>
+</table>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">4분기 전망 1,300억 달러, 그런데 마진은 71~72%</h2>
+
+<p style="font-size:16.5px;line-height:1.85">회사는 4분기 매출을 1,300억 달러 ±3%로 제시했습니다. 시장 컨센서스 1,251억 달러를 4% 가까이 웃도는 값이고, 분기 전망에 1주를 더한 덕분입니다. 이 전망에는 중국 데이터센터 컴퓨트 매출이 0으로 들어가 있습니다. 3분기 중국향 데이터센터 매출은 24억 달러였습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">대신 이익률 전망은 낮아집니다. 4분기 매출총이익률 가이드가 71~72%로, 3분기 74.8%에서 3~4%포인트 내려갑니다. 회사는 메모리 가격 상승과 새 제품 Vera Rubin의 초기 양산 비용을 이유로 들었습니다. 매출은 늘지만 같은 매출을 만드는 원가가 올라간다는 뜻이고, 실제로 공급 약정은 전분기 2,790억 달러에서 3,900억 달러로 커졌습니다. 내년 매출 성장률 전망은 기존 70%에서 75%로 높였습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-20-1.png" alt="겨울 아침 창가 나무 책상 위의 노트와 커피, 작은 반도체 칩 — 2026년 12월 18일 엔비디아 실적 정리" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 18일 마감, 책상 위 기록</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">주가는 고점 대비 -42%: 실적과 주가가 갈라진 이유</h2>
+
+<p style="font-size:16.5px;line-height:1.85">10월 6일 장중 사상 최고 243.37달러에서 12월 18일 종가 141.22달러까지 약 42% 내려왔습니다. 실적이 나빠져서가 아닙니다. 첫째는 거버넌스입니다. 11월 8일 젠슨 황 CEO가 사내 서한으로 혼외관계를 인정하고 사과한 뒤 이사회가 독립위원회와 외부 로펌으로 조사를 시작했습니다. 11월 12일 이사회는 사임을 수리했고 콜레트 크레스 CFO가 임시 CEO가 됐습니다. 11월 23일 이사회가 만장일치로 그를 복귀시켰지만, 10-Q에 적힌 사임 사유는 관계에 대한 정직성 부족이었습니다. 12월 4일에는 10-Q 제출을 늦추면서 내부회계관리제도에서 중대 취약점 2건을 공시하고 이전의 내부통제 결론을 철회했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">둘째는 법적 조사입니다. 12월 9일 제출된 10-Q에는 SEC, 법무부, 상무부, 복수 주 당국의 조사가 공시돼 있습니다. 11월 9일부터 12월 8일까지 집단소송은 8건 접수됐습니다. 상원 은행위원회는 이사회 의장과 법무를 포함한 이사들에게 증언을 요구하는 서한을 보냈고 회신 기한은 12월 31일입니다. 12월 18일에는 상무부가 일부 유통 경로를 겨냥한 47개사를 제재 명단에 올렸고, 하원 금융서비스위원장은 조사가 아직 끝나지 않았다고 말했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">셋째는 중국 수출 규제입니다. 12월 17일 청문회에서 러트닉 상무장관은 상무부 승인으로 중국 업체에 H200 칩을 약 127,000개 판매했다고 밝혔습니다. 그날 주가가 11.75% 뛴 이유는 최악의 시나리오인 CEO 기소가 가라앉고, 중국 매출이 일부 열릴 수 있다는 기대가 붙었기 때문입니다. 다만 회사 가이드에는 여전히 중국 데이터센터 매출이 0으로 잡혀 있습니다.</p>
+
+<p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#34302a">주가와 위험 지표 (12/18 기준)</p><table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">항목</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">12/18 기준</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>VIX</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">17.39 (-14.67%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">20 아래, 기대 변동성 진정</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">4.98% (-1bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5.0% 목전에서 멈춤</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>하이일드 스프레드</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">3.71% (12/17)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">4.0% 아래, 신용 경계 없음</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>10Y-2Y</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">+17bp</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">2년물 4.81%, 정상 커브</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>시가총액</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">3조 3,890억 달러</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">미국 3위, 4위와 0.9% 차</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>종가</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">141.22달러 (+2.50%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">52주 범위 118.25~243.37달러</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>PER (최근 12개월)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">15.2배</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">FY27E 14.6배, FY28E 8.5배</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>평균 목표주가</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">231.21달러</td>
+<td style="padding:10px 4px;word-break:keep-all;">현재가보다 64% 높음</td>
+</tr>
+</tbody>
+</table>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-20-2.png" alt="해질 무렵 물가에 비친 유리 빌딩 — 실적과 주가를 함께 보는 저녁" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">실적과 주가를 함께 보는 저녁</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">제가 보는 세 가지</h2>
+
+<p style="font-size:16.5px;line-height:1.85">첫째, 조사가 마진보다 먼저입니다. 실적과 가이던스는 이미 좋은 숫자로 나와 있고 주가는 그 숫자를 믿지 않는 자리에 있습니다. 12월 31일 회신 기한, 상원 증언, SEC와 법무부 조사의 다음 단계가 주가의 방향을 정할 재료입니다. 둘째, 71~72%로 낮아지는 매출총이익률입니다. 메모리 가격과 Rubin 초기 비용이 분기마다 얼마나 회복되는지가 내년 이익의 크기를 가릅니다. 셋째, 운전자본입니다. 재고가 397억 달러로 늘고 매출채권 회수일수는 64일로 길어졌습니다. 매출이 늘수록 현금이 늦게 들어오는 구조라 현금흐름표를 실적 헤드라인과 나눠서 봐야 합니다. 배수만 보고 판단은 하지 않습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 거버넌스: 이사 증언 요구 회신 기한 12월 31일, SEC·법무부 조사의 다음 공시<br>
+2. 마진: 4분기 매출총이익률 가이드 71~72%가 2월 실적에서 어디에 착지하는지<br>
+3. 위험 지표: 미 10년물 5.0% 상회 여부, VIX 20 하회 유지, 하이일드 스프레드 4.0% 하회 여부
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">이 시리즈는 미국 본토 기업만 시가총액 순서대로 다룹니다. 1회차는 상위 100개 지형, 2회차는 1위 애플, 3회차는 2위 알파벳, 이번 4회차가 3위 엔비디아입니다. 순위는 매주 금요일 종가로 다시 계산하므로 다음 회차에서 순서가 바뀔 수 있습니다.</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">이 글은 정보 정리 목적의 기록이며 특정 종목의 매수나 매도를 권하지 않습니다. 수치는 2026년 12월 18일(금) 미국 정규장 마감 기준입니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 내부회계관리제도 중대 취약점이 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 재무제표가 틀릴 위험을 회사 스스로 통제하지 못한다고 밝힌 공시입니다. 엔비디아는 12월 4일 10-Q 제출을 늦추면서 경영진의 내부통제 문화와 관계 미신고에서 취약점 2건을 공시하고 이전의 내부통제 결론을 철회했습니다. 재무제표 오류는 없다고 밝혔습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 매출이 103% 늘었는데 주가는 왜 42% 빠졌나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 실적이 아니라 거버넌스가 가격을 눌렀습니다. 10월 사상 최고 243.37달러 이후 CEO 사임과 복귀, 내부통제 중대 취약점 공시, SEC·법무부·상무부·주정부 조사와 집단소송 8건이 겹치며 12월 15일 종가 119.22달러까지 내려왔습니다. 12월 17일 청문회 뒤 3일 만에 18.5% 반등했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 4분기 가이드 1,300억 달러에는 중국 매출이 들어 있나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 들어 있지 않습니다. 회사는 4분기 매출 1,300억 달러 ±3% 전망에 중국 데이터센터 컴퓨트 매출을 0으로 가정했습니다. 3분기 중국향 데이터센터 매출이 24억 달러였으니, 중국이 다시 열리면 이 숫자는 상향 여지가 있습니다.</p>
