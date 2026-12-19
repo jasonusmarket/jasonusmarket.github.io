@@ -1,0 +1,75 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>On December 18, 2026, Nvidia (NVDA) closed at $141.22, up 2.50%, with a market value of $3.389 trillion, making it the third-largest company listed in the United States. Revenue for the fiscal 2027 third quarter was $115.8 billion, up 103% from a year earlier, and operating income rose 115% to $77.5 billion. Fourth-quarter guidance of $130 billion beat the consensus of $125.1 billion, yet the stock sits about 42% below its October high as governance probes, internal-control weaknesses and China export curbs remain open.</b> (Source: US regular session close, 4:00 p.m. ET, December 18, 2026; SEC 8-K and 10-Q; Q3 FY2027 CFO commentary; Cboe VIX close; FRED high-yield OAS as of December 17.)</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-20-1.png" alt="A linen notebook, a fountain pen, a small black computer chip on a wooden tray and a cup of coffee by a winter window" style="max-width:100%;height:auto;" /></p>
+
+<h2>A $3.4 trillion company, three weeks after a 52-week low</h2>
+
+<p>Nvidia sits third, behind Apple ($4.908 trillion) and Alphabet ($3.431 trillion) and 1.2% below No. 2. Microsoft is fourth at $3.358 trillion, just 0.9% behind Nvidia, so the second, third and fourth places all fit inside roughly one percent. A single strong week can reorder them. The stock rose 10.7% in the week to December 18, against 2.8% for Microsoft and 5.1% for Alphabet.</p>
+
+<p>The week was violent. Nvidia closed at $119.22 on December 15, its lowest close in the 52-week range of $118.25 to $243.37, then jumped 11.75% on December 17 after Commerce Secretary Howard Lutnick told a Senate banking committee hearing that he saw no reason to prosecute CEO Jensen Huang and that the Commerce Department had approved roughly 127,000 H200 chips for Chinese customers. From the December 15 close the stock gained 18.5% in three sessions. My reading: that move repriced the worst governance scenario, not the earnings outlook.</p>
+
+<h2>Q3 FY2027: revenue +103%, operating income +115%</h2>
+
+<p>The fiscal 2027 third quarter ended October 25 and was reported on November 17. Revenue reached $115.84 billion, up 103% year over year, above the company's own guide of $108.0 billion and the $109.10 billion consensus. Operating income was $77.52 billion, a 66.9% operating margin, and net income $65.29 billion, up 105%. Diluted EPS was $2.70 on a GAAP basis and $2.68 adjusted against an expected $2.48. This was the first earnings call under interim CEO Colette Kress; the board said at the time that it had no plan to bring Huang back, then reinstated him unanimously on November 23.</p>
+
+<p>Data Center made the quarter: $107.6 billion, up 110%, or 93% of total revenue. Within it, hyperscalers contributed $60.1 billion and AI clouds, industrial and enterprise $47.5 billion, up 195%. Edge computing added $8.2 billion, up 42%. Operating cash flow was $48.25 billion and capital expenditure $4.42 billion, leaving free cash flow of $43.8 billion. The company returned $28.1 billion to shareholders in the quarter, $22.1 billion in buybacks and $6.0 billion in dividends, and still had $227.3 billion left on its repurchase authorization.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-20-2.png" alt="A quiet glass office tower reflected in still water under a pale cloudy sky at dusk" style="max-width:100%;height:auto;" /></p>
+
+<h2>Q4 guidance $130B and a 71-72% gross margin guide</h2>
+
+<p>Management guided fourth-quarter revenue to $130.0 billion, plus or minus 3%, about 4% above the $125.1 billion consensus and roughly 12% above the September quarter. The guide assumes zero China data center compute revenue; China data center sales were $2.4 billion in the third quarter. The catch is margin. The gross margin guide is 71% to 72%, down three to four points from 74.8% in the third quarter, which the company attributes to rising memory prices and the early ramp of Vera Rubin. Supply commitments rose to $390 billion from $279 billion a quarter earlier, mostly multi-year memory purchases. For fiscal 2028 the company raised its revenue growth outlook to 75% from 70%.</p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Indicator</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Dec 18, 2026</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">VIX</td><td style="border:1px solid #ddd;padding:8px;">17.39 (-14.67%)</td><td style="border:1px solid #ddd;padding:8px;">Below 20, expected volatility eases</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">4.98% (-1bp)</td><td style="border:1px solid #ddd;padding:8px;">Pausing just under 5%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">High-yield spread</td><td style="border:1px solid #ddd;padding:8px;">3.71% (12/17)</td><td style="border:1px solid #ddd;padding:8px;">FRED OAS, below 4%, credit calm</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">10Y-2Y</td><td style="border:1px solid #ddd;padding:8px;">+17bp</td><td style="border:1px solid #ddd;padding:8px;">2Y 4.81%, normal curve</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Market cap</td><td style="border:1px solid #ddd;padding:8px;">$3.389 trillion</td><td style="border:1px solid #ddd;padding:8px;">No. 3 in the US, 0.9% ahead of Microsoft</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Close</td><td style="border:1px solid #ddd;padding:8px;">$141.22 (+2.50%)</td><td style="border:1px solid #ddd;padding:8px;">52-week range $118.25 to $243.37</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Q3 revenue</td><td style="border:1px solid #ddd;padding:8px;">$115.8B (+103%)</td><td style="border:1px solid #ddd;padding:8px;">Operating income $77.5B (+115%)</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Data Center</td><td style="border:1px solid #ddd;padding:8px;">$107.6B (+110%)</td><td style="border:1px solid #ddd;padding:8px;">93% of total revenue</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Q4 guidance</td><td style="border:1px solid #ddd;padding:8px;">$130.0B (±3%)</td><td style="border:1px solid #ddd;padding:8px;">Zero China data center assumed</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Gross margin guide</td><td style="border:1px solid #ddd;padding:8px;">71-72%</td><td style="border:1px solid #ddd;padding:8px;">Q3 was 74.8%, memory prices rising</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">P/E (TTM)</td><td style="border:1px solid #ddd;padding:8px;">15.2x</td><td style="border:1px solid #ddd;padding:8px;">FY27E 14.6x, FY28E 8.5x</td></tr>
+  </tbody>
+</table>
+
+<h2>Why the stock is 42% below its high</h2>
+
+<p>The gap is governance, not demand. The stock peaked intraday at $243.37 on October 6. On November 8 Jensen Huang admitted an extramarital relationship in an internal letter, and the board opened an investigation with an independent committee and outside counsel. On November 12 the board accepted his resignation and named CFO Colette Kress interim CEO; on November 23 it unanimously reinstated him, after a report that President Trump personally urged the return. The December 9 10-Q lists his resignation reason as a lack of candor. On December 4 the company filed a late-filing notice disclosing two material weaknesses in internal control over financial reporting, tied to the tone at the top and to a failure to report a relationship, and withdrew prior conclusions on internal control. On December 9 it filed the delayed 10-Q, disclosing investigations by the SEC, the Justice Department, the Commerce Department and multiple state authorities, eight class actions filed between November 9 and December 8, and possible penalties over export controls that it called reasonably possible and potentially material. Senators have asked the board chair and general counsel to testify, with a reply due December 31. On December 18 the Commerce Department added 47 entities, including Megaspeed in Indonesia, to its blacklist, and the House financial services chairman said the probe is far from over.</p>
+
+<p>I take that as the price of a discount that has not cleared. The other side exists: the stock trades at 15.2x trailing earnings and 8.5x fiscal 2028 estimates, and the average analyst target is $231.21, 64% above the close, with a Buy consensus. But targets are not results, and I do not read a low multiple here as cheap when four agencies are still writing.</p>
+
+<h2>Conclusion</h2>
+
+<p><b>In one sentence:</b></p>
+<ul>
+<li>Nvidia closed December 18 at $141.22 with a $3.389 trillion market value, No. 3 in the US, after a 10.7% week that lifted it 18.5% off its December 15 low.</li>
+<li>Q3 revenue rose 103% to $115.8 billion and Q4 guidance of $130 billion beat the consensus, yet the stock is about 42% below its October high.</li>
+<li>Governance probes, the $71-72% gross margin guide and the $390 billion of supply commitments are what to watch in the February report.</li>
+</ul>
+
+<p>Which matters more for Nvidia right now: the 71-72% gross margin guide, or the governance probes? Leave a comment with your view and I will cover it in the next note. If you want the weekly US Market Cap Top 100 series, subscribe to the blog so you do not miss the next post.</p>
+
+<h2>FAQ</h2>
+
+<p><b>What is a material weakness in internal control?</b><br/>It is a disclosure that a company's own controls may not catch a material misstatement in its financial reports. Nvidia said on December 4, 2026 that it found two material weaknesses tied to tone at the top and an unreported relationship, and withdrew earlier conclusions, while saying its financial statements had no errors.</p>
+
+<p><b>Why did Nvidia fall 42% from its high when revenue rose 103%?</b><br/>The price tracked governance, not earnings. From the October 6 high of $243.37 the stock fell to a $119.22 close on December 15 as the CEO resigned and returned, the company disclosed internal-control weaknesses, four authorities opened investigations and eight class actions were filed. It then rose 18.5% in three sessions after the December 17 Senate hearing.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: SEC 8-K Exhibit 99.1 (November 17, 2026), Q3 FY2027 CFO commentary, Form 12b-25 (December 4, 2026), 10-Q (December 9, 2026), stockanalysis.com at the December 18 close, Throne market-cap table, CNBC, Reuters, NBC and Bloomberg coverage, Cboe VIX close, FRED high-yield OAS as of December 17, 2026. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/alphabet-at-33-trillion-cloud-grew-103.html">Alphabet at $3.3 Trillion: Cloud Grew 103% While Free Cash Flow Turned Negative</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Nvidia at $3.4 Trillion: Revenue +103% While the Stock Sits 42% Below Its High","datePublished":"2026-12-20T08:15:00+09:00","dateModified":"2026-12-20T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Nvidia closed Dec 18 at $141.22 with a $3.389T market cap, No. 3 in the US. Q3 revenue rose 103% to $115.8B and Q4 guidance is $130B, yet the stock sits 42% below its high.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a material weakness in internal control?","acceptedAnswer":{"@type":"Answer","text":"It is a disclosure that a company's own controls may not catch a material misstatement in its financial reports. Nvidia said on December 4, 2026 that it found two material weaknesses tied to tone at the top and an unreported relationship, and withdrew earlier conclusions, while saying its financial statements had no errors."}},{"@type":"Question","name":"Why did Nvidia fall 42 percent from its high when revenue rose 103 percent?","acceptedAnswer":{"@type":"Answer","text":"The price tracked governance, not earnings. From the October 6 high of 243.37 dollars the stock fell to a 119.22 dollar close on December 15 as the CEO resigned and returned, the company disclosed internal-control weaknesses, four authorities opened investigations and eight class actions were filed. It then rose 18.5 percent in three sessions after the December 17 Senate hearing."}}]}
+</script>
+</div>
