@@ -1,0 +1,88 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "S&P500 7,349 4日続伸、半導体指数は-0.67%なぜ反落したか",
+  "datePublished": "2026-12-22",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "2026年12月21日の米国正規市場はS&P500が7,349.16(+0.66%)、ナスダックが25,017.28(+0.52%)と4日続伸。一方、半導体指数SOXは10,125.62(-0.67%)と反落し、米10年債利回りは5.01%へ上昇しました。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ハイイールド債スプレッドとは何ですか。3.65%の水準はどう見ますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "低格付け社債（BB格以下）の利回りと米国債利回りの差です。12月18日時点（FRED）で3.65%と前日（3.71%）から縮小し、警戒水準の4.0%を下回っているため、米10年債利回りが5.01%に上がっても信用不安は限定的と見られます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "今週のクリスマス短縮週で注目すべき経済指標はどれですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "12月22日の消費者信頼感指数と、12月23日の11月コアPCE物価指数・第3四半期GDP確報値です。12月24日は米東部時間13時に短縮取引となり、25日は休場となります。"
+      }
+    }
+  ]
+}
+</script>
+
+<p>2026年12月21日（月）の米国株式市場（正規市場・米東部時間16:00終了）は、S&amp;P500が7,349.16（+0.66%）、ナスダック総合が25,017.28（+0.52%）、ダウ平均が49,799.83（+0.45%）と3指数そろって4営業日続伸しました。一方でフィラデルフィア半導体指数（SOX）は10,125.62（-0.67%）と4日ぶりに反落し、米10年債利回りは5.01%（+3bp）へ2週間ぶりに5%台を回復しています。（出典：CNBC・Reuters・AP・FRED）</p>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-22-1.png" alt="朝の柔らかな自然光が差す木のデスクとノート、ブラックコーヒー" style="max-width:100%;height:auto;" />
+  <figcaption>12月21日終値：指数高の裏で進んだセクター間の温度差を記録。</figcaption>
+</figure>
+
+<h2>大型ハイテク主導、半導体は規制懸念で一服</h2>
+<p>S&amp;P500の11セクターのうち生活必需品（-0.85%）を除く10セクターが上昇し、通信サービス（+1.95%）とエネルギー（+1.42%）が牽引しました。アルファベット（+2.72%）、アマゾン（+1.98%）、マイクロソフト（+1.46%）、メタ（+1.41%）など自己資金力の厚い大型テックが相場を支えました。原子力発電関連のビストラも共同開発契約を受けて+6.5%高となっています。</p>
+<p>対照的に半導体は、米上院で先端AIチップ輸出規制の強化法案が可決されたことや、アーガス・リサーチによるマイクロン目標株価の引き下げ（1,500ドル→1,200ドル）が重荷になりました。マイクロン（-0.80%）、AMD（-1.54%）、ASML ADR（-1.80%）が軟調だった一方、ブロードコム（+2.4%）とエヌビディア（+0.16%）は底堅く推移しました。ナスダック100に組み入れられた初日のアンソロピックは-4.2%で終了しています。</p>
+
+<h2>主要指標とリスクチェック（12/21終値）</h2>
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">指標</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">終値・水準</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">ポイント</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">VIX指数</td><td style="border-bottom:1px solid #eee;padding:6px;">17.00（-2.24%）</td><td style="border-bottom:1px solid #eee;padding:6px;">20割れを維持し落ち着き継続</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">米10年債利回り</td><td style="border-bottom:1px solid #eee;padding:6px;">5.01%（+3bp）</td><td style="border-bottom:1px solid #eee;padding:6px;">2週間ぶりに5%台を回復</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ハイイールド債スプレッド</td><td style="border-bottom:1px solid #eee;padding:6px;">3.65%（12/18）</td><td style="border-bottom:1px solid #eee;padding:6px;">前日3.71%から低下、4.0%未満</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">長短金利差（10Y-2Y）</td><td style="border-bottom:1px solid #eee;padding:6px;">+16bp</td><td style="border-bottom:1px solid #eee;padding:6px;">2年債4.85%対比で順イールド</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">S&amp;P500 / ナスダック</td><td style="border-bottom:1px solid #eee;padding:6px;">7,349.16 / 25,017.28</td><td style="border-bottom:1px solid #eee;padding:6px;">ともに4営業日続伸</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">SOX指数</td><td style="border-bottom:1px solid #eee;padding:6px;">10,125.62（-0.67%）</td><td style="border-bottom:1px solid #eee;padding:6px;">輸出規制法案と目標引き下げが重荷</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">WTI原油 / ブレント</td><td style="border-bottom:1px solid #eee;padding:6px;">$81.94 / $90.61</td><td style="border-bottom:1px solid #eee;padding:6px;">中東情勢を受け4日続伸</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-22-2.png" alt="澄んだ冬の朝の青空と金融街のガラス張りの高層ビル" style="max-width:100%;height:auto;" />
+  <figcaption>長期金利5%時代、新NISAの積立投資でも財務体質と金利水準の意識が鍵になります。</figcaption>
+</figure>
+
+<h2>今週のチェックポイント</h2>
+<p>CMEフェドウォッチでは来年1月の25bp利上げ確率が85.0%を織り込んでいます。それでもVIXは17.00、ハイイールド債スプレッドは3.65%と安定しており、新NISAなどで長期積立を続ける立場から見れば、指数全体が崩れる局面ではなく「キャッシュフローの厚い大型株」と「規制・資金調達に敏感な銘柄」が選別される局面だと整理できます。</p>
+<ul>
+  <li>12月22日（火）：コンファレンス・ボード消費者信頼感指数</li>
+  <li>12月23日（水）：11月コアPCE物価指数・第3四半期GDP確報値</li>
+  <li>12月24日（木）：短縮取引（米東部時間13:00終了）／25日（金）：休場</li>
+</ul>
+
+<p>あわせて読みたい：<a href="https://jasonusmarketjp.blogspot.com/2026/12/s-7301-11622.html">S&amp;P500 7,301 全11セクター高、マイクロンは6.22%安なぜ</a> · <a href="https://jasonusmarketjp.blogspot.com/2026/12/343103-42.html">エヌビディア時価総額3.4兆ドル3位、売上+103%でも株価は高値比-42%なぜ</a></p>
+
+<h2>よくある質問</h2>
+<h3>ハイイールド債スプレッドとは何ですか。3.65%の水準はどう見ますか？</h3>
+<p>低格付け社債（BB格以下）の利回りと米国債利回りの差です。12月18日時点（FRED）で3.65%と前日（3.71%）から縮小し、警戒水準の4.0%を下回っているため、米10年債利回りが5.01%に上がっても信用不安は限定的と見られます。</p>
+<h3>今週のクリスマス短縮週で注目すべき経済指標はどれですか？</h3>
+<p>12月22日の消費者信頼感指数と、12月23日の11月コアPCE物価指数・第3四半期GDP確報値です。12月24日は米東部時間13時に短縮取引となり、25日は休場となります。</p>
+
+<p><em>※本記事は情報整理・記録を目的としたものであり、特定銘柄の売買を推奨するものではありません。</em></p>
