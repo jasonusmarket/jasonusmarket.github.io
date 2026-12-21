@@ -1,0 +1,101 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "S&P 500 7,349 (+0.66%): Why Chips Fell 0.67% as Yields Retook 5%",
+  "datePublished": "2026-12-22",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "On December 21, 2026, the S&P 500 gained 0.66% to 7,349.16 while the Philadelphia Semiconductor Index slipped 0.67% and the 10-year Treasury yield climbed back to 5.01%."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the high-yield credit spread, and why does 3.65% matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The ICE BofA US High Yield OAS measures the extra yield investors demand for below-investment-grade corporate debt over Treasuries. At 3.65% as of December 18, 2026 (down from 3.71% the prior day and below the 4.0% stress watch level), credit markets remain calm even as the 10-year Treasury yield reached 5.01%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did semiconductor stocks fall while the S&P 500 rose four straight days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The US Senate passed tighter advanced AI chip export control legislation, and Argus Research cut its Micron price target from $1,500 to $1,200. That pulled SOX down 0.67% to 10,125.62, with AMD down 1.54% and Micron down 0.80%, while Alphabet (+2.72%) and Amazon (+1.98%) lifted the broader index."
+      }
+    }
+  ]
+}
+</script>
+
+<p>On Monday, December 21, 2026 (regular session close, 4:00 p.m. ET), the S&amp;P 500 rose 0.66% to 7,349.16, the Nasdaq Composite gained 0.52% to 25,017.28, and the Dow Jones Industrial Average added 0.45% to 49,799.83 for a fourth consecutive daily advance. Yet the Philadelphia Semiconductor Index (SOX) dipped 0.67% to 10,125.62, and the 10-year Treasury yield climbed back to 5.01% (+3 bp). (Sources: CNBC, Reuters, AP, FRED, Dec 21, 2026 close)</p>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-22-1.png" alt="Minimalist wooden desk in soft morning window light with an open blank notebook and black coffee, symbolizing calm daily US market notes" style="max-width:100%;height:auto;" />
+  <figcaption>December 21 regular close: tracking divergences instead of headlines.</figcaption>
+</figure>
+
+<h2>Mega-Cap Strength vs. Semiconductor Pullback</h2>
+<p>Ten of the eleven S&amp;P 500 sectors closed higher, with only consumer staples (-0.85%) in the red. Communication services (+1.95%) and energy (+1.42%) led the tape as cash-rich mega-cap platforms carried the index: Alphabet (Class A) gained 2.72%, Amazon added 1.98%, Microsoft rose 1.46%, and Meta advanced 1.41%. Nuclear power names also rallied, with Vistra jumping 6.5% on a joint development agreement.</p>
+<p>Semiconductors took the opposite path after a strong run last week. The US Senate passed tighter export control legislation for advanced AI chips, raising the prospect of stricter tracking rules if cleared by the House, while Argus Research trimmed Micron's target from $1,500 to $1,200. Micron slipped 0.80%, AMD dropped 1.54%, and ASML ADR fell 1.80%. Financing-sensitive neocloud peers CoreWeave (-1.17%) and IREN (-4.87%) also retreated. By contrast, Broadcom (+2.4%) and Nvidia (+0.16%) held firm. Anthropic ended its first session in the Nasdaq 100 down 4.2%.</p>
+
+<h2>Risk Dashboard and Key Closing Numbers</h2>
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">Indicator</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">Close (12/21)</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">One-Line Takeaway</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">VIX</td><td style="border-bottom:1px solid #eee;padding:6px;">17.00 (-2.24%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Below 20; near-term fear remains contained</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">US 10Y Yield</td><td style="border-bottom:1px solid #eee;padding:6px;">5.01% (+3 bp)</td><td style="border-bottom:1px solid #eee;padding:6px;">Intraday high 5.032%; first close above 5% in two weeks</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">HY Spread (FRED)</td><td style="border-bottom:1px solid #eee;padding:6px;">3.65% (12/18)</td><td style="border-bottom:1px solid #eee;padding:6px;">Narrowed from 3.71%; no credit stress below 4.0%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">10Y-2Y Spread</td><td style="border-bottom:1px solid #eee;padding:6px;">+16 bp</td><td style="border-bottom:1px solid #eee;padding:6px;">Positive slope with 2Y at 4.85%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">S&amp;P 500</td><td style="border-bottom:1px solid #eee;padding:6px;">7,349.16 (+0.66%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Four-day winning streak, longest since October</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">Nasdaq Composite</td><td style="border-bottom:1px solid #eee;padding:6px;">25,017.28 (+0.52%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Big tech outweighed chip weakness</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">SOX (Semis)</td><td style="border-bottom:1px solid #eee;padding:6px;">10,125.62 (-0.67%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Export-control bill and target cut weighed</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">DXY / WTI Oil</td><td style="border-bottom:1px solid #eee;padding:6px;">106.20 / $81.94</td><td style="border-bottom:1px solid #eee;padding:6px;">Dollar eased -0.26%; Brent rose to $90.61</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-22-2.png" alt="Modern glass financial district skyscrapers against a crisp pale blue winter morning sky" style="max-width:100%;height:auto;" />
+  <figcaption>A 5% yield tests balance sheets differently across technology.</figcaption>
+</figure>
+
+<h2>Reading a 5.01% Treasury Yield Calmly</h2>
+<p>With CME FedWatch pricing an 85.0% probability of a 25 bp hike in January, the return of the 10-year yield to 5.01% matters less as a headline and more as a filter. Credit markets are not panicking: the high-yield spread tightened to 3.65% on December 18, and the VIX eased to 17.00. In my view, that explains why the divergence appeared inside technology itself. Companies funding growth from internal cash flow absorbed higher yields far more easily than hardware and neocloud names facing both financing costs and policy overhang.</p>
+
+<h2>Key Levels to Watch This Holiday Week</h2>
+<ul>
+  <li><strong>10-year yield at 5.0%:</strong> watch whether rates hold above 5.0% (currently 5.01%) alongside VIX staying under 20 (currently 17.00).</li>
+  <li><strong>High-yield spread at 4.0%:</strong> currently 3.65% (Dec 18 FRED); widening toward 4.0% would change the risk regime.</li>
+  <li><strong>Calendar:</strong> Conference Board consumer confidence on Dec 22, November core PCE and Q3 final GDP on Dec 23, early close at 1:00 p.m. ET on Dec 24, and closed Dec 25 for Christmas.</li>
+</ul>
+
+<p>Previous notes: <a href="https://jasonusmarket.blogspot.com/2026/12/on-december-18-2026-s-500-rose-1.html">S&amp;P 500 7,301: Why Micron Fell 6.22% as All 11 Sectors Rose</a> · <a href="https://jasonusmarket.blogspot.com/2026/12/nvidia-at-34-trillion-revenue-103-while.html">Nvidia at $3.4 Trillion: Revenue +103% While the Stock Sits 42% Below Its High</a></p>
+
+<h2>Conclusion</h2>
+<p><strong>In one sentence:</strong></p>
+<ul>
+  <li>Equities extended their winning streak to four days as mega-cap platforms (+1.4% to +2.7%) lifted ten of eleven sectors.</li>
+  <li>Semiconductors (-0.67%) paused under export-control legislation and a Micron target cut, showing policy risk hits unevenly.</li>
+  <li>With the 10-year at 5.01% and HY spreads at 3.65%, credit stability remains intact ahead of Wednesday's PCE report.</li>
+</ul>
+<p>During a shortened Christmas week, are you watching mega-cap momentum or semiconductor stabilization first? Share your view in the comments below.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What is the high-yield credit spread, and why does 3.65% matter?</h3>
+<p>The ICE BofA US High Yield OAS measures the extra yield investors demand for below-investment-grade corporate debt over Treasuries. At 3.65% as of December 18, 2026 (down from 3.71% the prior day and below the 4.0% stress watch level), credit markets remain calm even as the 10-year Treasury yield reached 5.01%.</p>
+
+<h3>Why did semiconductor stocks fall while the S&amp;P 500 rose four straight days?</h3>
+<p>The US Senate passed tighter advanced AI chip export control legislation, and Argus Research cut its Micron price target from $1,500 to $1,200. That pulled SOX down 0.67% to 10,125.62, with AMD down 1.54% and Micron down 0.80%, while Alphabet (+2.72%) and Amazon (+1.98%) lifted the broader index.</p>
+
+<p><em>Disclaimer: This note is for informational and journaling purposes only and is not investment advice.</em></p>
