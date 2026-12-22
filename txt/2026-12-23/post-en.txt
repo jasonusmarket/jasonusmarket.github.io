@@ -1,0 +1,100 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Nvidia Cut to AA-, SOX Drops 4.57%: Why 9 of 11 Sectors Still Rose",
+  "datePublished": "2026-12-23",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "Dec 22, 2026: Nasdaq fell 1.08% and SOX slid 4.57% after Nvidia's cut to AA- and House chip curbs passed, while 9 of 11 sectors rose."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does S&P downgrading Nvidia from AA to AA- with a negative outlook mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AA- remains a very high investment-grade rating, so immediate funding access is unlikely to be disrupted. Still, the one-notch cut and negative outlook reflect internal-control and export-probe risks, leaving room for further downgrades; Nvidia shares dropped 4.60% on December 22, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did 9 of 11 S&P 500 sectors rise while the Nasdaq fell 1.08%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selling concentrated in AI semiconductors (-4.57% on SOX) after the House passed China chip-export restrictions 331-0 and S&P cut Nvidia. Meanwhile, Middle East shipping attacks pushed WTI crude up 3.3% to $84.34, lifting energy (+1.51%), staples (+0.86%), and real estate (+0.67%)."
+      }
+    }
+  ]
+}
+</script>
+
+<p>On Tuesday, December 22, 2026 (regular session close, 4:00 p.m. ET), the Dow Jones Industrial Average dipped 0.04% to 49,781.23 (-18.60 points), the S&amp;P 500 fell 0.42% to 7,318.07 (-31.09 points), and the Nasdaq Composite slid 1.08% to 24,745.98 (-271.30 points), ending a four-day winning streak. The Philadelphia Semiconductor Index (SOX) tumbled 4.57% to 9,662.63 as export-control legislation and a credit-rating downgrade hit chipmakers simultaneously. (Sources: CNBC, MarketWatch, AP, FRED, Dec 22, 2026 close)</p>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-23-1.png" alt="Minimalist wooden desk by a winter morning window with an open cream notebook, black pen, and espresso cup" style="max-width:100%;height:auto;" />
+  <figcaption>December 22 regular close: semiconductor pressure stood apart from broader sector breadth.</figcaption>
+</figure>
+
+<h2>Chip Export Curbs, Nvidia Downgrade, and AI Pricing Pressure</h2>
+<p>Semiconductors bore the brunt of the session after two headlines landed back to back. Following the Senate's unanimous vote over the weekend, the US House passed a package tightening advanced AI chip and equipment export controls to China by 331-0, sending the bill to President Trump's desk. The measure also pushes allies to tighten equipment restrictions, prompting ASML to warn of potential supply-chain disruption.</p>
+<p>At the same time, S&amp;P Global Ratings downgraded Nvidia's long-term credit rating one notch from AA to AA- with a negative outlook, citing internal-control weaknesses, ongoing investigations tied to export rules, and oversight deficiencies. Nvidia fell 4.60%, while AMD lost 5.80%, Intel fell 3.94%, Micron shed 3.26%, Broadcom slipped 2.71%, TSMC ADR dropped 3.06%, SK hynix ADR fell 4.59%, and Cadence Design Systems sank 13.86%. Adding to sentiment pressure, China's Moonshot AI launched a heavily discounted model priced roughly one-seventh of its prior token cost, dragging Anthropic down 7.2%.</p>
+
+<h2>Risk Dashboard and Key Closing Numbers</h2>
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">Indicator</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">Close (12/22)</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">One-Line Takeaway</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">VIX</td><td style="border-bottom:1px solid #eee;padding:6px;">17.35 (+2.06%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Still under 20; limited spillover panic</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">US 10Y Yield</td><td style="border-bottom:1px solid #eee;padding:6px;">5.011% (+0.2 bp)</td><td style="border-bottom:1px solid #eee;padding:6px;">Flat just above 5.0% despite oil surge</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">HY Spread (FRED)</td><td style="border-bottom:1px solid #eee;padding:6px;">3.57% (12/21)</td><td style="border-bottom:1px solid #eee;padding:6px;">Tightened 8 bp from 3.65%; below 4.0%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">10Y-2Y Spread</td><td style="border-bottom:1px solid #eee;padding:6px;">+16.8 bp</td><td style="border-bottom:1px solid #eee;padding:6px;">2Y at 4.843%; curve slightly steeper</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">Dow Jones</td><td style="border-bottom:1px solid #eee;padding:6px;">49,781.23 (-0.04%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Nearly flat on defensive support</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">S&amp;P 500</td><td style="border-bottom:1px solid #eee;padding:6px;">7,318.07 (-0.42%)</td><td style="border-bottom:1px solid #eee;padding:6px;">First loss in five sessions; 9 sectors up</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">Nasdaq Composite</td><td style="border-bottom:1px solid #eee;padding:6px;">24,745.98 (-1.08%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Four-day rally snapped by chip selloff</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">SOX (Semis)</td><td style="border-bottom:1px solid #eee;padding:6px;">9,662.63 (-4.57%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Export bill and Nvidia cut hit hard</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">WTI Crude / DXY</td><td style="border-bottom:1px solid #eee;padding:6px;">$84.34 / 106.11</td><td style="border-bottom:1px solid #eee;padding:6px;">Oil jumped +3.3% on Middle East risk</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-23-2.png" alt="Modern dark glass skyscrapers under a quiet pale overcast winter dawn sky" style="max-width:100%;height:auto;" />
+  <figcaption>Higher oil and a 5.011% 10-year yield put Wednesday's PCE print in focus.</figcaption>
+</figure>
+
+<h2>Oil Surge and Quiet Rotation Outside Chips</h2>
+<p>Beneath the red index close, market breadth held up surprisingly well: 9 of 11 S&amp;P 500 sectors finished higher. Escalating shipping attacks in the Middle East drove WTI crude futures up 3.3% to $84.34 a barrel, lifting energy (+1.51%), while defensive buyers moved into consumer staples (+0.86%) and real estate (+0.67%). Meta (+1.32%) and Amazon (+1.19%) also closed higher, and Gilead Sciences rose 3.76% after winning approval for a cancer cell therapy.</p>
+<p>In my view, Tuesday looked less like broad risk-off capitulation and more like a targeted repricing of AI chip policy and governance risk. The VIX stayed calm at 17.35, and the high-yield credit spread actually narrowed 8 bp to 3.57% (Dec 21 FRED). Still, climbing oil keeps inflation sticky right ahead of Wednesday's inflation report.</p>
+
+<h2>Key Levels to Watch Before November PCE</h2>
+<ul>
+  <li><strong>November PCE inflation (Dec 23):</strong> consensus expects +3.7% YoY headline and +3.4% YoY core, shaping odds for a January 25 bp Fed hike.</li>
+  <li><strong>Risk thresholds:</strong> watch whether the 10-year yield holds 5.0% (now 5.011%), VIX stays under 20 (17.35), and HY spreads stay under 4.0% (3.57%).</li>
+  <li><strong>Policy &amp; holiday calendar:</strong> watch for President Trump's signature on the chip export bill ahead of the early close on Dec 24 (1:00 p.m. ET) and Christmas closure on Dec 25.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What does S&amp;P downgrading Nvidia from AA to AA- with a negative outlook mean?</h3>
+<p>AA- remains a very high investment-grade rating, so immediate funding access is unlikely to be disrupted. Still, the one-notch cut and negative outlook reflect internal-control and export-probe risks, leaving room for further downgrades; Nvidia shares dropped 4.60% on December 22, 2026.</p>
+<h3>Why did 9 of 11 S&amp;P 500 sectors rise while the Nasdaq fell 1.08%?</h3>
+<p>Selling concentrated in AI semiconductors (-4.57% on SOX) after the House passed China chip-export restrictions 331-0 and S&amp;P cut Nvidia. Meanwhile, Middle East shipping attacks pushed WTI crude up 3.3% to $84.34, lifting energy (+1.51%), staples (+0.86%), and real estate (+0.67%).</p>
+
+<h2>Conclusion</h2>
+<p><strong>In one sentence:</strong></p>
+<ul>
+  <li>Chips drove Tuesday's drop: SOX fell 4.57% on export curbs and Nvidia's downgrade to AA-.</li>
+  <li>The rest of the tape held up: 9 of 11 S&amp;P 500 sectors finished green and HY spreads tightened to 3.57%.</li>
+  <li>Energy and inflation are back in play: WTI jumped 3.3% to $84.34 ahead of Wednesday's November PCE release.</li>
+</ul>
+<p>Ahead of the PCE report, are you watching semiconductor stabilization or oil-driven inflation pressure first? Share your key threshold in the comments.</p>
+<p>Related notes: <a href="https://jasonusmarket.blogspot.com/2026/12/s-500-7349-066-why-chips-fell-067-as.html">S&amp;P 500 7,349 (+0.66%): Why Chips Fell 0.67% as Yields Retook 5%</a> · <a href="https://jasonusmarket.blogspot.com/2026/12/nvidia-at-34-trillion-revenue-103-while.html">Nvidia at $3.4 Trillion: Revenue +103% While the Stock Sits 42% Below Its High</a></p>
+<p><em>Disclaimer: This note is for informational journaling only and does not constitute investment advice. Figures reflect the December 22, 2026 US regular session close.</em></p>

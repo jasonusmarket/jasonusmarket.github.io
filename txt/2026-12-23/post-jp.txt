@@ -1,0 +1,81 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "エヌビディアAA-格下げ、半導体指数-4.57%急落も11セクター中9つ上昇した理由",
+  "datePublished": "2026-12-23",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "2026年12月22日の米国正規市場はナスダックが24,745.98(-1.08%)、半導体指数SOXが9,662.63(-4.57%)と急落。輸出規制強化とエヌビディア格下げが重なる一方、WTI原油は84.34ドル(+3.3%)へ上昇しました。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "S&PによるエヌビディアのAA→AA-格下げとは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "企業の債務返済能力を示す格付けを1段階引き下げたものです。AA-は依然として最上位圏の信用力で直ちに資金調達へ支障は出ませんが、見通し「ネガティブ」は追加格下げ余地を意味し、当日は株価が4.60%下落しました。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "12月23日発表の11月PCE物価指数で注目すべき水準は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "市場予想は前年比で総合+3.7%、コア+3.4%です。WTI原油が84.34ドル(+3.3%)へ上昇し米10年債利回りが5.011%にあるなか、予想を上振れすれば来年1月の25bp利上げ観測が一段と強まる可能性があります。"
+      }
+    }
+  ]
+}
+</script>
+
+<p>2026年12月22日（火）の米国株式市場（正規市場・米東部時間16:00終了）は、ダウ平均が49,781.23（-0.04%）、S&amp;P500が7,318.07（-0.42%）、ナスダック総合が24,745.98（-1.08%）と反落し、4営業日続伸が止まりました。フィラデルフィア半導体指数（SOX）は9,662.63（-4.57%）と2日連続で大きく下げています。（出典：CNBC・MarketWatch・AP・FRED）</p>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-23-1.png" alt="冬の朝の自然光が差す木のデスクとノート、エスプレッソカップ" style="max-width:100%;height:auto;" />
+  <figcaption>12月22日終値：半導体に売りが集中し、ディフェンシブやエネルギーは底堅く推移。</figcaption>
+</figure>
+
+<h2>輸出規制強化とエヌビディア格下げが重荷に</h2>
+<p>下落の中心は半導体でした。米上院の全会一致可決に続き、米下院も中国向け先端AIチップ・製造装置の輸出規制強化法案を331対0で通過させ、大統領署名のみを残す段階となりました。さらにS&amp;Pがエヌビディアの長期格付けをAAからAA-（見通しネガティブ）へ引き下げ、エヌビディアは-4.60%、AMDは-5.80%、インテルは-3.94%、マイクロンは-3.26%、SKハイニックスADRは-4.59%、ケイデンスは-13.86%と軒並み下落しました。中国Moonshot AIの低価格モデル発表もあり、アンソロピックも-7.2%安となっています。</p>
+
+<h2>主要指標とリスクチェック（12/22終値）</h2>
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">指標</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">終値・水準</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">ポイント</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">VIX指数</td><td style="border-bottom:1px solid #eee;padding:6px;">17.35（+2.06%）</td><td style="border-bottom:1px solid #eee;padding:6px;">20割れを維持し全面安は回避</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">米10年債利回り</td><td style="border-bottom:1px solid #eee;padding:6px;">5.011%（+0.2bp）</td><td style="border-bottom:1px solid #eee;padding:6px;">5%台前半で小動き</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ハイイールド債スプレッド</td><td style="border-bottom:1px solid #eee;padding:6px;">3.57%（12/21）</td><td style="border-bottom:1px solid #eee;padding:6px;">前日3.65%から低下、4.0%未満</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">長短金利差（10Y-2Y）</td><td style="border-bottom:1px solid #eee;padding:6px;">+16.8bp</td><td style="border-bottom:1px solid #eee;padding:6px;">2年債4.843%対比でやや拡大</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ダウ / S&amp;P500</td><td style="border-bottom:1px solid #eee;padding:6px;">49,781.23 / 7,318.07</td><td style="border-bottom:1px solid #eee;padding:6px;">-0.04% / -0.42%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ナスダック / SOX</td><td style="border-bottom:1px solid #eee;padding:6px;">24,745.98 / 9,662.63</td><td style="border-bottom:1px solid #eee;padding:6px;">-1.08% / -4.57%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">WTI原油 / ドル円相当</td><td style="border-bottom:1px solid #eee;padding:6px;">$84.34（+3.3%） / DXY 106.11</td><td style="border-bottom:1px solid #eee;padding:6px;">中東情勢で原油急騰</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-23-2.png" alt="静かな冬の夜明けの曇り空と金融街のガラス張りの高層ビル" style="max-width:100%;height:auto;" />
+  <figcaption>原油高と米10年債5%台、今夜の11月PCEが年末相場の分かれ目になります。</figcaption>
+</figure>
+
+<h2>原油高のなか9セクターは堅調</h2>
+<p>指数は下げたものの、S&amp;P500の11セクター中9セクターは上昇しました。中東の航路攻撃激化でWTI原油が84.34ドル（+3.3%）へ急騰しエネルギー（+1.51%）が買われたほか、生活必需品（+0.86%）や不動産（+0.67%）、メタ（+1.32%）、アマゾン（+1.19%）も底堅さを示しました。新NISAで長期積立を続ける視点では、半導体規制や原油高といった個別材料が重なってもハイイールド債スプレッドは3.57%と落ち着いている点が冷静な判断材料になります。</p>
+
+<h2>よくある質問</h2>
+<h3>S&amp;PによるエヌビディアのAA→AA-格下げとは何ですか？</h3>
+<p>企業の債務返済能力を示す格付けを1段階引き下げたものです。AA-は依然として最上位圏の信用力で直ちに資金調達へ支障は出ませんが、見通し「ネガティブ」は追加格下げ余地を意味し、当日は株価が4.60%下落しました。</p>
+<h3>12月23日発表の11月PCE物価指数で注目すべき水準は？</h3>
+<p>市場予想は前年比で総合+3.7%、コア+3.4%です。WTI原油が84.34ドル（+3.3%）へ上昇し米10年債利回りが5.011%にあるなか、予想を上振れすれば来年1月の25bp利上げ観測が一段と強まる可能性があります。</p>
+
+<p>あわせて読みたい：<a href="https://jasonusmarketjp.blogspot.com/2026/12/s-7349-4-067.html">S&amp;P500 7,349 4日続伸、半導体指数は-0.67%なぜ反落したか</a> · <a href="https://jasonusmarketjp.blogspot.com/2026/12/343103-42.html">エヌビディア時価総額3.4兆ドル3位、売上+103%でも株価は高値比-42%なぜ</a></p>
+<p><em>※本記事は情報記録を目的としており、特定銘柄の売買を推奨するものではありません。数値は2026年12月22日米国正規市場終値基準です。</em></p>
