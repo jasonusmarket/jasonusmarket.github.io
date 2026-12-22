@@ -1,0 +1,416 @@
+{
+ "generated_at": "2026-12-22 (KST)",
+ "set": "set_v2_test4 (2차 대표 시안 4종)",
+ "total_files": 12,
+ "total_pass": 12,
+ "total_fail": 0,
+ "summary": {
+  "src_1024": {
+   "count": 4,
+   "pass": 4,
+   "fail": 0
+  },
+  "line": {
+   "count": 4,
+   "pass": 4,
+   "fail": 0
+  },
+  "ogq": {
+   "count": 4,
+   "pass": 4,
+   "fail": 0
+  }
+ },
+ "text_color_checks": {
+  "01_visit": {
+   "hex": "#1971C2",
+   "exact_px": 56280
+  },
+  "02_empathy": {
+   "hex": "#D6336C",
+   "exact_px": 36342
+  },
+  "03_saved": {
+   "hex": "#2B8A3E",
+   "exact_px": 56341
+  },
+  "04_heart_notext": {
+   "hex": null,
+   "exact_px": null
+  }
+ },
+ "records": [
+  {
+   "group": "src_1024",
+   "file": "src_1024/01_visit.png",
+   "width": 1024,
+   "height": 1024,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    86,
+    24,
+    939,
+    992
+   ],
+   "margins": {
+    "L": 86,
+    "T": 24,
+    "R": 85,
+    "B": 32
+   },
+   "bytes": 631019,
+   "sha256_16": "1e36f5d434fef66e",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "line",
+   "file": "line/01_visit.png",
+   "width": 370,
+   "height": 320,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    51,
+    10,
+    318,
+    302
+   ],
+   "margins": {
+    "L": 51,
+    "T": 10,
+    "R": 52,
+    "B": 18
+   },
+   "bytes": 76929,
+   "sha256_16": "9b56eb658f57eac2",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "ogq",
+   "file": "ogq/01_visit.png",
+   "width": 740,
+   "height": 640,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    103,
+    16,
+    638,
+    616
+   ],
+   "margins": {
+    "L": 103,
+    "T": 16,
+    "R": 102,
+    "B": 24
+   },
+   "bytes": 270983,
+   "sha256_16": "6cf13ed9219494fd",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "src_1024",
+   "file": "src_1024/02_empathy.png",
+   "width": 1024,
+   "height": 1024,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    207,
+    24,
+    808,
+    992
+   ],
+   "margins": {
+    "L": 207,
+    "T": 24,
+    "R": 216,
+    "B": 32
+   },
+   "bytes": 648191,
+   "sha256_16": "ae4de654c97daa4e",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "line",
+   "file": "line/02_empathy.png",
+   "width": 370,
+   "height": 320,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    89,
+    10,
+    278,
+    302
+   ],
+   "margins": {
+    "L": 89,
+    "T": 10,
+    "R": 92,
+    "B": 18
+   },
+   "bytes": 84549,
+   "sha256_16": "e8bbd36423030ebd",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "ogq",
+   "file": "ogq/02_empathy.png",
+   "width": 740,
+   "height": 640,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    178,
+    16,
+    555,
+    616
+   ],
+   "margins": {
+    "L": 178,
+    "T": 16,
+    "R": 185,
+    "B": 24
+   },
+   "bytes": 286662,
+   "sha256_16": "79f310e1ef877d86",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "src_1024",
+   "file": "src_1024/03_saved.png",
+   "width": 1024,
+   "height": 1024,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    102,
+    24,
+    920,
+    992
+   ],
+   "margins": {
+    "L": 102,
+    "T": 24,
+    "R": 104,
+    "B": 32
+   },
+   "bytes": 666281,
+   "sha256_16": "3fe512003cd7aba7",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "line",
+   "file": "line/03_saved.png",
+   "width": 370,
+   "height": 320,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    56,
+    10,
+    312,
+    302
+   ],
+   "margins": {
+    "L": 56,
+    "T": 10,
+    "R": 58,
+    "B": 18
+   },
+   "bytes": 89065,
+   "sha256_16": "2d5a2476a073e568",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "ogq",
+   "file": "ogq/03_saved.png",
+   "width": 740,
+   "height": 640,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    113,
+    16,
+    626,
+    616
+   ],
+   "margins": {
+    "L": 113,
+    "T": 16,
+    "R": 114,
+    "B": 24
+   },
+   "bytes": 296848,
+   "sha256_16": "dbd3024413c762af",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "src_1024",
+   "file": "src_1024/04_heart_notext.png",
+   "width": 1024,
+   "height": 1024,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    73,
+    24,
+    950,
+    1000
+   ],
+   "margins": {
+    "L": 73,
+    "T": 24,
+    "R": 74,
+    "B": 24
+   },
+   "bytes": 964122,
+   "sha256_16": "f08db586082c1540",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "line",
+   "file": "line/04_heart_notext.png",
+   "width": 370,
+   "height": 320,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    50,
+    10,
+    319,
+    310
+   ],
+   "margins": {
+    "L": 50,
+    "T": 10,
+    "R": 51,
+    "B": 10
+   },
+   "bytes": 131631,
+   "sha256_16": "755f086fb1a869b2",
+   "errors": [],
+   "status": "PASS"
+  },
+  {
+   "group": "ogq",
+   "file": "ogq/04_heart_notext.png",
+   "width": 740,
+   "height": 640,
+   "bit_depth": 8,
+   "color_type": 6,
+   "mode": "RGBA",
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    97,
+    16,
+    643,
+    624
+   ],
+   "margins": {
+    "L": 97,
+    "T": 16,
+    "R": 97,
+    "B": 16
+   },
+   "bytes": 431495,
+   "sha256_16": "6c7b375e140b5bed",
+   "errors": [],
+   "status": "PASS"
+  }
+ ]
+}
