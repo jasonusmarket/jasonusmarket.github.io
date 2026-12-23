@@ -1,0 +1,13 @@
+﻿group,code,file,width,height,mode,bit_depth,color_type,corners,margins,bytes,kb,sha256_16,verdict,reasons
+src_1024,01_cold,src_1024/01_cold.png,1024,1024,RGBA,8,6,"[0, 0, 0, 0]","[222, 24, 222, 32]",646105,631.0,f68a6557f7210d7c,PASS,
+src_1024,02_hotpack,src_1024/02_hotpack.png,1024,1024,RGBA,8,6,"[0, 0, 0, 0]","[86, 24, 85, 32]",595818,581.9,a4ca65dfb2c0a555,PASS,
+src_1024,03_home,src_1024/03_home.png,1024,1024,RGBA,8,6,"[0, 0, 0, 0]","[34, 24, 35, 32]",677871,662.0,a0eb25dd0ab55028,PASS,
+src_1024,04_snow_textless,src_1024/04_snow_textless.png,1024,1024,RGBA,8,6,"[0, 0, 0, 0]","[138, 24, 138, 24]",778055,759.8,23483a755c49f72b,PASS,
+line,01_cold,line/01_cold.png,370,320,RGBA,8,6,"[0, 0, 0, 0]","[101, 10, 101, 18]",83640,81.7,028a691b3347f3c7,PASS,
+line,02_hotpack,line/02_hotpack.png,370,320,RGBA,8,6,"[0, 0, 0, 0]","[51, 10, 52, 18]",79504,77.6,1434567f1ad03447,PASS,
+line,03_home,line/03_home.png,370,320,RGBA,8,6,"[0, 0, 0, 0]","[28, 10, 28, 18]",85932,83.9,6a4ffc53d6113025,PASS,
+line,04_snow_textless,line/04_snow_textless.png,370,320,RGBA,8,6,"[0, 0, 0, 0]","[70, 10, 70, 10]",104778,102.3,e225f9e54e9af0b9,PASS,
+ogq,01_cold,ogq/01_cold.png,740,640,RGBA,8,6,"[0, 0, 0, 0]","[192, 16, 193, 24]",284547,277.9,71386f2256fdaa76,PASS,
+ogq,02_hotpack,ogq/02_hotpack.png,740,640,RGBA,8,6,"[0, 0, 0, 0]","[103, 16, 102, 24]",264189,258.0,454759a7489b38f7,PASS,
+ogq,03_home,ogq/03_home.png,740,640,RGBA,8,6,"[0, 0, 0, 0]","[55, 16, 55, 24]",290044,283.2,90b542b74d86ce8c,PASS,
+ogq,04_snow_textless,ogq/04_snow_textless.png,740,640,RGBA,8,6,"[0, 0, 0, 0]","[137, 16, 137, 16]",347964,339.8,8459b07bc1f67f37,PASS,

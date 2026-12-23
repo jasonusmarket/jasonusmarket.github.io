@@ -1,0 +1,524 @@
+{
+  "created": "2026-12-24 KST",
+  "target": "겨울 대표 시안 4종 (winter-v2-test4)",
+  "total_checked": 12,
+  "pass": 12,
+  "fail": 0,
+  "sha256_duplicates": {},
+  "pairwise_dhash_line": [
+    {
+      "a": "01_cold",
+      "b": "02_hotpack",
+      "dhash_dist": 14
+    },
+    {
+      "a": "01_cold",
+      "b": "03_home",
+      "dhash_dist": 19
+    },
+    {
+      "a": "01_cold",
+      "b": "04_snow_textless",
+      "dhash_dist": 16
+    },
+    {
+      "a": "02_hotpack",
+      "b": "03_home",
+      "dhash_dist": 9
+    },
+    {
+      "a": "02_hotpack",
+      "b": "04_snow_textless",
+      "dhash_dist": 24
+    },
+    {
+      "a": "03_home",
+      "b": "04_snow_textless",
+      "dhash_dist": 27
+    }
+  ],
+  "min_ref_dhash": {
+    "01_cold": {
+      "closest": "1차 05_ok.png",
+      "min_dist": 5,
+      "top3": [
+        [
+          5,
+          "1차 05_ok.png"
+        ],
+        [
+          5,
+          "1차 19_check.png"
+        ],
+        [
+          6,
+          "1차 07_no.png"
+        ]
+      ]
+    },
+    "02_hotpack": {
+      "closest": "v2시안 03_saved.png",
+      "min_dist": 6,
+      "top3": [
+        [
+          6,
+          "v2시안 03_saved.png"
+        ],
+        [
+          8,
+          "1차 02_sad.png"
+        ],
+        [
+          9,
+          "1차 17_wow.png"
+        ]
+      ]
+    },
+    "03_home": {
+      "closest": "1차 15_surprise.png",
+      "min_dist": 10,
+      "top3": [
+        [
+          10,
+          "1차 15_surprise.png"
+        ],
+        [
+          10,
+          "1차 18_goodjob.png"
+        ],
+        [
+          11,
+          "1차 04_angry.png"
+        ]
+      ]
+    },
+    "04_snow_textless": {
+      "closest": "1차 07_no.png",
+      "min_dist": 16,
+      "top3": [
+        [
+          16,
+          "1차 07_no.png"
+        ],
+        [
+          16,
+          "1차 21_congrats.png"
+        ],
+        [
+          18,
+          "1차 01_joy.png"
+        ]
+      ]
+    }
+  },
+  "rows": [
+    {
+      "group": "src_1024",
+      "code": "01_cold",
+      "file": "src_1024/01_cold.png",
+      "exists": true,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        222,
+        24,
+        802,
+        992
+      ],
+      "margins": [
+        222,
+        24,
+        222,
+        32
+      ],
+      "bytes": 646105,
+      "kb": 631.0,
+      "sha256_16": "f68a6557f7210d7c",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "src_1024",
+      "code": "02_hotpack",
+      "file": "src_1024/02_hotpack.png",
+      "exists": true,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        86,
+        24,
+        939,
+        992
+      ],
+      "margins": [
+        86,
+        24,
+        85,
+        32
+      ],
+      "bytes": 595818,
+      "kb": 581.9,
+      "sha256_16": "a4ca65dfb2c0a555",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "src_1024",
+      "code": "03_home",
+      "file": "src_1024/03_home.png",
+      "exists": true,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        34,
+        24,
+        989,
+        992
+      ],
+      "margins": [
+        34,
+        24,
+        35,
+        32
+      ],
+      "bytes": 677871,
+      "kb": 662.0,
+      "sha256_16": "a0eb25dd0ab55028",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "src_1024",
+      "code": "04_snow_textless",
+      "file": "src_1024/04_snow_textless.png",
+      "exists": true,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        138,
+        24,
+        886,
+        1000
+      ],
+      "margins": [
+        138,
+        24,
+        138,
+        24
+      ],
+      "bytes": 778055,
+      "kb": 759.8,
+      "sha256_16": "23483a755c49f72b",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "line",
+      "code": "01_cold",
+      "file": "line/01_cold.png",
+      "exists": true,
+      "width": 370,
+      "height": 320,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        101,
+        10,
+        269,
+        302
+      ],
+      "margins": [
+        101,
+        10,
+        101,
+        18
+      ],
+      "bytes": 83640,
+      "kb": 81.7,
+      "sha256_16": "028a691b3347f3c7",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "line",
+      "code": "02_hotpack",
+      "file": "line/02_hotpack.png",
+      "exists": true,
+      "width": 370,
+      "height": 320,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        51,
+        10,
+        318,
+        302
+      ],
+      "margins": [
+        51,
+        10,
+        52,
+        18
+      ],
+      "bytes": 79504,
+      "kb": 77.6,
+      "sha256_16": "1434567f1ad03447",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "line",
+      "code": "03_home",
+      "file": "line/03_home.png",
+      "exists": true,
+      "width": 370,
+      "height": 320,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        28,
+        10,
+        342,
+        302
+      ],
+      "margins": [
+        28,
+        10,
+        28,
+        18
+      ],
+      "bytes": 85932,
+      "kb": 83.9,
+      "sha256_16": "6a4ffc53d6113025",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "line",
+      "code": "04_snow_textless",
+      "file": "line/04_snow_textless.png",
+      "exists": true,
+      "width": 370,
+      "height": 320,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        70,
+        10,
+        300,
+        310
+      ],
+      "margins": [
+        70,
+        10,
+        70,
+        10
+      ],
+      "bytes": 104778,
+      "kb": 102.3,
+      "sha256_16": "e225f9e54e9af0b9",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "ogq",
+      "code": "01_cold",
+      "file": "ogq/01_cold.png",
+      "exists": true,
+      "width": 740,
+      "height": 640,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        192,
+        16,
+        547,
+        616
+      ],
+      "margins": [
+        192,
+        16,
+        193,
+        24
+      ],
+      "bytes": 284547,
+      "kb": 277.9,
+      "sha256_16": "71386f2256fdaa76",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "ogq",
+      "code": "02_hotpack",
+      "file": "ogq/02_hotpack.png",
+      "exists": true,
+      "width": 740,
+      "height": 640,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        103,
+        16,
+        638,
+        616
+      ],
+      "margins": [
+        103,
+        16,
+        102,
+        24
+      ],
+      "bytes": 264189,
+      "kb": 258.0,
+      "sha256_16": "454759a7489b38f7",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "ogq",
+      "code": "03_home",
+      "file": "ogq/03_home.png",
+      "exists": true,
+      "width": 740,
+      "height": 640,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        55,
+        16,
+        685,
+        616
+      ],
+      "margins": [
+        55,
+        16,
+        55,
+        24
+      ],
+      "bytes": 290044,
+      "kb": 283.2,
+      "sha256_16": "90b542b74d86ce8c",
+      "verdict": "PASS",
+      "reasons": ""
+    },
+    {
+      "group": "ogq",
+      "code": "04_snow_textless",
+      "file": "ogq/04_snow_textless.png",
+      "exists": true,
+      "width": 740,
+      "height": 640,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "color_type": 6,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bbox": [
+        137,
+        16,
+        603,
+        624
+      ],
+      "margins": [
+        137,
+        16,
+        137,
+        16
+      ],
+      "bytes": 347964,
+      "kb": 339.8,
+      "sha256_16": "8459b07bc1f67f37",
+      "verdict": "PASS",
+      "reasons": ""
+    }
+  ]
+}
