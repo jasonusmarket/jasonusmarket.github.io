@@ -1,0 +1,145 @@
+<p style="font-size:17px;line-height:1.8">2026년 12월 23일(수) 미국 정규장(ET 16:00 마감)에서 다우존스는 50,106.46(+0.65%)으로 5만 선을 다시 올랐고, S&amp;P 500은 7,378.44(+0.82%), 나스닥 종합은 25,028.96(+1.14%)으로 상승 마감했습니다. 장 마감 직전 미·중 무역휴전이 6개월 연장됐다는 소식이 전해지며 반도체가 장 막판 랠리를 이끌었습니다. 필라델피아 반도체지수(SOX)는 9,831.26(+1.75%)으로 전날 -4.57% 하락분의 일부를 되돌렸습니다. (출처: 2026년 12월 23일 정규장 마감, CNBC·AP·MarketWatch·FRED)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+다우가 50,106.46으로 5만 선을 탈환했습니다. 장 막판 발표된 미·중 무역휴전 6개월 연장과 트럼프 대통령의 반도체 수출통제 법안 반대 발언이 엔비디아(+4.36%) 등 AI 반도체 반등을 이끌었지만, 11월 근원 PCE 3.4%(2023년 11월 이후 최고)와 10년물 5.02~5.03%는 부담으로 남았습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/23 정규장 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>50,106.46</b> (+325.23pt, +0.65%) · 5만 선 재탈환<br>
+S&amp;P 500 <b>7,378.44</b> (+60.37pt, +0.82%) · 반도체 반등에 동반 상승<br>
+나스닥 종합 <b>25,028.96</b> (+282.98pt, +1.14%) · 25,000선 회복<br>
+필라델피아 반도체(SOX) <b>9,831.26</b> (+168.63pt, +1.75%) · 전일 -4.57% 부분 회복<br>
+VIX <b>15.68</b> (-9.5%) · 미 10년물 <b>5.02~5.03%</b> (+1~2bp)<br>
+WTI 원유 <b>$81.29</b> (-3.62%) · 원/달러 <b>1,341.0원</b> (+0.31%)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. 재무부와 USTR이 1월 10일 만료 예정이던 미·중 무역휴전('부산 합의')을 2027년 7월 10일까지 6개월 연장한다고 발표하며 장 막판 반도체가 랠리했습니다.<br>
+2. 트럼프 대통령이 대중 반도체 수출통제 법안에 "대규모 무역전쟁을 부를 것"이라며 거부권 가능성을 열어 두자, 엔비디아(+4.36%)·브로드컴(+2.75%)·AMD(+2.52%)가 반등했습니다.<br>
+3. 11월 PCE는 전년 대비 3.8%(예상 3.7%), 근원 3.4%로 뜨거웠지만, WTI가 3.62% 급락하고 VIX는 15.68로 내려앉으며 시장은 이를 소화했습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-24-1.png" alt="12월 23일 미국 정규장 마감 카드뉴스 1장, 다우 50,106선 탈환과 엔비디아 +4.36% 반등" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/23 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-24-2.png" alt="12월 23일 다우존스, S&amp;P 500, 나스닥, 반도체(SOX), VIX, 원/달러 마감 수치 요약 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/23 마감 카드뉴스 2</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-24-3.png" alt="12월 23일 무역휴전 연장과 엔비디아·브로드컴·AMD 반등, 희토류 광산주 하락 종목별 온도차 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/23 마감 카드뉴스 3</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-24-4.png" alt="연말 위험지표 4종 기준선과 12월 24일 조기 마감·12월 25일 휴장 일정 한 장 요약 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/23 마감 카드뉴스 4</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">무역휴전 6개월 연장과 반도체 반등</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이날 상승의 방아쇠는 장 마감 직전에 당겨졌습니다. 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표가 1월 10일 만료 예정이던 미·중 무역휴전('부산 합의')을 2027년 7월 10일까지 6개월 연장한다고 발표했습니다. 만료를 앞두고 관세 재부과 우려가 커지던 상황에서 나온 소식에 반도체 중심으로 막판 매수세가 들어왔습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">트럼프 대통령이 월스트리트저널과의 인터뷰에서 전날 의회를 통과한 대중 반도체 수출통제 강화 법안에 대해 '대규모 무역전쟁을 부를 것'이라며 부정적인 입장을 밝힌 점도 AI 반도체 매수세를 거들었습니다. 전날 -4.60% 급락했던 엔비디아는 4.36%(140.81달러) 오르며 낙폭을 거의 만회했고, 브로드컴(+2.75%, 399.65달러), AMD(+2.52%, 487.62달러), 인텔(+1.99%), SK하이닉스 ADR(+1.72%, 127.49달러)이 함께 올랐습니다. 다만 마이크론은 -0.37%(771.03달러)로 소폭 밀렸고, 희토류 광산주(MP머티리얼즈 등)는 휴전 연장 소식에 장중 급등분을 반납하며 -1.8%로 돌아섰습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">개별 종목에서는 앤트로픽(+10.92%, 152.91달러)과 코어위브(+6.64%)가 눈에 띄었고, 사이버보안 ETF(CIBR·HACK)는 사상 최고치를 새로 썼습니다. 스페이스X도 +3.03% 올랐습니다. 반면 중국의 희토류 보복 검토 보도는 다음 변수로 남았습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-24-1.png" alt="겨울 아침 창가 나무 책상 위 펼친 노트와 펜, 에스프레소 잔, 2026년 12월 23일 미국 증시 기록" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 23일 정규장 마감 기록</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">위험지표 4종과 시장 한눈에 보기</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">12/23 마감</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>VIX (변동성지수)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">15.68 (-9.5%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">20을 크게 밑돌며 연말 경계감 완화</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물 국채금리</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">5.02~5.03% (+1~2bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5%대 유지, 근원 PCE 3.4% 부담</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>하이일드 스프레드</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">3.58% (12/22)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">4.0% 하회, 12/21 3.57%와 비슷</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>장단기 금리차(10Y-2Y)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">+17bp</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">2년물 4.85~4.86%, FRED 12/23 0.17</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">50,106.46 (+0.65%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5만 선 재탈환, 장 막판 랠리</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,378.44 (+0.82%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">11개 업종 모두 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥 종합</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">25,028.96 (+1.14%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">25,000선 회복, 반도체 반등</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>필라델피아 반도체</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">9,831.26 (+1.75%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">전일 -4.57% 하락분의 3분의 1 남짓 회복</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>WTI 원유 선물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$81.29 (-3.62%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">3달러 넘게 하락, 물가 부담 완화</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원/달러 (12/24 06:09)</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,341.0원 (+0.31%)</td>
+<td style="padding:10px 4px;word-break:keep-all;">달러인덱스 106.33 (+0.16~0.21%)</td>
+</tr>
+</tbody>
+</table>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">뜨거운 11월 PCE, 그래도 오른 이유</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이날 아침 발표된 11월 PCE 물가지수는 예상을 웃돌았습니다. 전년 대비 헤드라인 PCE는 3.8%로 시장 예상치 3.7%를 넘었고, 식품과 에너지를 뺀 근원 PCE는 3.4%로 전달 3.3%에서 올라 2023년 11월 이후 가장 높은 수준을 기록했습니다. 3분기 GDP 확정치도 연율 4.3%로 성장이 견조했고, 연준은 9월과 12월 두 차례 인상으로 기준금리를 4.00~4.25%로 올려 둔 상태여서 내년 1월 추가 인상 경계감이 커졌습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">그럼에도 지수가 오른 이유는 물가 지표가 어느 정도 예상된 악재였고, 주식을 누르던 다른 변수들이 같은 날 함께 풀렸기 때문입니다. WTI 원유가 배럴당 81.29달러로 3.62% 떨어지며 에너지발 물가 압력 우려가 한발 물러섰고, VIX는 15.68로 9.5% 내려앉았습니다. 미 10년물 금리는 5.02~5.03%로 전일과 비슷한 수준에서 멈췄고, 하이일드 스프레드도 3.58%(12/22)로 4.0%를 밑돌고 있습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 상승은 물가가 좋아져서라기보다, 무역휴전 연장과 거부권 기대라는 정책 변수가 반도체에 몰려 있던 공포를 걷어낸 성격이 강합니다. 다만 10년물이 5.0%를 웃도는 가운데 근원 PCE가 3.4%로 다시 올라선 만큼, 금리와 물가 중 어느 쪽이 먼저 진정되는지를 지켜보는 편이 좋겠습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-24-2.png" alt="새벽 안개 낀 항구의 컨테이너선과 하역 크레인, 미·중 무역휴전 연장과 유가 하락 국면" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">무역휴전 연장과 유가 하락</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 12/24(목) 성탄 전야 조기 마감(ET 13:00, 한국시간 12/25 03:00) 후 12/25(금) 크리스마스 휴장<br>
+2. 미 10년물 5.0% 상회 여부(5.02~5.03%), VIX 20 하회(15.68), 하이일드 4.0% 하회(3.58%)<br>
+3. 트럼프 대통령의 대중 반도체 수출통제 법안 거부권 행사 여부와 중국 희토류 보복 변수
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">한 줄로 정리하면: 미·중 무역휴전 6개월 연장으로 다우는 50,106선을 탈환했지만, 근원 PCE 3.4%와 10년물 5%대라는 부담은 그대로 남았습니다. 여러분은 무역휴전 연장과 3.4% 근원 PCE 가운데 어느 쪽을 더 무겁게 보고 계신가요? 기준선이나 관점을 댓글로 남겨 주세요. 직전 글 함께 보기: 엔비디아 신용등급 강등, 필라델피아 반도체 -4.57% 왜 급락했나(infj.tistory.com/334) · S&amp;P 500 7,349 마감, 반도체 -0.67% 왜 혼자 빠졌나(infj.tistory.com/331).</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">이 글은 투자 정보 기록을 목적으로 작성되었으며 특정 종목의 매수·매도를 권유하지 않습니다. 수치는 2026년 12월 23일(수) 미국 정규장 마감 기준입니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 오늘의 개념: 미·중 무역휴전 '부산 합의' 6개월 연장이 무슨 뜻인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 미국과 중국이 서로에게 부과하던 추가 관세와 보복 조치를 잠시 멈춘 휴전이 1월 10일 만료 예정이었는데, 이를 2027년 7월 10일까지 6개월 더 연장한 것입니다. 만료를 앞두고 커지던 관세 재부과 우려가 줄면서 이날 엔비디아가 +4.36%, 필라델피아 반도체지수가 +1.75% 올랐습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 근원 PCE가 3.4%로 3년 최고인데 왜 미국 증시는 올랐나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 11월 헤드라인 PCE가 전년 대비 3.8%(예상 3.7%), 근원이 3.4%로 예상을 웃돌았지만 시장은 이를 소화했습니다. 같은 날 WTI가 3.62% 하락한 81.29달러로 내렸고, VIX도 9.5% 내린 15.68에 그쳤으며, 10년물 금리(5.02~5.03%)가 보합에 머문 점이 지수를 지탱했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 12월 24일(오늘) 미국 증시 일정은 어떻게 되나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 12월 24일(목)은 크리스마스 전야로 미국 정규장이 동부시간 13:00(한국시간 12월 25일 03:00)에 조기 마감하고, 12월 25일(금)은 크리스마스로 휴장합니다. 거래량이 한산한 가운데 10년물 5.0%와 VIX 20, 하이일드 4.0%의 세 기준선을 확인하면 됩니다.</p>
