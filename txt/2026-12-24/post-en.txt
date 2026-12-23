@@ -1,0 +1,102 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dow 50,106: US-China Truce Extended 6 Months, Why Chips Rebounded",
+  "datePublished": "2026-12-24",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "Dec 23, 2026: Dow rose 0.65% to 50,106.46 as the US-China trade truce was extended six months; Nvidia gained 4.36% while core PCE hit 3.4%."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does the six-month US-China trade truce extension mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The truce, known as the Busan agreement, pauses extra tariffs and retaliatory measures between Washington and Beijing. It was due to expire on January 10 and was extended to July 10, 2027. With the expiry risk pushed back, Nvidia rose 4.36% and the Philadelphia Semiconductor Index gained 1.75% on December 23, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did US stocks rise despite core PCE at a three-year high of 3.4%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "November PCE came in at 3.8% year over year (versus 3.7% expected) and core at 3.4%, but the market treated the print as a known headwind. WTI fell 3.62% to $81.29, the VIX dropped 9.5% to 15.68, and the 10-year yield held flat at 5.02-5.03%, giving stocks room to rise."
+      }
+    }
+  ]
+}
+</script>
+
+<p>On Wednesday, December 23, 2026 (regular session close, 4:00 p.m. ET), the Dow Jones Industrial Average rose 325.23 points (+0.65%) to 50,106.46, reclaiming the 50,000 level, while the S&amp;P 500 added 0.82% to 7,378.44 and the Nasdaq Composite climbed 1.14% to 25,028.96. The Philadelphia Semiconductor Index (SOX) rose 1.75% to 9,831.26, partly recovering Tuesday's 4.57% slide, after a six-month extension of the US-China trade truce was announced shortly before the close. (Sources: CNBC, AP, MarketWatch, FRED, Dec 23, 2026 close)</p>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-24-1.png" alt="Open cream notebook, black pen and espresso cup on a wooden desk by a snowy window in soft winter light" style="max-width:100%;height:auto;" />
+  <figcaption>December 23 regular close: a policy headline lifted chips into the closing bell.</figcaption>
+</figure>
+
+<h2>Trade Truce Extension and the Chip Rebound</h2>
+<p>The trigger came in the final stretch of the session. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced a six-month extension of the US-China trade truce, known as the Busan agreement, which had been scheduled to expire on January 10. It now runs to July 10, 2027. The news landed after a session in which worries about tariffs snapping back had weighed on semiconductor shares.</p>
+<p>President Donald Trump also told The Wall Street Journal that the advanced chip export-control bill passed by Congress on Tuesday would "likely cause a large-scale trade war, and worse," keeping chances of a veto in view. Nvidia rose 4.36% to $140.81, nearly recouping its 4.60% drop from the prior session. Broadcom gained 2.75% ($399.65), AMD added 2.52% ($487.62), Intel rose 1.99%, and SK hynix ADR gained 1.72% ($127.49). Micron slipped 0.37% to $771.03, and rare-earth miners such as MP Materials gave back intraday gains to close down 1.8%. Reports that China is weighing rare-earth retaliation remain a variable.</p>
+<p>Elsewhere, Anthropic jumped 10.92% to $152.91 and CoreWeave rose 6.64%, while cybersecurity ETFs CIBR and HACK closed at record highs. SpaceX added 3.03%.</p>
+
+<h2>Risk Dashboard and Key Closing Numbers</h2>
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">Indicator</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">Close (12/23)</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">One-Line Takeaway</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">VIX</td><td style="border-bottom:1px solid #eee;padding:6px;">15.68 (-9.5%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Well below 20; year-end hedging eased</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">US 10Y Yield</td><td style="border-bottom:1px solid #eee;padding:6px;">5.02-5.03% (+1-2 bp)</td><td style="border-bottom:1px solid #eee;padding:6px;">Holds above 5% on core PCE 3.4%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">HY Spread (FRED)</td><td style="border-bottom:1px solid #eee;padding:6px;">3.58% (12/22)</td><td style="border-bottom:1px solid #eee;padding:6px;">Below 4.0%; near 3.57% on 12/21</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">10Y-2Y Spread</td><td style="border-bottom:1px solid #eee;padding:6px;">+17 bp</td><td style="border-bottom:1px solid #eee;padding:6px;">2Y at 4.85-4.86%; FRED T10Y2Y 0.17</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">Dow Jones</td><td style="border-bottom:1px solid #eee;padding:6px;">50,106.46 (+0.65%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Reclaims 50,000 on late rally</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">S&amp;P 500</td><td style="border-bottom:1px solid #eee;padding:6px;">7,378.44 (+0.82%)</td><td style="border-bottom:1px solid #eee;padding:6px;">All 11 sectors higher</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">Nasdaq Composite</td><td style="border-bottom:1px solid #eee;padding:6px;">25,028.96 (+1.14%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Back above 25,000 on chip rebound</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">SOX (Semis)</td><td style="border-bottom:1px solid #eee;padding:6px;">9,831.26 (+1.75%)</td><td style="border-bottom:1px solid #eee;padding:6px;">Recovers a third of Tuesday's 4.57% drop</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">WTI Crude / DXY</td><td style="border-bottom:1px solid #eee;padding:6px;">$81.29 (-3.62%) / 106.33</td><td style="border-bottom:1px solid #eee;padding:6px;">Oil down more than $3 a barrel</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-24-2.png" alt="Quiet container port at dawn in soft mist with harbor cranes and a cargo ship in silhouette" style="max-width:100%;height:auto;" />
+  <figcaption>A truce extension and a 3.62% drop in WTI eased two of the market's policy pressures at once.</figcaption>
+</figure>
+
+<h2>Hot November PCE and Why Stocks Shrugged It Off</h2>
+<p>The morning's inflation report ran hot. November headline PCE rose 3.8% from a year earlier, above the 3.7% consensus, while core PCE accelerated to 3.4% from 3.3% in the prior month, the highest since November 2023. The final third-quarter GDP reading came in at a strong 4.3% annualized, and with the Fed having raised rates in September and December to a 4.00-4.25% range, markets leaned toward another hike in January.</p>
+<p>Stocks rose anyway because the inflation print was a well-telegraphed headwind and other pressures eased on the same day. WTI crude dropped 3.62% to $81.29 a barrel, pulling back the energy-driven inflation worry, and the VIX fell 9.5% to 15.68. The 10-year Treasury yield held steady at 5.02-5.03%, and the high-yield credit spread stood at 3.58% (Dec 22), below 4.0%.</p>
+<p>In my view, Wednesday's advance was less about improving inflation and more about a policy variable, the truce extension plus veto expectations, clearing the fear concentrated in semiconductors. Still, with the 10-year above 5.0% and core PCE re-accelerating to 3.4%, the cleaner signal is which of the two, yields or inflation, cools first.</p>
+
+<h2>Key Levels to Watch Before the Christmas Holiday</h2>
+<ul>
+  <li><strong>Holiday schedule:</strong> Dec 24 (Thu) is an early close at 1:00 p.m. ET (3:00 a.m. KST Dec 25), and US markets are closed on Dec 25 for Christmas.</li>
+  <li><strong>Risk thresholds:</strong> watch whether the 10-year yield holds above 5.0% (5.02-5.03%), VIX stays under 20 (15.68), and HY spreads stay under 4.0% (3.58%).</li>
+  <li><strong>Policy:</strong> whether President Trump vetoes the China chip export-control bill, and how China's rare-earth retaliation review develops.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What does the six-month US-China trade truce extension mean?</h3>
+<p>The truce, known as the Busan agreement, pauses extra tariffs and retaliatory measures between Washington and Beijing. It was due to expire on January 10 and was extended to July 10, 2027. With the expiry risk pushed back, Nvidia rose 4.36% and the Philadelphia Semiconductor Index gained 1.75% on December 23, 2026.</p>
+<h3>Why did US stocks rise despite core PCE at a three-year high of 3.4%?</h3>
+<p>November PCE came in at 3.8% year over year (versus 3.7% expected) and core at 3.4%, but the market treated the print as a known headwind. WTI fell 3.62% to $81.29, the VIX dropped 9.5% to 15.68, and the 10-year yield held flat at 5.02-5.03%, giving stocks room to rise.</p>
+
+<h2>Conclusion</h2>
+<p><strong>In one sentence:</strong></p>
+<ul>
+  <li>Dow reclaimed 50,000 at 50,106.46 (+0.65%) after the US-China trade truce was extended six months to July 10, 2027.</li>
+  <li>Chips rebounded: Nvidia +4.36% and SOX +1.75%, recovering part of Tuesday's 4.57% drop.</li>
+  <li>The inflation problem is not gone: November core PCE hit 3.4% and the 10-year yield held at 5.02-5.03%.</li>
+</ul>
+<p>Are you weighing the truce extension or the 3.4% core PCE more heavily right now? Share your key threshold in the comments.</p>
+<p>Related notes: <a href="https://jasonusmarket.blogspot.com/2026/12/nvidia-cut-to-aa-sox-drops-457-why-9-of.html">Nvidia Cut to AA-, SOX Drops 4.57%: Why 9 of 11 Sectors Still Rose</a> · <a href="https://jasonusmarket.blogspot.com/2026/12/s-500-7349-066-why-chips-fell-067-as.html">S&amp;P 500 7,349 (+0.66%): Why Chips Fell 0.67% as Yields Retook 5%</a></p>
+<p><em>Disclaimer: This note is for informational journaling only and does not constitute investment advice. Figures reflect the December 23, 2026 US regular session close.</em></p>
