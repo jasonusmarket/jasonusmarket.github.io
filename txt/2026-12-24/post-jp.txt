@@ -1,0 +1,85 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "ダウ50,106 米中貿易休戦6カ月延長、エヌビディア+4.36%なぜ反発したか",
+  "datePublished": "2026-12-24",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "2026年12月23日の米国正規市場はダウが50,106.46(+0.65%)と5万ドル台を回復し、S&P500は7,378.44(+0.82%)、ナスダックは25,028.96(+1.14%)と上昇。米中貿易休戦の6カ月延長でエヌビディアは+4.36%反発しました。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "米中貿易休戦の6カ月延長とは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "米中が追加関税や報復措置を一時停止している「釜山合意」を、1月10日の期限から2027年7月10日まで6カ月延長したものです。期限切れへの警戒が後退し、12月23日はエヌビディアが+4.36%、フィラデルフィア半導体指数が+1.75%上昇しました。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "コアPCEが3.4%と3年ぶりの高水準でも株価が上がったのはなぜですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "11月の総合PCEは前年比+3.8%（予想+3.7%）、コアは+3.4%と上振れしましたが、市場は織り込み済みと受け止めました。同日WTI原油が3.62%安の81.29ドルへ下がり、VIXも9.5%低い15.68にとどまり、米10年債利回りが5.02~5.03%で横ばいだったことが支えになりました。"
+      }
+    }
+  ]
+}
+</script>
+
+<p>2026年12月23日（水）の米国株式市場（正規市場・米東部時間16:00終了）は、ダウ平均が50,106.46（+0.65%）と5万ドル台を回復し、S&amp;P500は7,378.44（+0.82%）、ナスダック総合は25,028.96（+1.14%）と上昇しました。取引終了直前に米中貿易休戦の6カ月延長が発表され、半導体が終盤に買われました。フィラデルフィア半導体指数（SOX）は9,831.26（+1.75%）と、前日の-4.57%から下げの一部を取り戻しています。（出典：CNBC・AP・MarketWatch・FRED）</p>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-24-1.png" alt="雪の窓辺の木のデスクに置かれたノート、ペン、エスプレッソカップ" style="max-width:100%;height:auto;" />
+  <figcaption>12月23日終値：政策発表が終盤の半導体買いを呼び込みました。</figcaption>
+</figure>
+
+<h2>貿易休戦6カ月延長と半導体の反発</h2>
+<p>買いのきっかけは取引終了間際にありました。ベッセント米財務長官とグリアー米通商代表部（USTR）代表が、1月10日に期限を迎える予定だった米中貿易休戦（「釜山合意」）を2027年7月10日まで6カ月延長すると発表しました。関税の再発動への警戒が高まっていたなかでの発表に、半導体を中心に終盤の買いが入りました。</p>
+<p>トランプ大統領がウォール・ストリート・ジャーナルとのインタビューで、前日に議会を通過した対中半導体輸出規制強化法案について「大規模な貿易戦争を引き起こすだろう」と述べ、拒否権行使の可能性も意識されました。前日に-4.60%下落したエヌビディアは+4.36%（140.81ドル）と下げのほぼ全てを取り戻し、ブロードコム（+2.75%、399.65ドル）、AMD（+2.52%、487.62ドル）、インテル（+1.99%）、SKハイニックスADR（+1.72%、127.49ドル）も上昇しました。一方、マイクロンは-0.37%（771.03ドル）と小幅安となり、レアアース鉱山株（MPマテリアルズなど）は休戦延長の発表を受けて-1.8%と逆行しました。</p>
+<p>個別ではアンソロピックが+10.92%（152.91ドル）、コアウィーブが+6.64%と急伸し、サイバーセキュリティETF（CIBR・HACK）は過去最高値を更新しました。スペースXも+3.03%上昇しています。中国のレアアース報復検討の報道は引き続き変数です。</p>
+
+<h2>主要指標とリスクチェック（12/23終値）</h2>
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">指標</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">終値・水準</th>
+      <th style="text-align:left;border-bottom:1px solid #ccc;padding:6px;">ポイント</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">VIX指数</td><td style="border-bottom:1px solid #eee;padding:6px;">15.68（-9.5%）</td><td style="border-bottom:1px solid #eee;padding:6px;">20割れを大きく下回り警戒感が後退</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">米10年債利回り</td><td style="border-bottom:1px solid #eee;padding:6px;">5.02~5.03%（+1~2bp）</td><td style="border-bottom:1px solid #eee;padding:6px;">5%台を維持、コアPCE 3.4%が重荷</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ハイイールド債スプレッド</td><td style="border-bottom:1px solid #eee;padding:6px;">3.58%（12/22）</td><td style="border-bottom:1px solid #eee;padding:6px;">4.0%未満、12/21の3.57%と同水準</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">長短金利差（10Y-2Y）</td><td style="border-bottom:1px solid #eee;padding:6px;">+17bp</td><td style="border-bottom:1px solid #eee;padding:6px;">2年債4.85~4.86%、FRED 12/23は0.17</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ダウ / S&amp;P500</td><td style="border-bottom:1px solid #eee;padding:6px;">50,106.46 / 7,378.44</td><td style="border-bottom:1px solid #eee;padding:6px;">+0.65% / +0.82%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">ナスダック / SOX</td><td style="border-bottom:1px solid #eee;padding:6px;">25,028.96 / 9,831.26</td><td style="border-bottom:1px solid #eee;padding:6px;">+1.14% / +1.75%</td></tr>
+    <tr><td style="border-bottom:1px solid #eee;padding:6px;">WTI原油 / ドル指数</td><td style="border-bottom:1px solid #eee;padding:6px;">$81.29（-3.62%） / DXY 106.33</td><td style="border-bottom:1px solid #eee;padding:6px;">原油安が物価圧力を和らげる</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-24-2.png" alt="夜明けの霧に浮かぶコンテナ港とガントリークレーン、貨物船のシルエット" style="max-width:100%;height:auto;" />
+  <figcaption>貿易休戦の延長とWTI 3.62%安が、市場を抑えていた二つの圧力を同時に緩めました。</figcaption>
+</figure>
+
+<h2>強い11月PCEでも株が上がった理由</h2>
+<p>朝発表された11月PCE物価指数は予想を上回りました。前年比の総合は+3.8%（市場予想+3.7%）、食品・エネルギーを除くコアは前月の3.3%から3.4%へ加速し、2023年11月以来の高水準です。7-9月期GDP確定値は年率+4.3%と堅調で、FRBは9月と12月に利上げを行い政策金利を4.00~4.25%としています。市場では1月の追加利上げ観測が意識されました。</p>
+<p>それでも株が上昇したのは、物価指標が既に知られた悪材料だったうえ、同じ日に他の圧力が和らいだためです。WTI原油は81.29ドルへ3.62%下落し、VIXは15.68へ9.5%低下しました。米10年債利回りは5.02~5.03%と前日並みで推移し、ハイイールド債スプレッドも3.58%（12/22）と4.0%を下回っています。</p>
+<p>新NISAで長期積立を続ける視点では、今回の上昇は物価が改善したからではなく、貿易休戦の延長と拒否権への期待という政策材料が半導体への不安を和らげた性格が強いと考えます。コアPCE 3.4%と米10年債5%台は残っているため、金利と物価のどちらが先に落ち着くかを見守るのが妥当です。</p>
+
+<h2>よくある質問</h2>
+<h3>米中貿易休戦の6カ月延長とは何ですか？</h3>
+<p>米中が追加関税や報復措置を一時停止している「釜山合意」を、1月10日の期限から2027年7月10日まで6カ月延長したものです。期限切れへの警戒が後退し、12月23日はエヌビディアが+4.36%、フィラデルフィア半導体指数が+1.75%上昇しました。</p>
+<h3>コアPCEが3.4%と3年ぶりの高水準でも株価が上がったのはなぜですか？</h3>
+<p>11月の総合PCEは前年比+3.8%（予想+3.7%）、コアは+3.4%と上振れしましたが、市場は織り込み済みと受け止めました。同日WTI原油が3.62%安の81.29ドルへ下がり、VIXも9.5%低い15.68にとどまり、米10年債利回りが5.02~5.03%で横ばいだったことが支えになりました。</p>
+
+<p>あわせて読みたい：<a href="https://jasonusmarketjp.blogspot.com/2026/12/aa-457119.html">エヌビディアAA-格下げ、半導体指数-4.57%急落も11セクター中9つ上昇した理由</a> · <a href="https://jasonusmarketjp.blogspot.com/2026/12/s-7349-4-067.html">S&amp;P500 7,349 4日続伸、半導体指数は-0.67%なぜ反落したか</a></p>
+<p><em>※本記事は情報記録を目的としており、特定銘柄の売買を推奨するものではありません。数値は2026年12月23日米国正規市場終値基準です。</em></p>
