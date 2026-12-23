@@ -251,7 +251,7 @@
     {
       "group": "line",
       "code": "01_cold",
-      "file": "line/01_cold.png",
+      "file": "line/01.png",
       "exists": true,
       "width": 370,
       "height": 320,
@@ -285,7 +285,7 @@
     {
       "group": "line",
       "code": "02_hotpack",
-      "file": "line/02_hotpack.png",
+      "file": "line/02.png",
       "exists": true,
       "width": 370,
       "height": 320,
@@ -319,7 +319,7 @@
     {
       "group": "line",
       "code": "03_home",
-      "file": "line/03_home.png",
+      "file": "line/03.png",
       "exists": true,
       "width": 370,
       "height": 320,
@@ -353,7 +353,7 @@
     {
       "group": "line",
       "code": "04_snow_textless",
-      "file": "line/04_snow_textless.png",
+      "file": "line/04.png",
       "exists": true,
       "width": 370,
       "height": 320,
@@ -387,7 +387,7 @@
     {
       "group": "ogq",
       "code": "01_cold",
-      "file": "ogq/01_cold.png",
+      "file": "ogq/01.png",
       "exists": true,
       "width": 740,
       "height": 640,
@@ -421,7 +421,7 @@
     {
       "group": "ogq",
       "code": "02_hotpack",
-      "file": "ogq/02_hotpack.png",
+      "file": "ogq/02.png",
       "exists": true,
       "width": 740,
       "height": 640,
@@ -455,7 +455,7 @@
     {
       "group": "ogq",
       "code": "03_home",
-      "file": "ogq/03_home.png",
+      "file": "ogq/03.png",
       "exists": true,
       "width": 740,
       "height": 640,
@@ -489,7 +489,7 @@
     {
       "group": "ogq",
       "code": "04_snow_textless",
-      "file": "ogq/04_snow_textless.png",
+      "file": "ogq/04.png",
       "exists": true,
       "width": 740,
       "height": 640,
