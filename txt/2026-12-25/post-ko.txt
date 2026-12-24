@@ -1,0 +1,148 @@
+<p style="font-size:17px;line-height:1.8">2026년 12월 24일(목) 미국 정규장(ET 13:00 조기 폐장)에서 다우존스는 50,539.15(+432.69, +0.86%)로, S&amp;P 500은 7,430.93(+52.49, +0.71%), 나스닥 종합은 25,187.15(+158.19, +0.63%)로 상승 마감했습니다. 산타 랠리 구간(12/24~1/5) 첫날 11개 업종이 모두 올랐지만, 장 막판 트럼프 대통령이 대중 첨단 AI 칩 수출통제 법안에 거부권 없이 서명하겠다고 NBC에 밝히며 필라델피아 반도체지수(SOX)는 9,743.25(-0.90%)로 마감했습니다. (출처: 2026년 12월 24일 정규장 마감, CNBC·Reuters·연합뉴스·이데일리·이투데이)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+다우가 50,539.15(+0.86%)로 오르며 산타 랠리 첫날을 상승으로 열었습니다. 미·중 무역휴전 6개월 연장 낙관론에 11개 업종이 모두 상승(상승 449·하락 54)하고 VIX는 14.82로 9월 22일 이후 최저까지 내려앉았지만, 10년물이 5.028%로 5% 위에 머문 가운데 반도체만 -0.90%로 밀렸습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/24 정규장 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>50,539.15</b> (+432.69pt, +0.86%) · 주간 +1.95%<br>
+S&amp;P 500 <b>7,430.93</b> (+52.49pt, +0.71%) · 주간 +1.78%, 2주 연속 상승<br>
+나스닥 종합 <b>25,187.15</b> (+158.19pt, +0.63%) · 주간 +1.2%<br>
+러셀 2000 <b>2,701.40</b> (+12.62pt, +0.47%)<br>
+필라델피아 반도체(SOX) <b>9,743.25</b> (-0.90%) · 주간 -4.4%<br>
+VIX <b>14.82</b> (-5.48%) · 미 10년물 <b>5.028%</b> (~5.03%, 보합~+1bp)<br>
+WTI 원유 <b>$80.93</b> (-0.44%) · 원/달러 <b>1,333.5원</b> (-0.21%, 12/24 국내 마감)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. 산타 랠리 구간(12/24~1/5) 첫날, 미·중 무역휴전 6개월 연장 낙관론이 이어지며 S&amp;P 500 11개 업종이 모두 상승하고 상승 종목이 449개(하락 54개)였습니다.<br>
+2. 장 막판 트럼프 대통령이 대중 첨단 AI 칩 수출통제 법안에 거부권 없이 서명하겠다고 NBC에 밝히며 반도체주가 상승분을 반납했습니다. SOX -0.90%, 마벨 -2.41%, 인텔 -1.60%.<br>
+3. 11월 PCE 여파로 10년물 5.028%가 5% 위를 유지하고 1월 연준 25bp 금리 인상 가능성도 경계 대상이지만, VIX는 14.82(-5.48%)로 차분했습니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-25-1.png" alt="12월 24일 미국 정규장 마감 카드뉴스 1장, 산타 랠리 첫날 다우 50,539선과 반도체 -0.90%" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/24 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-25-2.png" alt="12월 24일 다우존스, S&amp;P 500, 나스닥, 반도체(SOX), VIX, 원/달러 마감 수치 요약 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/24 마감 카드뉴스 2</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-25-3.png" alt="12월 24일 빅테크 상승과 마벨·인텔·AMD 반도체 하락, 수출통제 서명 발언 종목별 온도차 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/24 마감 카드뉴스 3</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-25-4.png" alt="연말 위험지표 4종 기준선과 12월 25일 성탄절 휴장 일정 한 장 요약 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/24 마감 카드뉴스 4</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">산타 랠리 첫날, 11개 업종이 모두 올랐다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">12월 24일(현지시간) 뉴욕증시는 크리스마스 이브 조기 폐장일을 맞아 동부시간 오후 1시에 장을 마쳤습니다. 연말 마지막 5거래일과 새해 첫 2거래일을 묶은 산타 랠리 구간(12/24~1/5)의 첫날, 지수는 일제히 올랐습니다. 다우존스는 432.69포인트 오른 50,539.15, S&amp;P 500은 52.49포인트 오른 7,430.93, 나스닥 종합은 158.19포인트 오른 25,187.15로 마감했습니다. S&amp;P 500은 사상 최고치 7,818.93 대비 4.96% 아래에서 2주 연속 주간 상승을 이어갔고, 주간 기준으로 다우는 1.95%, 나스닥은 1.2% 올랐습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">상승의 바탕에는 미·중 무역휴전 6개월 연장 낙관론이 깔려 있었습니다. S&amp;P 500의 11개 업종이 전부 상승했고, 상승 종목 449개·하락 종목 54개로 폭넓게 올랐습니다. 부동산(+1.13%), 커뮤니케이션(+1.08~1.2%), 금융(+1.05%)이 강했고, 마이크로소프트(+1.40%)·알파벳(+1.21%)·애플(+0.95%)·메타(+0.91%)·엔비디아(+0.72%) 등 빅테크가 상승을 이끌었습니다. 다만 거래량은 104.2억 주로 20일 평균 186억 주 대비 한산했습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-25-1.png" alt="눈 내린 창가 나무 책상 위 펼친 노트와 만년필, 커피 잔, 2026년 12월 24일 미국 증시 기록" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 24일 정규장 마감 기록</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">위험지표 4종과 시장 한눈에 보기</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">12/24 마감</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>VIX (변동성지수)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">14.82 (-5.48%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">9월 22일 이후 최저, 15 미만 진입</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물 국채금리</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">5.028% (~5.03%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">보합~+1bp, 5% 위 유지</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>하이일드 스프레드</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">3.57% (12/23)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">4.0% 하회, 12/23 확인치</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>장단기 금리차(10Y-2Y)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">+17.3bp</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">10년물 5.028% - 2년물 4.855%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">50,539.15 (+0.86%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">주간 +1.95%, 산타 랠리 첫날 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,430.93 (+0.71%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">11개 업종 모두 상승, 주간 +1.78%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥 종합</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">25,187.15 (+0.63%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">주간 +1.2%, 빅테크 강세</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>필라델피아 반도체</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">9,743.25 (-0.90%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">주간 -4.4%, 장 막판 상승분 반납</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>WTI 원유 선물(2월물)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$80.93 (-0.44%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">브렌트유 $90.80 (-0.17%)</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원/달러 (12/24 국내 마감)</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,333.5원 (-0.21%)</td>
+<td style="padding:10px 4px;word-break:keep-all;">달러인덱스 106.12 (-0.23%)</td>
+</tr>
+</tbody>
+</table>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">빅테크는 올랐고 반도체는 밀렸다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">이날 종목 흐름은 두 갈래로 갈렸습니다. 마이크로소프트(+1.40%)·알파벳(+1.21%)·애플(+0.95%)·메타(+0.91%)가 올랐고 엔비디아도 +0.72%로 지수에 힘을 보탰지만, 반도체 업종 전반은 약했습니다. 장 막판 트럼프 대통령이 NBC와의 인터뷰에서 의회를 통과한 대중 첨단 AI 칩 수출통제 법안에 거부권 없이 서명하겠다고 밝힌 것이 변수였습니다. 이 발언 이후 반도체주가 상승분을 반납하며 필라델피아 반도체지수(SOX)는 9,743.25(-0.90%)로 돌아섰습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">종목별로는 마벨(MRVL) -2.41%, 인텔(INTC) -1.60%, ASML -1.50%, ARM -1.50%, 마이크론(MU) -1.41%, AMD -1.34%가 하락했습니다. SOX는 일주일 동안 4.4% 빠지며 주간 기준으로도 부진했습니다. 다른 자산은 완만하게 움직였습니다. 금(2월물)은 $3,646.70(+0.78%), 비트코인은 $48,575~49,191(+3.3~+4.8%)로 올랐고, WTI(2월물)는 $80.93(-0.44%), 브렌트유는 $90.80(-0.17%)로 소폭 내렸습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">10년물 5% 위 유지, 연말 기준선</h2>
+
+<p style="font-size:16.5px;line-height:1.85">금리는 5% 위에서 멈춰 서 있습니다. 미 국채 10년물은 5.028%(약 5.03%)로 전일과 비슷한 수준(보합~+1bp)에서 마감했고, 2년물은 4.855%로 1bp 내렸습니다. 두 금리의 차이(10Y-2Y)는 17.3bp입니다. 11월 PCE 인플레이션 여파로 10년물이 5% 위에 머무는 가운데, 시장은 1월 연준의 25bp 금리 인상 가능성을 계속 경계하고 있습니다. 하이일드 스프레드는 3.57%(12/23 확인치)로 4.0%를 밑돌고 있습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 상승은 금리나 물가가 좋아져서라기보다, 거래가 한산한 조기 폐장일에 무역휴전 낙관론이 빈자리를 채운 성격이 강합니다. VIX가 14.82로 9월 22일 이후 최저까지 내려앉은 만큼 안도감은 크지만, 반도체처럼 정책 헤드라인 하나에 하루 안에 방향이 바뀌는 업종이 남아 있다는 점은 함께 기억할 부분입니다. 12월 25일(금)은 성탄절 휴장이고, 다음 정규장은 12월 28일(월)에 열립니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-25-2.png" alt="회색 담요 옆 어두운 책상 위 반도체 실리콘 웨이퍼의 무지갯빛 반사, 빅테크와 갈린 반도체 업종" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">빅테크와 갈린 반도체</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 12/25(금) 성탄절 휴장, 다음 정규장은 12/28(월) 재개<br>
+2. 미 10년물 5.0% 상회 여부(5.028%), VIX 20 하회(14.82), 하이일드 4.0% 하회(3.57%)<br>
+3. 대중 첨단 AI 칩 수출통제 법안 서명 여부와 SOX 주간 -4.4% 흐름
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">한 줄로 정리하면: 산타 랠리 첫날 다우는 50,539.15(+0.86%)로 올랐지만, 10년물 5.028%와 반도체 -0.90%라는 두 가지 부담은 남았습니다. 여러분은 반도체 수출통제 법안 서명과 10년물 5% 가운데 어느 쪽을 더 무겁게 보고 계신가요? 기준선이나 관점을 댓글로 남겨 주세요. 직전 글 함께 보기: 미·중 무역휴전 6개월 연장, 다우 50,106선 왜 탈환했나(infj.tistory.com/339) · 엔비디아 신용등급 강등, 필라델피아 반도체 -4.57% 왜 급락했나(infj.tistory.com/334).</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">이 글은 투자 정보 기록을 목적으로 작성되었으며 특정 종목의 매수·매도를 권유하지 않습니다. 수치는 2026년 12월 24일(목) 미국 정규장(ET 13:00 조기 폐장) 마감 기준입니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 오늘의 개념: '산타 랠리'는 무엇이고 왜 12월 24일부터인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 산타 랠리는 연말 마지막 5거래일과 새해 첫 2거래일(올해는 12월 24일~1월 5일) 사이에 주가가 오르는 계절적 흐름을 말합니다. 올해는 그 첫날인 12월 24일에 다우가 50,539.15(+0.86%), S&amp;P 500이 7,430.93(+0.71%)로 올랐고 11개 업종이 모두 상승했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 반도체지수가 -0.90%로 밀린 이유는 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 장 막판 트럼프 대통령이 대중 첨단 AI 칩 수출통제 법안에 거부권 없이 서명하겠다고 NBC에 밝히면서 반도체주가 상승분을 반납했습니다. 필라델피아 반도체지수(SOX)는 9,743.25(-0.90%)로 마감했고 마벨 -2.41%, 인텔 -1.60%, AMD -1.34%가 하락했습니다. 같은 날 엔비디아는 +0.72% 올랐습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 12월 25일(오늘) 미국 증시는 열리나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 12월 25일(금)은 성탄절로 미국 증시가 휴장하고 다음 정규장은 12월 28일(월)에 재개됩니다. 휴장 전 마지막 종가 기준으로 10년물 5% 상회(5.028%), VIX 20 하회(14.82), 하이일드 4.0% 하회(3.57%)의 세 기준선을 확인하면 됩니다.</p>
