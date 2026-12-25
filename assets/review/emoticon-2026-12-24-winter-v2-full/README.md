@@ -74,6 +74,7 @@ winter-v2-full/
   - LINE_winter_v2_40.zip: https://drive.google.com/file/d/1M7vOUpwcL50U3BeL-F-Az-3QPIH1qwnK/view
   - OGQ_winter_v2_24.zip: https://drive.google.com/file/d/1vUFLHJJxUPSvO0aBLkPhSiB21EGYz3TN/view
 - 중복 비교표(Docs): https://docs.google.com/document/d/1lTKAFHtZbdrphDoF_OYR4jLqLjKjTKzB/edit
+- 등록 메타데이터(2026-12-25 보완 2): `겨울_이모티콘_2차_등록_메타데이터.md` — https://docs.google.com/document/d/1W-iJW_RFD6n8Q55rxiOxtFFmdf5peKh0/edit?usp=drivesdk
 - GitHub Pages `assets/review/emoticon-2026-12-24-winter-v2-full/`:
   - https://jasonusmarket.github.io/assets/review/emoticon-2026-12-24-winter-v2-full/preview-line-40.png
   - https://jasonusmarket.github.io/assets/review/emoticon-2026-12-24-winter-v2-full/preview-ogq-24.png
