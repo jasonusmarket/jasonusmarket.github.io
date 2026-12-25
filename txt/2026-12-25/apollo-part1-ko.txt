@@ -1,0 +1,67 @@
+<p style="font-size:16.5px;line-height:1.85">2026년 12월 25일(금)은 크리스마스로 미국 증시가 휴장합니다. 휴장 사흘 동안 아폴로 글로벌 매니지먼트가 12월 16일 발표한 '2027 데이터센터 전망' 104쪽 원문을 3편으로 나눠 읽습니다. 1편은 규모입니다. AI 데이터센터 공사가 미국 경제에서 얼마만 한 덩어리인지, 그 계획이 실제로 다 지어질 수 있는지 봅니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">수치는 아폴로 원문 차트에서 직접 확인한 값만 썼습니다. 전망치는 '추정'으로 표시했고, 기관마다 기준이 다른 숫자는 기준을 함께 적었습니다. 원문 쪽수는 문단 끝에 표기했습니다.</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+AI 설비투자는 미국 GDP의 3.3%(2027년 추정)까지 올라왔고, 2025년 4분기부터 2026년 3분기까지 실질 GDP 성장의 65%를 AI 지출이 만들었습니다. 다만 미국에서 계획된 데이터센터 용량 386GW 가운데 지금 실제로 돌아가는 것은 62GW입니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. 하이퍼스케일러 설비투자는 GDP 대비 0.8%(2024), 1.4%(2025), 2.4%(2026 추정), 3.3%(2027 추정)로 올라섰습니다. 2000년 광통신 설비투자 정점(GDP 1.2%)보다 2배 이상 큽니다.<br>
+2. 아폴로 계산으로 AI 지출은 최근 1년 실질 GDP 성장의 65%를 견인했습니다. 소프트웨어 +0.6%p, 컴퓨터·주변기기 +0.4%p가 대부분이고 데이터센터 건물 기여는 +0.1%p입니다.<br>
+3. 미국 데이터센터는 가동 5,292곳, 발표·건설 중 2,788곳입니다. 용량으로는 가동 62GW, 계획 386GW로 6배 차이가 납니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/apollo-dc-part1-cover.jpg" alt="겨울 새벽 들판 너머로 길게 늘어선 데이터센터 단지와 송전탑, 아폴로 2027 데이터센터 전망 1편 표지 사진" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">계획과 가동 사이의 간격을 보는 1편</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">GDP의 3.3%, 어느 정도 크기인가</h2>
+
+<p style="font-size:16.5px;line-height:1.85">아폴로는 이번 AI 설비투자를 과거의 대형 물적 투자 붐과 같은 잣대로 놓고 비교합니다. 결론은 두 가지입니다. 광통신 버블보다는 지금이 더 크고, 금융위기 직전 주거투자보다는 작습니다.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">비교 대상</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">GDP 비중</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">한 줄 해석</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AI 데이터센터 설비투자 (2022~2029)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">평균 1.9%<br>2027년 3.3% 추정</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">2027년에 광통신 정점의 2.7배 수준</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">광통신·방송통신 설비투자 (1996~2003)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">평균 1.1%<br>정점 1.2%(2000)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">이미 넘어선 첫 번째 기록</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">주거투자 (1996~2008)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">정점 6.6%(2005)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AI는 2029년 3.5%로 아직 아래</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">미국 철도 건설 (1865~1890)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">2.3%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AI 평균보다 컸던 유일한 사례</td></tr></tbody></table>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>※ AI 설비투자는 2022~2029년 하이퍼스케일러 Capex 평균을 미국 GDP와 비교한 값이고, 과거 수치는 명목 GDP 대비 연간 자본지출입니다(원문 31쪽). 3.3%와 3.5%는 컨센서스 추정치입니다(원문 8쪽).</em></p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이 표의 쓸모는 '버블이냐'에 답하는 데 있지 않습니다. 지금 공사 규모가 2000년 광통신 때보다 크다는 사실, 그리고 아직 주거 버블만큼은 아니라는 사실을 나란히 두면, 남는 질문은 하나로 좁혀집니다. 이 속도로 2027년까지 계속 지을 수 있느냐입니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">AI 지출이 GDP 성장의 65%를 끌었다</h2>
+
+<p style="font-size:16.5px;line-height:1.85">아폴로는 2025년 4분기부터 2026년 3분기까지 실질 GDP 성장에 AI 지출이 얼마나 기여했는지 항목별로 쪼갰습니다. 소프트웨어 +0.6%p, 컴퓨터·주변기기 +0.4%p, 통신·전기장비 +0.2%p, 연구개발 +0.2%p, 데이터센터 구조물 +0.1%p, 통신·전력 구조물 +0.0%p입니다. 합쳐서 성장의 65%를 설명한다는 것이 아폴로의 계산입니다(원문 29쪽).</p>
+
+<p style="font-size:16.5px;line-height:1.85">여기서 눈에 걸리는 항목이 있습니다. 데이터센터 '건물' 기여는 +0.1%p로 작습니다. 성장을 끈 것은 소프트웨어와 장비입니다. 데이터센터를 짓는 뉴스가 넘치지만, GDP 숫자로는 아직 서버·칩·라이선스가 더 크게 잡힌다는 뜻입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">그래서 2027년에 볼 것은 건설 속도만이 아닙니다. 장비·소프트웨어 지출이 꺾이면 GDP 기여도 함께 꺾입니다. 아폴로도 이 지점을 'AI 매출이 Capex를 정당화해야 한다는 압박'으로 따로 적어 두었습니다(원문 3쪽).</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">계획 386GW, 가동 62GW</h2>
+
+<p style="font-size:16.5px;line-height:1.85">미국에는 데이터센터가 5,292곳 있습니다. 발표됐거나 건설 중인 곳은 2,788곳입니다(원문 23쪽). 전력 용량으로 보면 지금 가동 중인 것이 62GW, 계획된 것이 386GW입니다(원문 24쪽). 계획이 전부 가동으로 바뀌면 6배가 넘습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">단계별로 나눠 보면 간격이 더 분명합니다. 2026년 2분기 기준으로 착공 전 계획 단계가 약 48GW, 가동 중이 약 37GW, 건설 중이 약 23GW입니다(원문 37쪽, BNEF). 착공 전 단계는 2025년 약 62GW까지 올라갔다가 2026년에 줄었습니다. 계획이 취소되거나 미뤄지기 시작했다는 신호로 읽을 수 있는 대목입니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">숫자를 헷갈리지 않게 하나만 짚어 두겠습니다. 62GW와 386GW는 미국의 '가동 대 계획'이고, 블룸버그인텔리전스가 내놓은 65GW(2025년)에서 216GW(2030년)는 전 세계 누적 용량 전망입니다(원문 35쪽). 기준이 다른 두 숫자를 같은 표에 놓으면 6배와 3.3배가 뒤섞입니다. 원문도 이 둘을 다른 쪽에 배치했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">계획이 몰린 곳은 텍사스입니다. 클린뷰 집계로 주별 용량을 보면 텍사스는 계획만 100GW에 가까워 압도적이고, 버지니아·유타·오하이오가 계획 20~30GW 수준으로 뒤를 잇습니다(원문 25쪽). 다른 집계인 미국 데이터센터 등록소 기준 상위 20개 주에서는 텍사스 약 35GW, 펜실베이니아 15GW, 유타 14GW, 버지니아 12GW 순입니다(원문 40쪽). 절대값은 두 집계가 다르지만 1위가 텍사스라는 점은 같습니다. 그런데 아폴로는 텍사스와 조지아, 뉴멕시코, 뉴욕, 오하이오를 '개발이 일시 중단될 수 있는 주'로 표시했습니다. 계획이 큰 곳과 멈출 위험이 큰 곳이 겹칩니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">한 줄로 정리하면 이렇습니다. ① AI 설비투자는 GDP 3.3%로 광통신 버블보다 크다 ② 최근 1년 성장의 65%를 AI 지출이 만들었다 ③ 그런데 계획 386GW 중 가동은 62GW다. 2027년에 지켜볼 것은 '몇 GW를 더 발표했나'가 아니라 '몇 GW가 전력에 연결됐나'입니다. 여러분은 계획 386GW 가운데 절반이라도 2027년 안에 연결될 수 있다고 보시나요? 기준을 댓글로 남겨 주세요.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 오늘의 개념: 하이퍼스케일러가 무엇인가요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 아폴로는 아마존, 마이크로소프트, 구글, 메타, 오라클 다섯 곳을 하이퍼스케일러로 묶습니다. 이 다섯 곳의 설비투자가 미국 GDP의 0.8%(2024년)에서 3.3%(2027년 추정)로 늘어나는 것이 이번 전망의 출발점입니다(원문 8쪽·10쪽).</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. GDP 3.3%는 실적입니까, 전망입니까?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 전망입니다. 2024년 0.8%와 2025년 1.4%는 지나간 값이고, 2026년 2.4%와 2027년 3.3%, 2028~2029년 3.5%는 컨센서스 추정치입니다. 아폴로는 이 추정치가 최근 몇 년 사이 계속 상향 조정돼 왔다는 점도 함께 보여 줍니다(원문 6쪽·8쪽).</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 가동 62GW와 계획 386GW는 왜 이렇게 차이가 크나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 62GW는 지금 전력을 받아 돌아가는 용량이고, 386GW는 발표됐거나 건설 중인 계획까지 합친 값입니다. 착공 전 계획 단계가 약 48GW, 건설 중이 약 23GW인 만큼, 계획이 가동으로 넘어오는 속도가 2027년의 핵심 변수입니다(원문 24쪽·37쪽).</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">이 글은 아폴로 글로벌 매니지먼트 '2027 Data Center Outlook'(2026년 12월) 수치를 정리한 정보 제공 목적의 기록이며, 특정 종목·상품의 매수·매도를 권유하지 않습니다. 투자 판단과 책임은 투자자 본인에게 있습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">출처</h2>
+<ul style="font-size:13px;line-height:1.6;word-break:break-all;"><li>Apollo Global Management, 2027 Data Center Outlook (Torsten Slok 외, 2026년 12월) — <a href="https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf" target="_blank" rel="noopener">https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf</a></li><li>인용 쪽: 3(결론 6가지 리스크), 6·8·9·10(GDP 비중과 과거 비교), 23·24·25(미국 데이터센터 수와 용량), 29(AI의 GDP 기여), 31(인프라 붐 비교), 35·37(용량 전망·단계별 용량), 40(주별 계획과 중단 위험)</li></ul>
