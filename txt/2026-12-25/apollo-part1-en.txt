@@ -1,0 +1,97 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Apollo 2027 Data Center Outlook: AI Capex at 3.3% of GDP and a 386 GW Plan",
+  "datePublished": "2026-12-25",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "Apollo's 2027 Data Center Outlook puts hyperscaler capex at 3.3% of US GDP in 2027, with AI spending driving 65% of recent real GDP growth and 386 GW planned against 62 GW operating."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How large is AI data center spending relative to the US economy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apollo puts hyperscaler capex at 0.8% of US GDP in 2024, 1.4% in 2025, 2.4% in 2026 and 3.3% in 2027, with consensus forecasts of 3.5% for 2028 and 2029. That is above the late-1990s telecom buildout peak of 1.2% of GDP and below residential investment's 6.6% peak in 2005."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is planned capacity 386 GW when only 62 GW is operating?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 62 GW figure covers US data centers already running, while 386 GW includes announced and under-construction capacity. As of Q2 2026, roughly 48 GW sat in pre-construction planning, 37 GW was live and 23 GW was under construction, so how fast plans convert into powered capacity is the key 2027 variable."
+      }
+    }
+  ]
+}
+</script>
+
+<p>US markets are closed on Friday, December 25, 2026, for Christmas. Over the three-day break I am reading Apollo Global Management's 104-page "2027 Data Center Outlook," published December 16, as a three-part series. Part 1 is about scale: how big the AI data center buildout has become for the US economy, and whether the plan can actually be built.</p>
+
+<p>Every figure here comes from a chart in the original document. Estimates are labeled as estimates, and where two figures use different bases, both bases are stated. Page numbers from the original are noted.</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">At a glance</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">Hyperscaler capex has climbed to 3.3% of US GDP on 2027 estimates, and Apollo calculates that AI spending accounted for 65% of real GDP growth from Q4 2025 through Q3 2026. Yet of the 386 GW planned in the US, only 62 GW is operating today.</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">Three key points</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. Hyperscaler capex rose from 0.8% of GDP in 2024 to 1.4% in 2025, 2.4% in 2026 (estimate) and 3.3% in 2027 (estimate), more than double the 1.2% peak of the late-1990s telecom buildout.<br>
+2. Apollo's decomposition shows AI spending driving 65% of recent real GDP growth: software +0.6pp and computers and peripherals +0.4pp led, while data center structures added just +0.1pp.<br>
+3. The US has 5,292 data centers operating and 2,788 announced or under construction, which is 62 GW live against 386 GW planned, a gap of more than six times.
+</p>
+</div>
+
+<div style="text-align:center;margin:18px 0;"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/apollo-dc-part1-cover.jpg" alt="A long data center campus and transmission towers across a frosty field at winter dawn, cover image for part 1 of the Apollo data center series" style="max-width:100%;height:auto;border-radius:4px;" /></div>
+
+<h2>How Big Is 3.3% of GDP?</h2>
+
+<p>Apollo compares this AI buildout with the largest physical capital booms in US history on the same yardstick. The answer cuts both ways: this cycle is bigger than the fiber optic bubble, and smaller than the housing investment boom before the global financial crisis.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Comparison</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Share of GDP</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">What it means</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AI data center capex (2022–2029)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">1.9% average<br>3.3% in 2027E</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">2.7 times the telecom peak by 2027</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Telecom and fiber (1996–2003)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">1.1% average<br>1.2% peak (2000)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">The first record already surpassed</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Residential investment (1996–2008)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">6.6% peak (2005)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AI reaches 3.5% in 2029E, still below</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">US railroads (1865–1890)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">2.3%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">The only boom larger than AI's average</td></tr></tbody></table>
+
+<p><em>Notes: AI capex is proxied by average hyperscaler capex as a share of US GDP over 2022–2029; historical booms use annual capital investment as a share of nominal GDP (page 31). The 3.3% and 3.5% figures are consensus estimates (page 8).</em></p>
+
+<p>The useful part of this table is not a bubble verdict. Placing today's spending above the fiber boom and below the housing boom leaves one question: can this pace hold through 2027?</p>
+
+<h2>AI Spending Powered 65% of GDP Growth</h2>
+
+<p>Apollo breaks the contribution to real GDP growth from Q4 2025 to Q3 2026 into categories: software +0.6pp, computers and peripheral equipment +0.4pp, communication and electrical equipment +0.2pp, R&amp;D +0.2pp, data center structures +0.1pp and communication and power structures +0.0pp. Together they explain 65% of growth (page 29).</p>
+
+<p>One detail stands out. Data center buildings contributed only +0.1pp. What drove growth was software and equipment. Headlines are full of construction, but in GDP terms servers, chips and licenses still weigh more than concrete.</p>
+
+<p>That is why 2027 is not only about construction speed. If equipment and software spending stalls, the GDP contribution stalls with it. Apollo flags the same pressure separately, as pressure for AI revenue to justify capex (page 3).</p>
+
+<h2>386 GW Planned, 62 GW Operating</h2>
+
+<p>The US has 5,292 data centers, with 2,788 announced or under construction (page 23). In power terms, 62 GW is operating and 386 GW is planned (page 24). If every plan becomes live capacity, the market grows more than sixfold.</p>
+
+<p>By stage, the gap looks clearer. As of Q2 2026, about 48 GW was in pre-construction planning, about 37 GW was live and about 23 GW was under construction (page 37, BNEF). Pre-construction planning had risen to roughly 62 GW in 2025 before falling in 2026, a signal that some plans are being cancelled or pushed back.</p>
+
+<p>One caution on the numbers: 62 GW and 386 GW describe US operating capacity versus US plans, while the 65 GW in 2025 rising to 216 GW in 2030 is a global cumulative forecast from Bloomberg Intelligence (page 35). Mixing the two pairs in one table turns a sixfold gap into a 3.3-fold one. Apollo also keeps them on separate slides.</p>
+
+<p>Texas holds the largest pipeline. On Cleanview's state totals, Texas alone accounts for close to 100 GW planned, with Virginia, Utah and Ohio at roughly 20 to 30 GW each (page 25). A separate dataset, the US Data Center Registry, ranks Texas first at about 35 GW, followed by Pennsylvania at 15 GW, Utah at 14 GW and Virginia at 12 GW (page 40). The absolute numbers differ by dataset, but Texas leads in both. Apollo marks Texas, Georgia, New Mexico, New York and Ohio as states that could face development pauses. The biggest pipelines and the highest pause risk sit in the same places.</p>
+
+<p>In one line: AI capex is 3.3% of GDP, larger than the fiber boom; AI spending produced 65% of recent real growth; and only 62 GW of a 386 GW plan is operating. What to watch in 2027 is not how many gigawatts get announced, but how many get connected to power.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">Daily one-minute market note</a><br>The same briefing goes out on Telegram.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What is a hyperscaler in this report?</h3>
+<p>Apollo groups Amazon, Microsoft, Google, Meta and Oracle as hyperscalers. Their rising capex, from 0.8% of US GDP in 2024 to an estimated 3.3% in 2027, is the starting point of the outlook (pages 8 and 10).</p>
+<h3>Is the 3.3% of GDP a result or a forecast?</h3>
+<p>It is a forecast. The 0.8% in 2024 and 1.4% in 2025 are history; 2.4% in 2026, 3.3% in 2027 and 3.5% in 2028–2029 are consensus estimates. Apollo also shows that these estimates have been revised upward repeatedly in recent years (pages 6 and 8).</p>
+
+<p><em>Disclaimer: This note summarizes figures from Apollo Global Management's "2027 Data Center Outlook" (December 2026) for informational purposes only and is not a recommendation to buy or sell any security. Investment decisions and their consequences are your own.</em></p>
+
+<h2>Source</h2>
+<ul style="font-size:13px;line-height:1.6;word-break:break-all;"><li>Apollo Global Management, 2027 Data Center Outlook (Torsten Slok et al., December 2026) — <a href="https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf" target="_blank" rel="noopener">https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf</a></li><li>Pages cited: 3, 6, 8, 9, 10, 23, 24, 25, 29, 31, 35, 37, 40</li></ul>
