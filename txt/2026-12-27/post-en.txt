@@ -1,0 +1,88 @@
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#1a1a1a;">
+
+<p><b>In the regular session on December 24, 2026, which closed early at 1:00 p.m. ET for Christmas Eve, Microsoft (MSFT) closed at $466.63, up 1.40%, with a market value of $3.465 trillion, the third-largest among companies listed in the United States. Revenue for the fiscal 2027 first quarter, ended September 30, was $92.3 billion, up 19%, and Azure grew 48% to $33.2 billion, both above consensus. Yet the stock sits 16.5% below its November 4 record. This fifth installment of the US Market Cap Top 100 series lays out why earnings and price have parted. (Source: US regular session close, 1:00 p.m. ET, December 24, 2026; Microsoft FY2027 Q1 release and SEC 8-K; earnings call transcript; EU Commission release of December 8; stockanalysis.com and CompaniesMarketCap at the December 24 close.)</b></p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-27-1.png" alt="A linen notebook, a pen, a ceramic cup of coffee and a closed laptop on a wooden desk by a snowy winter window" style="max-width:100%;height:auto;" /></p>
+
+<h2>No. 3 with a 1.8% cushion over No. 4</h2>
+
+<p>At the December 24 close, Microsoft's market value was $3.465 trillion, behind Apple ($5.023 trillion) and Alphabet ($3.555 trillion) and 2.6%, or about $90 billion, below No. 2. Nvidia is fourth at $3.403 trillion, $61.4 billion or 1.8% behind. On December 18 the order was reversed: Nvidia was third at $3.389 trillion and Microsoft fourth at $3.358 trillion. On December 21 Microsoft moved back ahead at about $3.41 trillion against Nvidia's $3.39 trillion, and Nvidia's 4.6% slide on December 22 widened the gap. Second through fourth place have traded places several times since late November, and all three fit inside roughly two percent. The ranking here is as of December 24, and the next session is Monday, December 28. At the December 24 won-dollar rate of 1,333.5, the market value equals about 4,621 trillion won.</p>
+
+<p>The climb was not smooth. Microsoft hit an intraday record of $559.15 on November 4, closing at $555.80, up 6.68%, on a market value of $4.13 trillion. It then fell to a $422.28 close on December 15, its lowest since July 29 and 24.0% below the record. The 52-week range is $349.20 to $559.15, and the December 24 close was 10.5% above the December 15 low. That day brought the first session of the Santa Claus rally window, December 24 to January 5, together with optimism over a six-month extension of the US-China trade truce.</p>
+
+<p>The stock trades at 24.4 times trailing earnings of $19.15 a share, 23.2 times fiscal 2027 estimates and 19.2 times fiscal 2028 estimates. Of 58 analysts, 55 rate it a buy and 3 a hold, with an average target of $635.32, 36% above the close. The annual dividend is $3.92, a 0.84% yield, with a 20.5% payout ratio and 21 straight years of increases. The one-year return is -4.4% and the year-to-date return -3.5%.</p>
+
+<h2>Fiscal 2027 Q1: revenue +19%, Azure +48%</h2>
+
+<p>The September quarter was reported on October 28. Revenue was $92.3 billion, up 19%, and operating income $45.9 billion, up 21%, for a 49.8% operating margin, 0.9 points above a year earlier. Gross profit was $62.6 billion at a 67.8% margin, down 1.2 points from 69.0% on a richer Azure mix. Operating expenses rose 6.2% to $16.6 billion. GAAP net income was $36.6 billion, up 32%, and diluted EPS $4.92. That large GAAP jump reflects a $3.1 billion OpenAI stake loss (-$0.41 a share) in the year-ago quarter; this quarter included a $207 million OpenAI valuation gain. On the basis used against consensus, non-GAAP EPS was $4.89 against an expected $4.73, and non-GAAP net income was $36.4 billion, up 18%. Revenue of $92.3 billion also beat the $90.7 billion consensus.</p>
+
+<p>Azure carried the quarter. Azure revenue was $33.2 billion, up 48%, and was disclosed in dollars for the first time as the company's largest single business. Microsoft Cloud revenue was $63.9 billion, up 30%. Microsoft 365 cloud was $27.8 billion, up 17%, and search and advertising $6.6 billion, up 10% and 12% ex-TAC. Windows OEM and devices fell 22% to $3.6 billion. Under the two-segment structure adopted this fiscal year, Agents and Infrastructure revenue was $76.8 billion, up 25%, with $40.6 billion of operating income, and Devices and Consumer was $15.5 billion, down 3%. Commercial remaining performance obligations reached $677 billion, up 73%.</p>
+
+<p>Cash flow told a different story from the headline. Operating cash flow rose 28.7% to $58.0 billion, but cash capital expenditure of $39.4 billion, up 103%, left free cash flow of $18.6 billion, down 27.4%. Capital expenditure including finance leases was $45.2 billion, up 30% and below the $50.7 billion consensus. The company said about 75% of capex is short-lived assets such as CPUs, GPUs, memory and storage, and that some third-party capacity deliveries slipped from this quarter to the second half. Microsoft returned $10.2 billion to shareholders, $6.8 billion in dividends and $4.4 billion in buybacks. Cash and short-term investments fell to $64.5 billion from $76.8 billion at June 30, while net property and equipment rose to $346.8 billion from $313.1 billion; long-term debt was $31.1 billion. On the call, CFO Amy Hood said demand exceeds supply, and confirmed that OpenAI accounts for 11% of quarterly revenue. Microsoft proposed buyouts of up to 60,000 employees on October 26 and cut 4,800 jobs in the quarter.</p>
+
+<p><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-27-2.png" alt="A modern glass office building and a low data center building at dusk, lights reflected on a wet plaza" style="max-width:100%;height:auto;" /></p>
+
+<h2>Next quarter $96.0-97.1B and a $170B capex year</h2>
+
+<p>Management guided December-quarter revenue to $96.0 billion to $97.1 billion, up 18% to 19% and above the $95.6 billion consensus. Agents and Infrastructure is guided to $80.1-80.7 billion and Devices and Consumer to $15.9-16.4 billion. Azure growth is guided to 49-50% in constant currency, above the 48% reported, with Microsoft 365 commercial cloud around 19% and Microsoft Cloud gross margin around 65%. The company again said demand exceeds supply. Cost of revenue is guided to $32.7-32.9 billion, up 26-27%, and operating expenses to $18.5-18.6 billion, up 9%.</p>
+
+<p>Capital spending goes out first. Capex is guided above $50 billion in the December quarter and around $170 billion for calendar 2027, with spending accelerating in the second half. Management said free cash flow stays positive for fiscal 2027 but that it would tap the bond market if needed. Commercial bookings fell 12% on a large year-ago Azure contract, and Windows OEM and devices are guided down in the mid-30s percent, extending the 22% decline. Consensus stands at fiscal 2027 revenue of $396.1 billion, up 19.4%, and EPS of $20.08, up 16.2%, and at fiscal 2028 revenue of $478.4 billion and EPS of $24.28, up 20.9%. Fiscal 2026 revenue was $331.8 billion, up 17.8%, with net income of $133.8 billion and free cash flow of $67.0 billion, down 6.5%.</p>
+
+<h2>16.5% below the high: four reasons behind the December slide</h2>
+
+<p>First, capex and cash flow. Cash capex of $39.4 billion, capex including finance leases of $45.2 billion and a calendar 2027 plan near $170 billion cut free cash flow by 27%. On December 9 the Federal Reserve raised its policy rate 25 basis points to 4.00-4.25% and its projections showed two more hikes in 2027, with the 10-year Treasury yield near 5.03%, an unfriendly backdrop for long-duration assets.</p>
+
+<p>Second, OpenAI concentration. OpenAI accounts for 11% of quarterly revenue on the call's basis, up from about 7% a year earlier. On December 4 the Wall Street Journal reported that OpenAI's late-November annualized revenue was about $50 billion, roughly 20% short of an internal target above $60 billion. Microsoft fell 3.66% to $450 that day, and the week was its worst since March 2020.</p>
+
+<p>Third, regulation. On December 8 the European Commission designated Azure and AWS as gatekeepers under the Digital Markets Act, the first cloud services so named. The companies have six months to comply, with fines of up to 10% of global annual revenue. Microsoft called the exclusion of Google Cloud a distortion and AWS said it would appeal. Italian regulators were also reported to be investigating.</p>
+
+<p>Fourth, reliability. At a UBS conference on December 1, a roughly $500 million revenue hit from the November Outlook outage and a 1-2 point drag on Microsoft 365 commercial cloud growth were discussed. Azure Storage suffered an outage of about 11 hours and Azure DNS failed in Western Europe on December 13-14, and the stock fell 2.66% on December 14 to $428.19 and to $422.28 on December 15. Reports that paid Microsoft 365 Copilot seats, about 38 million, are slowing, and research arguing that AI products have limited financial impact, added to the pressure.</p>
+
+<p>The rebound also rested on numbers. On December 8, the day of Brad Smith's AI safety white paper and a Tigress target raise to $710, the stock rose 3.99%. On December 17 Morgan Stanley named Microsoft its top large-cap software pick for 2027 with a $650 target and JPMorgan added it to its Analyst Focus List; the stock rose 4.00%. On December 21 Citi kept its buy rating and trimmed its target to $650 from $680. My reading is that the rebound reflected a partial unwind of the capex and regulation discount, not a change in the outlook. Backlog of $677 billion, up 73%, and an Azure guide of 49-50% say demand has not cracked, but the speed at which that demand turns into cash depends on how quickly the $170 billion of capex becomes revenue.</p>
+
+<p><b>One-table summary and what to watch</b></p>
+
+<table style="border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;">
+  <colgroup><col style="width:34%"/><col style="width:30%"/><col style="width:36%"/></colgroup>
+  <tbody>
+    <tr><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Indicator</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">Dec 24, 2026</th><th style="border:1px solid #ddd;padding:8px;background:#f7f4ee;text-align:left;">One-line read</th></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">VIX</td><td style="border:1px solid #ddd;padding:8px;">14.82 (-5.48%)</td><td style="border:1px solid #ddd;padding:8px;">Below 20, lowest since September 22</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">US 10-year</td><td style="border:1px solid #ddd;padding:8px;">5.028% (+1bp)</td><td style="border:1px solid #ddd;padding:8px;">Above 5.0%, 2-year 4.855%</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">High-yield spread</td><td style="border:1px solid #ddd;padding:8px;">3.57% (12/23)</td><td style="border:1px solid #ddd;padding:8px;">FRED OAS, below 4%, credit calm</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">10Y-2Y</td><td style="border:1px solid #ddd;padding:8px;">+17.3bp</td><td style="border:1px solid #ddd;padding:8px;">Normal curve intact</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Market cap</td><td style="border:1px solid #ddd;padding:8px;">$3.465 trillion</td><td style="border:1px solid #ddd;padding:8px;">No. 3 in the US, 1.8% ahead of No. 4</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Close</td><td style="border:1px solid #ddd;padding:8px;">$466.63 (+1.40%)</td><td style="border:1px solid #ddd;padding:8px;">16.5% below the record</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Q1 revenue</td><td style="border:1px solid #ddd;padding:8px;">$92.3B (+19%)</td><td style="border:1px solid #ddd;padding:8px;">Azure $33.2B (+48%)</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Q2 guidance</td><td style="border:1px solid #ddd;padding:8px;">$96.0-97.1B</td><td style="border:1px solid #ddd;padding:8px;">Azure +49-50% in constant currency</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">Free cash flow</td><td style="border:1px solid #ddd;padding:8px;">$18.6B (-27%)</td><td style="border:1px solid #ddd;padding:8px;">Capex $45.2B including leases</td></tr>
+    <tr><td style="border:1px solid #ddd;padding:8px;">P/E (TTM)</td><td style="border:1px solid #ddd;padding:8px;">24.4x</td><td style="border:1px solid #ddd;padding:8px;">FY27E 23.2x, FY28E 19.2x</td></tr>
+  </tbody>
+</table>
+
+<h2>Conclusion</h2>
+
+<p><b>In one sentence:</b></p>
+<ul>
+<li>Microsoft closed December 24 at $466.63 with a $3.465 trillion market value, back at No. 3 in the US and 1.8% ahead of Nvidia.</li>
+<li>Fiscal 2027 Q1 revenue rose 19% to $92.3 billion and Azure 48% to $33.2 billion, beating consensus, with December-quarter guidance of $96.0-97.1 billion and Azure up 49-50%.</li>
+<li>The stock is 16.5% below its record, and the $170 billion capex plan, a 27% drop in free cash flow, OpenAI at 11% of revenue and the EU DMA designation are what to watch next.</li>
+</ul>
+
+<p>Which matters more for Microsoft right now: Azure's 49-50% growth guide, or the $170 billion capex bill? Leave a comment with your view and I will cover it in the next note. If you want the US Market Cap Top 100 series every Sunday, subscribe to the blog so you do not miss the next post.</p>
+
+<h2>FAQ</h2>
+
+<p><b>What is a DMA gatekeeper designation?</b><br/>It is the EU's label for large platforms that must meet pre-set obligations under the Digital Markets Act. On December 8, 2026 the European Commission designated Azure and AWS as the first cloud gatekeepers, giving them six months to comply, with fines of up to 10% of worldwide annual revenue for breaches.</p>
+
+<p><b>Why is Microsoft 16.5% below its high when revenue rose 19%?</b><br/>Cash flow and regulation weighed more than earnings. Q1 capex of $45.2 billion, up 30%, cut free cash flow to $18.6 billion, down 27%, and the $170 billion calendar 2027 capex plan, OpenAI at 11% of revenue and the EU DMA designation pushed the stock to $422.28 on December 15.</p>
+
+<hr/>
+<p style="font-size:13px;color:#666;">Data: Microsoft FY2027 Q1 press release and SEC 8-K Exhibit 99.1 (October 28, 2026), FY2027 Q1 earnings call transcript, European Commission release (December 8, 2026), Federal Reserve FOMC statement (December 9, 2026), stockanalysis.com, CompaniesMarketCap and yfinance at the December 24, 2026 close, CNBC, Reuters, WSJ and Investing.com coverage. This is a personal investment journal and not a recommendation to buy or sell any security. Related: <a href="https://jasonusmarket.blogspot.com/2026/12/nvidia-at-34-trillion-revenue-103-while.html">Nvidia at $3.4 Trillion: Revenue +103% While the Stock Sits 42% Below Its High</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Microsoft at $3.465 Trillion: Azure Grew 48% While the Stock Sits 16.5% Below Its High","datePublished":"2026-12-27T08:15:00+09:00","dateModified":"2026-12-27T08:15:00+09:00","author":{"@type":"Person","name":"Jason Kim"},"publisher":{"@type":"Organization","name":"Jason US Market"},"description":"Microsoft closed Dec 24 at $466.63, a $3.465T market cap, No. 3 in the US. Q1 revenue rose 19% and Azure 48%, yet the stock is 16.5% below its high.","mainEntityOfPage":{"@type":"WebPage","@id":"https://jasonusmarket.blogspot.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a DMA gatekeeper designation?","acceptedAnswer":{"@type":"Answer","text":"It is the EU's label for large platforms that must meet pre-set obligations under the Digital Markets Act. On December 8, 2026 the European Commission designated Azure and AWS as the first cloud gatekeepers, giving them six months to comply, with fines of up to 10% of worldwide annual revenue for breaches."}},{"@type":"Question","name":"Why is Microsoft 16.5 percent below its high when revenue rose 19 percent?","acceptedAnswer":{"@type":"Answer","text":"Cash flow and regulation weighed more than earnings. Q1 capex of $45.2 billion, up 30 percent, cut free cash flow to $18.6 billion, down 27 percent, and the $170 billion calendar 2027 capex plan, OpenAI at 11 percent of revenue and the EU DMA designation pushed the stock to $422.28 on December 15."}}]}
+</script>
+</div>
