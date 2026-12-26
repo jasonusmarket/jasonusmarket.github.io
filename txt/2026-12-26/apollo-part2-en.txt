@@ -1,0 +1,115 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Data Center Bottlenecks: Why a One-Year Delay Costs 5.5% and a 50% Power Bill Only 2.2%",
+  "datePublished": "2026-12-26",
+  "author": {"@type": "Person", "name": "Jason Kim"},
+  "description": "Apollo's Carnegie model shows a one-year delay cuts data center life cycle value by 5.5% versus 2.2% for a 50% power bill increase, as transformer lead times run 16 to 26 months and hyperscaler bond issuance tops $420 billion."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does a delay hurt more than higher electricity prices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the Carnegie model for a 100 MW greenfield AI data center, a 1.5-year delay cuts life cycle value by 8.9%, a one-year delay by 5.5% and a six-month delay by 3.6%, while a 50% rise in electricity costs cuts it by 2.2% and a doubling of power costs by 4.5%. Lost years of revenue outweigh higher operating costs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do critical data center components take to arrive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Using Cushman & Wakefield's 2026 construction cost guide, pad-mounted transformers run 16 to 26 months, generators 14 to 23 months, medium-voltage switchgear 9 to 15 months, low-voltage switchgear 8 to 14 months and UPS units 8 to 10 months."
+      }
+    }
+  ]
+}
+</script>
+
+<p>Part 2 covers bottlenecks and funding. The most striking calculation in Apollo's 104-page outlook is not that the buildout lacks money, but that it lacks time. This note looks at how much value a late data center loses, and what the market is now charging to bridge that time.</p>
+
+<p>Apollo cites the Carnegie Endowment's model: a 100 MW greenfield data center with a 12-year life cycle plus terminal value, GB200 NVL72 racks, financed from internal free cash flow, averaged across grid-interconnect and behind-the-meter bridge scenarios (page 41).</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">At a glance</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">The same data center loses 5.5% of life cycle value if it is a year late, and 8.9% if it is 18 months late. A 50% higher power bill costs only 2.2%. Time is more expensive than cost, and the pad-mounted transformers that govern that time take 16 to 26 months to arrive.</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">Three key points</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. Delay is the most expensive variable. Even a six-month delay (-3.6%) costs more than a 50% rise in electricity prices (-2.2%).<br>
+2. The equipment behind those six months has long lead times: pad-mounted transformers 16 to 26 months, generators 14 to 23 months, medium-voltage switchgear 9 to 15 months.<br>
+3. Funding costs have risen too. Hyperscalers have issued more than $420 billion of bonds since January 2025, and five-year CDS and data center ABS spreads are widening.
+</p>
+</div>
+
+<div style="text-align:center;margin:18px 0;"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/apollo-dc-part2-cover.jpg" alt="Large transformers and steel pylons at an electrical substation in winter mist, cover image for part 2 of the Apollo data center series" style="max-width:100%;height:auto;border-radius:4px;" /></div>
+
+<h2>The Price of Delay: One Year Late Costs 5.5%</h2>
+
+<p>The Carnegie model takes life cycle value as its baseline and asks how much each variable subtracts. The ranking is the point.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Variable</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Change in value</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">What it means</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">1.5-year delay</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-8.9%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">The single largest hit</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">One-year delay</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-5.5%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">2.5 times a 50% power bill rise</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Six-month delay</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-3.6%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Still worse than a 50% power rise</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Removing state tax incentives</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-3.2%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Political risk bites this hard</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Electricity cost +50%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-2.2%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Smaller than it feels</td></tr></tbody></table>
+
+<p><em>Note: life cycle value change for a 100 MW hyperscaler greenfield site, 12-year life cycle with terminal value, GB200 NVL72, internally funded (page 41). Electricity cost doubling is -4.5% and a 25% rise is -1.1%.</em></p>
+
+<p>In the same table, doubling electricity costs costs 4.5%, and a 25% increase costs 1.1%. A one-year slip hurts more than power prices doubling. That is how AI demand can hold up while the buildout still slows in 2027.</p>
+
+<h2>Lead Times: Transformers Take 16 to 26 Months</h2>
+
+<p>What creates those six months is also in the report, drawn from Cushman &amp; Wakefield's 2026 construction cost guide (page 39).</p>
+
+<p>
+1. Pad-mounted transformers 16 to 26 months, generators 14 to 23 months<br>
+2. Medium-voltage switchgear 9 to 15 months, low-voltage switchgear 8 to 14 months, UPS 8 to 10 months<br>
+3. Switchboards 6 to 8 months, PDUs 6 to 7 months, curtainwall 9 months, steel 5 to 9 months
+</p>
+
+<p>The consumption side is already tight. Data centers account for 25% of Virginia's electricity use, 18% in Oregon, 14% in Iowa and Nebraska and 12% in Nevada as of 2024 (page 42). Those are EPRI modeled estimates, not metered consumption. In Europe, Ireland rises from 23% to 30% by 2035 and the Netherlands from 5% to 17% (page 43). Data centers are forecast to use 3% of total US grid power in 2024 and 8% by 2032 (page 47).</p>
+
+<p>Meanwhile each chip needs more power. Nvidia's next GPU, Vera Rubin, is expected to draw about 2,300W in standard configuration, nearly double the roughly 1,200W of the B200 (page 45, MUFG). If each server draws twice the power, the same gigawatt builds fewer data centers.</p>
+
+<p>Permitting adds another layer. Apollo flags Texas, Georgia, New Mexico, New York and Ohio as states with large pipelines that could face development pauses (page 40). Texas is both the largest pipeline, at roughly 35 GW on the registry basis, and a potential pause state.</p>
+
+<h2>$420 Billion of Bonds and Widening Spreads</h2>
+
+<p>Buying time costs money. Apollo counts $428 billion of gross public corporate bond issuance by hyperscalers since January 1, 2025: Alphabet $132 billion, Amazon $129 billion, Meta $81 billion, Oracle $61 billion and Microsoft $25 billion (page 75). The slide title calls it more than $420 billion.</p>
+
+<p>For scale, net government bond issuance over the same window was $1,221 billion for the US, against $317 billion for hyperscalers, $226 billion for France, $195 billion for Germany, $133 billion for Italy, $116 billion for the UK and $60 billion for Spain (page 76). Technology, media and telecom now make up 26.9% of total corporate bond issuance, up from 14.2% in 2016 and 6.9% in 2006 (page 77).</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Indicator</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Latest reading</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">What it means</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Tech 15-year-plus spread</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">about 165bp</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Wider than A-AAA corporates near 97bp</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Hyperscaler 5-year CDS</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">big tech about 70bp<br>Oracle about 400bp</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Concentration raises the price of funding</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Data center ABS</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AAA about 150bp<br>BBB about 360bp</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Lower-rated tranches pay much more</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Off-balance-sheet commitments</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">about $3.9 trillion</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Promises outside the balance sheet count too</td></tr></tbody></table>
+
+<p><em>Note: spread levels are approximate readings from the report's charts (pages 84, 85, 93, 94 and 95). Off-balance-sheet commitments aggregate purchases, leases not yet commenced, guarantees and backstops, investment and credit, and contingent purchases disclosed to the SEC by Google, Nvidia, Microsoft, Amazon, Oracle, Broadcom and SpaceX (page 78).</em></p>
+
+<p>Apollo also shows consensus expecting hyperscaler operating cash flow to grow from $600 billion in 2025 to $2 trillion in 2030 (page 79). More cash means more room to service debt, but while spreads widen, the cost of funding arrives first.</p>
+
+<p>In one line: what slows 2027 is not demand but time; time is created by transformer and generator lead times, grid interconnection and permitting; and the price of buying that time shows up in spreads. Part 3 turns these into monthly numbers to check.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">Daily one-minute market note</a><br>The same briefing goes out on Telegram.</p>
+
+<div style="border:1px solid #d9d3c7;border-radius:8px;padding:14px 16px;margin:26px 0;background:#fafaf7">
+<p style="font-size:14px;font-weight:700;margin:0 0 6px;color:#34302a">In this series · Apollo 2027 Data Center Outlook</p>
+<ul style="font-size:14px;line-height:1.7;margin:0;padding-left:18px">
+<li>Part 1 · <a href="https://jasonusmarket.blogspot.com/2026/12/apollo-2027-data-center-outlook-ai.html" style="color:#1f3a2e">Apollo 2027 Data Center Outlook: AI Capex at 3.3% of GDP and a 386 GW Plan</a></li>
+<li><strong>Part 2 · Data Center Bottlenecks: Why a One-Year Delay Costs 5.5% and a 50% Power Bill Only 2.2% (this post)</strong></li>
+</ul>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Why does a delay hurt more than higher electricity prices?</h3>
+<p>In the Carnegie model, a 1.5-year delay cuts life cycle value by 8.9%, a one-year delay by 5.5% and a six-month delay by 3.6%, while a 50% rise in electricity costs cuts it by 2.2% and a doubling of power costs by 4.5%. Missing years of revenue outweighs higher running costs (page 41).</p>
+<h3>If transformers take 16 to 26 months, is 2027 already lost?</h3>
+<p>Orders already placed mostly arrive in 2027 and 2028, so 2027 delivery depends largely on purchases made over the past two years. New announcements affect the 2028 and later timeline, which is why Apollo emphasizes 386 GW planned against 62 GW operating (pages 24 and 39).</p>
+
+<p><em>Disclaimer: This note summarizes figures from Apollo Global Management's "2027 Data Center Outlook" (December 2026) for informational purposes only and is not a recommendation to buy or sell any security. Investment decisions and their consequences are your own.</em></p>
+
+<h2>Source</h2>
+<ul style="font-size:13px;line-height:1.6;word-break:break-all;"><li>Apollo Global Management, 2027 Data Center Outlook (Torsten Slok et al., December 2026) — <a href="https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf" target="_blank" rel="noopener">https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf</a></li><li>Pages cited: 3, 24, 39, 40, 41, 42, 43, 45, 47, 75, 76, 77, 78, 79, 84, 85, 89, 93, 94, 95</li></ul>
