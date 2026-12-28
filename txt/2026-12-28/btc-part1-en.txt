@@ -1,0 +1,150 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Bitcoin's Fall From $126,198 to $41,700 and the Christmas Rebound",
+  "datePublished": "2026-12-28",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Kim"
+  },
+  "description": "Bitcoin fell from its October 2025 high of $126,198 to about $41,700 on Dec. 4 after a U.S. AI-and-encryption warning met a leverage cascade, then rebounded above $50,000 by Christmas on Anthropic's review notes, cheaper oil and ETF inflows."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What was bitcoin's all-time high and its December low?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The all-time high was $126,198 on Oct. 6, 2025 (CoinMarketCap). The Dec. 4 intraday low was reported between $41,666 (KuCoin) and $42,000 (Binance), with CoinDesk citing $41,700 and Hyperliquid $41,717. That is a 67% drawdown from the high."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was more liquidated on Dec. 3 or Dec. 4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CoinGlass snapshots put Dec. 3 liquidations at about $2.77 billion over 24 hours (322,456 accounts) and the Dec. 4 evening snapshot at $3.62 billion (497,530 accounts). In the 30 minutes when bitcoin fell from $47,767 to $41,717, some $2.36 billion was liquidated in a single hour."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the rebound a trend reversal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is not confirmed. At $50,325 on Dec. 25, bitcoin was down 42.6% for the year and 60.2% from its high, below its 200-week moving average of $68,707. The Dec. 24 ETF inflow was a single day of $281.7 million, and U.S. spot bitcoin ETFs are headed for their first calendar year of net outflows."
+      }
+    }
+  ]
+}
+</script>
+
+<p>Bitcoin is back above $50,000. But traced from its October high through December, the story of the month is not a crash. It is a crash followed by a rebound. Bitcoin started from an all-time high of $126,198 on Oct. 6, 2025, fell to the low $41,700s on Dec. 4, and climbed back above $50,000 on Christmas Day, Dec. 25. It is still about 42.6% below its 2025 close of $87,509.</p>
+
+<p>This note reconstructs both moves, why bitcoin broke and why it bounced, using primary reports and filings. Prices differ slightly by exchange and data provider, so dates and sources are noted throughout.</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">At a glance</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+Bitcoin slid to the low $41,700s on Dec. 3-4 as a U.S. government statement that AI can affect some encryption collided with a leveraged forced-selling cascade. It rebounded above $50,000 on Christmas after Anthropic published review notes on a quantum-resistant bitcoin design, oil steadied, and ETF flows turned positive. It remains 60.2% below its high.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">Three key points</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. A Dec. 2 joint statement by the White House ONCD, NSA and CISA said discoveries by AI frontier models affect some cryptographic systems. It also said they "do not present an immediate and widespread threat."<br>
+2. In the 30 minutes when bitcoin fell from $47,767 to $41,717 on Dec. 4, 24-hour liquidations reached $3.62 billion across 497,530 accounts, mostly in futures.<br>
+3. The rebound began on Dec. 22. U.S. spot bitcoin ETFs drew $281.7 million on Dec. 24, and $260 million of shorts were liquidated over 24 hours on Christmas Day.
+</p>
+</div>
+
+<div style="text-align:center;margin:18px 0;"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/btc-us-market-part1-cover.jpg" alt="Heavy ocean waves crashing over dark snowy rocks in winter, cover image for part 1 of the bitcoin and U.S. stocks series" style="max-width:100%;height:auto;border-radius:4px;" /></div>
+
+<h2>From $126,198 to $41,700 and Back to $50,000</h2>
+
+<p>The sequence matters. Because prices differ by dozens of dollars across exchanges, the table uses a representative figure and the footnotes give the range on the widest days.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Date</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Bitcoin</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">What happened</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Oct. 6, 2025</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$126,198 (record high)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">All-time high on CoinMarketCap. Trend turned lower after</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 31, 2025</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$87,509 (year-end close)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Starting line for 2026</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 2, 2026</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">about $59,000</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">ONCD, NSA and CISA joint statement</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 3</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">low $50,823 / close $52,184.88 (-11.35%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Encryption scare spreads. MSTR -15.49%, COIN -9.92%</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 4</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">low $41,666 to $42,000 / close $45,414</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Liquidation cascade: over 10% lost in 30 minutes at night</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 22</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$44,999 to $47,965</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Anthropic publishes review notes on bitcoin's quantum-resistant design</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 24</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">close $49,186.63 (+4.56%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">ETFs +$281.7M, U.S.-China trade truce extended six months</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 25</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">high $50,650 to $50,710 / close $49,876</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Christmas Day. $260M of shorts liquidated in 24 hours</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 26</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">about $50,000 to $50,100</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Down about 43% for the year, about 60% from the high</td></tr></tbody></table>
+
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>The record high is $126,198.07 on Oct. 6, 2025 (CoinMarketCap). The Dec. 4 low was reported as $41,666 on KuCoin, $41,700 by CoinDesk, $41,717 on Hyperliquid and $42,000 on Binance. The Dec. 3 close is from Avalon Capital's Closing Bell summary; later closes are UTC daily candles from ChartExchange.</em></p>
+
+
+<p>In one line: about 67% was lost from the October high to the Dec. 4 low, and the Christmas rebound cut that drawdown to 60.2%. For 2026 alone, bitcoin fell 52.4% from $87,509 to $41,666 before recovering to a roughly 43% year-to-date loss in the final week.</p>
+
+<h2>Trigger 1: The Dec. 2 Statement That AI Can Shake Encryption</h2>
+
+<p>It started in Washington. On Dec. 2, 2026, the White House Office of the National Cyber Director (ONCD), the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) issued a joint statement titled "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities." Its core sentence: the newest "SI (superintelligence) frontier models" from U.S. companies can now solve some of the most complex and previously unsolved problems in mathematics, and that has real implications for the cryptographic systems protecting communications and digital infrastructure.</p>
+
+<p>The same day, the NSA issued a separate statement calling the discoveries a "significant threat to cryptographic systems protecting sensitive information" and telling operators of national security systems to "immediately accelerate" the shift to post-quantum cryptography. The three-agency joint statement, by contrast, said the current assessment is that recent advances "do not present an immediate and widespread threat." Reuters said it could not reconcile the two statements. Rob Joyce, former head of the NSA's cybersecurity directorate, called the advisory "a strategic call to arms, not a tactical emergency."</p>
+
+<p>Neither statement named a company, an algorithm or the extent of any weakness. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed the guidance and urged organizations to move to NIST post-quantum standards "as soon as possible." The administration had already accelerated the transition in June with Executive Order 14412, "Securing the Nation Against Advanced Cryptographic Attacks."</p>
+
+<p>Bitcoin reacted because its ownership proofs rely on elliptic-curve cryptography (ECDSA for signatures, Schnorr for newer ones). The NSA guidance told operators to find and remove several encryption methods not approved for government use, including some widely used in cryptocurrencies. Cloudflare CEO Matthew Prince wrote on X on Dec. 3: "Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet," and said to assume "anything that uses RSA or Elliptic Curve cryptography" is in scope. He suggested calling post-quantum cryptography "post-AI cryptography" instead.</p>
+
+<p>Yet neither the statement nor the guidance said an algorithm had been broken. No government agency or company confirmed a specific break, and Anthropic said its early-December research posed no real-world risk for now. So the Dec. 3 selloff was not a confirmed collapse. It was a tail risk starting to get priced. That uncertainty grew again on Dec. 8, when Prince added that breaking bitcoin "won't even require a quantum computer."</p>
+
+<h2>Trigger 2: $3.62B in Forced Liquidations, Then the Rebound</h2>
+
+<p>Price began sliding the day after the statement. On Dec. 3, bitcoin fell intraday to $50,823 on Hyperliquid and closed down 11.35%. The real damage came on the night of Dec. 4. Per Bitquery and Hyperliquid public records, between 22:40 and 23:10 UTC bitcoin dropped from $47,767 to $41,717, and Hyperliquid force-closed $425 million of positions in that single hour.</p>
+
+<p>CoinGlass data cited by CoinDesk and Bitcoin.com put 24-hour liquidations at $3.62 billion as of 6:30 p.m. ET on Dec. 4, hitting 497,530 accounts. Longs accounted for $3.15 billion, or 87%, and $2.36 billion was liquidated in a single hour. Bitcoin positions made up $2.08 billion, including $1.80 billion of longs. The largest single liquidation was a $52.4 million BTC/USDT long on Binance.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Item</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Figure</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Basis and source</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">24-hour liquidations</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$3.62B / 497,530 accounts</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 4, 6:30 p.m. ET, CoinGlass</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Long liquidations</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$3.15B ($2.36B in one hour)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Same snapshot, CoinGlass</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Bitcoin liquidations</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$2.08B ($1.80B longs)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Same snapshot, CoinGlass</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Futures vs spot net selling</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$8.3B vs $349M</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Since Dec. 3 morning, CoinGlass via CoinDesk</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Hyperliquid</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$737M on Dec. 3, $961M on Dec. 4</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Exchange public liquidation records</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Realized losses</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">about $4B</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dec. 3, Glassnode</td></tr></tbody></table>
+
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>Dec. 3 liquidation totals vary by snapshot time: $2.56B (315,845 accounts), $2.77B (322,456) and $2.81B (327,000) were all reported. All point the same way: longs dominated.</em></p>
+
+
+<p>Why was it so large? CoinDesk noted that the selling was concentrated in futures, not spot. Open interest in Binance's BTCUSDT perpetual rose from 102,130 BTC at midnight UTC on Dec. 2 to a peak of 124,239 BTC at 18:00 UTC on Dec. 4, up 21.6%, even as price fell. The share of Binance accounts holding a net long rose from 69% to 82%. When price broke through liquidation levels, exchanges sold for the traders, and that selling triggered the next round.</p>
+
+<p>There was also a non-crypto reason for the slide. On Dec. 4, the S&P 500 fell 1.47% and the Nasdaq dropped 2.37% as a report that Nvidia would delay its 10-Q filing and a report that OpenAI was missing internal fourth-quarter revenue targets hit AI stocks. Bitcoin took the encryption shock first and the AI-stock shock second in the same week.</p>
+
+<p>The floor firmed after a retest of $41,922 on Hyperliquid on Dec. 5, and direction changed from Dec. 22. Four things drove the rebound.</p>
+
+<p>1) Anthropic's review notes. On Dec. 22, Anthropic published 222 cryptography research notes on GitHub, each marked "By Claude." One 17-chapter note reviewed the bitcoin cryptography upgrade design that ten developers posted on Dec. 7 (P2MR outputs, a SHRINCS hash-based backup signature, and a P-521 curve option). It flagged implementation and speed risks but concluded the backup cryptography is mathematically sound. Bitcoin rose above $48,000 the same day.<br>
+2) Oil and geopolitics. After President Trump said on Dec. 22 that there was no immediate plan for military action against Iran, crude dropped more than 3% on Dec. 23 and settled on Dec. 24 at $90.80 for Brent and $80.93 for WTI. Appetite for risk returned.<br>
+3) ETF flows turned. U.S. spot bitcoin ETFs went from -$216.6 million on Dec. 21 and -$77.3 million on Dec. 22 to +$19.8 million on Dec. 23 and +$281.7 million on Dec. 24 (Farside; SoSoValue also shows $281.71 million). Fidelity's FBTC took +$140.8 million and BlackRock's IBIT +$135.7 million.<br>
+4) A short squeeze and options expiry. The U.S. and China extended their trade truce for six months, to July 10, on Dec. 24; the S&P 500 rose 0.71% and the Nasdaq 0.63% that day. On Christmas, $260 million of shorts were liquidated over 24 hours (CoinGlass via Cointelegraph) and bitcoin reached about $50,650 intraday. Roughly $9.4 billion to $9.5 billion of bitcoin options also expired that day.</p>
+
+<p>In short: the December crash was a technical flush in which (1) an unconfirmed encryption scare tripped (2) leverage that had already built up. The rebound came from (3) an AI lab's review from the other side of that scare, plus (4) oil, ETF flows and short covering. Note that the recovery started from research notes, not a confirmed fact.</p>
+
+<p>Part 2 turns to why U.S. stocks held up in the same period, and how lopsided the link between bitcoin and the S&P 500 really was. Do you read this rebound as a trend change or a bounce? Let me know in the comments.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">Daily one-minute market note</a><br>The same briefing goes out on Telegram.</p>
+
+<div style="border:1px solid #d9d3c7;border-radius:8px;padding:14px 16px;margin:26px 0;background:#fafaf7">
+<p style="font-size:14px;font-weight:700;margin:0 0 6px;color:#34302a">In this series: Bitcoin's crash and U.S. stocks, three parts</p>
+<ul style="font-size:14px;line-height:1.7;margin:0;padding-left:18px">
+<li><strong>Part 1: From $126,198 to $41,700 and the Christmas rebound to $50,000 (this post)</strong></li>
+<li>Part 2: Why the S&P 500 held up while bitcoin fell 11% (Dec. 29)</li>
+<li>Part 3: Who really got hurt, who benefited, and January 2027 checkpoints (Dec. 30)</li>
+</ul>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What was bitcoin's all-time high and its December low?</h3>
+
+<p>The all-time high was $126,198 on Oct. 6, 2025 (CoinMarketCap). The Dec. 4 intraday low was reported between $41,666 (KuCoin) and $42,000 (Binance), with CoinDesk citing $41,700 and Hyperliquid $41,717. That is a 67% drawdown from the high.</p>
+
+<h3>Was more liquidated on Dec. 3 or Dec. 4?</h3>
+
+<p>CoinGlass snapshots put Dec. 3 liquidations at about $2.77 billion over 24 hours (322,456 accounts) and the Dec. 4 evening snapshot at $3.62 billion (497,530 accounts). In the 30 minutes when bitcoin fell from $47,767 to $41,717, some $2.36 billion was liquidated in a single hour.</p>
+
+<h3>Is the rebound a trend reversal?</h3>
+
+<p>It is not confirmed. At $50,325 on Dec. 25, bitcoin was down 42.6% for the year and 60.2% from its high, below its 200-week moving average of $68,707. The Dec. 24 ETF inflow was a single day of $281.7 million, and U.S. spot bitcoin ETFs are headed for their first calendar year of net outflows.</p>
+
+<p><em>Disclaimer: This note summarizes public reporting and filings for informational purposes only and is not a recommendation to buy or sell any security. Investment decisions and their consequences are your own.</em></p>
+
+<h2>Source</h2>
+
+<ul style="font-size:13px;line-height:1.6;word-break:break-all;"><li>The White House, Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Dec. 2, 2026): <a href="https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/" target="_blank" rel="noopener">https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/</a></li><li>The Record, Feds: AI firms disclosed recent discoveries on cryptography (Dec. 2, 2026): <a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance" target="_blank" rel="noopener">https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance</a></li><li>Reuters via Investing.com, NSA says recent discoveries by AI firms pose significant threat to encryption (Dec. 2, 2026): <a href="https://www.investing.com/news/stock-market-news/us-says-ai-advances-do-not-pose-immediate-and-widespread-threat-to-encryption-5062122" target="_blank" rel="noopener">https://www.investing.com/news/stock-market-news/us-says-ai-advances-do-not-pose-immediate-and-widespread-threat-to-encryption-5062122</a></li><li>Fortune, Cloudflare CEO says AI, not quantum computers, may be the real threat to the web (Dec. 3, 2026): <a href="https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/" target="_blank" rel="noopener">https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/</a></li><li>CoinDesk, Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed (Dec. 4, 2026): <a href="https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed" target="_blank" rel="noopener">https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed</a></li><li>Bitcoin.com News, Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets (Dec. 4, 2026): <a href="https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/" target="_blank" rel="noopener">https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/</a></li><li>Bitquery, Bitcoin Crash: Encryption Warning, Quantum Fears, $3B Closed (Dec. 4, 2026): <a href="https://bitquery.io/investigations/bitcoin-crash-quantum-warning-liquidations" target="_blank" rel="noopener">https://bitquery.io/investigations/bitcoin-crash-quantum-warning-liquidations</a></li><li>CryptoNews, Bitcoin crashes to $42,000 as leveraged dip buyers get wiped (Dec. 4, 2026): <a href="https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/" target="_blank" rel="noopener">https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/</a></li><li>CoinDesk, What Anthropic's Claude found when it examined bitcoin's quantum backup plan (Dec. 23, 2026): <a href="https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers" target="_blank" rel="noopener">https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers</a></li><li>Bitcoin Magazine, Anthropic's Claude Publishes Notes (Dec. 22, 2026): <a href="https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes" target="_blank" rel="noopener">https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes</a></li><li>CoinDesk, Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases (Dec. 25, 2026): <a href="https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce" target="_blank" rel="noopener">https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce</a></li><li>Cointelegraph, Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally (Dec. 25, 2026): <a href="https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds" target="_blank" rel="noopener">https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds</a></li><li>Anadolu Agency, Bitcoin climbs above $50,000 as Christmas rally gathers pace (Dec. 25, 2026): <a href="https://aa.com.tr/en/economy/bitcoin-climbs-above-50-000-as-christmas-rally-gathers-pace/4171003" target="_blank" rel="noopener">https://aa.com.tr/en/economy/bitcoin-climbs-above-50-000-as-christmas-rally-gathers-pace/4171003</a></li><li>crypto.news, Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows (Dec. 25, 2026): <a href="https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/" target="_blank" rel="noopener">https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/</a></li><li>Reuters, Oil steady as Iran fears ease; crude set for 40% annual gain (Dec. 24, 2026): <a href="https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236" target="_blank" rel="noopener">https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236</a></li><li>CryptoSlate, Bitcoin's $9.5 billion Christmas options expiry (Dec. 24, 2026): <a href="https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/" target="_blank" rel="noopener">https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/</a></li><li>CNBC, Stock market news for Dec. 3 and Dec. 4, 2026: <a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html</a></li></ul>
