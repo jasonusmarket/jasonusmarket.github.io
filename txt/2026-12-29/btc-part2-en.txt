@@ -1,0 +1,147 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why the S&P 500 Held Up While Bitcoin Fell 11%: The 2026 Decoupling",
+  "datePublished": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Kim"
+  },
+  "description": "On Dec. 3 bitcoin fell 11.35% while the S&P 500 rose 0.06%. Over the first 49 weeks of 2026 bitcoin captured 0% of Nasdaq gains and absorbed 98% of its losses, as record ETF outflows, 5% Treasury yields and negative dealer gamma weighed on crypto but not equities."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Did the S&P 500 really rise on Dec. 3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The S&P 500 rose 0.06% to 7,405.98, the Nasdaq Composite gained 0.34% to 24,773.02 and the Dow fell 0.20% to 51,156.87. Bitcoin fell 11.35% to $52,184.88 that day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the 0% upside and 98% downside figure an official statistic?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It comes from a report by OAK Research, Four Pillars and Castle Labs that measured weekly returns over the first 49 weeks of 2026. In weeks when the Nasdaq rose, bitcoin averaged a 0.2% loss; in down weeks it averaged a 2% loss."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was November ETF outflow $6.2 billion or $6.38 billion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the tracker. SoSoValue and The Block put it at about $6.2 billion, while a CoinDesk-cited analysis used $6.38 billion. Either way it was the largest monthly outflow on record, beating $4.51 billion from June 2026."
+      }
+    }
+  ]
+}
+</script>
+
+<p>On Dec. 3, bitcoin fell more than 11% in a single day. The same day, the S&P 500 rose 0.06% and the Nasdaq Composite rose 0.34%. One market's accident was almost invisible in the other.</p>
+
+<p>This note looks at how lopsided the relationship between bitcoin and U.S. equities was in 2026, and how it showed up in ETF flows, interest rates and options-market mechanics.</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">At a glance</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+On Dec. 3, while bitcoin fell 11%, the S&P 500 rose 0.06% and the Nasdaq 0.34%. Over the first 49 weeks of 2026 bitcoin captured 0% of the Nasdaq's gains and absorbed 98% of its losses. About $6.2 billion of November ETF outflows, 10-year yields above 5% and the most negative dealer gamma since 2010 explain the gap.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">Three key points</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. On Dec. 3 the S&P 500 closed at 7,405.98 (+0.06%), the Nasdaq at 24,773.02 (+0.34%) and the Dow at 51,156.87 (-0.20%). The same day MSTR fell 15.49%, COIN 9.92% and bitcoin 11.35%.<br>
+2. Per OAK Research, Four Pillars and Castle Labs, in the first 49 weeks of 2026 bitcoin fell an average 0.2% in weeks the Nasdaq rose and 2% in weeks it fell.<br>
+3. U.S. stocks were carried back by AI earnings, a new demand story in cybersecurity and options dealer hedging. Bitcoin had none of that and had to absorb about $6.2 billion of November ETF outflows.
+</p>
+</div>
+
+<div style="text-align:center;margin:18px 0;"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/btc-us-market-part2-cover.jpg" alt="Two railway tracks diverging across a snowy plain at dawn, one into fog and one toward light, cover image for part 2" style="max-width:100%;height:auto;border-radius:4px;" /></div>
+
+<h2>Two Markets on Dec. 3</h2>
+
+<p>On Dec. 3, the first U.S. session after the Dec. 2 government statement, the indexes barely moved. Bitcoin fell to its lowest level in more than two years.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Index or asset</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Dec. 3, 2026</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">One-line read</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">S&P 500</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">7,405.98 (+0.06%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Flat ahead of a 1.47% drop the next day</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Nasdaq Composite</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">24,773.02 (+0.34%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Philadelphia Semiconductor Index +3.90% supported it</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Dow Jones</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">51,156.87 (-0.20%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Snapped a seven-session winning streak</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Bitcoin</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$52,184.88 (-11.35%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Intraday low $50,823. Lowest in over two years</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Strategy (MSTR)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$70.96 (-15.49%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">52-week low. First days after MSCI deletion (Nov. 30)</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Coinbase (COIN)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$97.38 (-9.92%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Worries about trading volumes</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">CIBR (cybersecurity ETF)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$110.74 (+8.33%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Best day since April 2025</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Palo Alto Networks</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">$462.06 (+14.2%)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">The encryption scare became a revenue story</td></tr></tbody></table>
+
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>Closing prices on Dec. 3. Bitcoin from Avalon Capital's Closing Bell; indexes and stocks cross-checked against CNBC, MarketWatch, AlphaNote and ETF.net Research.</em></p>
+
+
+<p>The same shock moved different assets in opposite directions. For bitcoin, the NSA warning was fear that its cryptography could break. For cybersecurity vendors, it was a replacement-cycle demand story. That is why security ETFs topped the Dec. 3 leaderboard: the Global X Cybersecurity ETF (BUG) rose 11.45%, HACK 9.8% and CIBR 8.33%, while Palo Alto gained 14.2%, CrowdStrike 13.5%, Zscaler 14.3% and Cloudflare 13.2%. On the other side, Apple fell 1.2%, Meta 2.9% and Microsoft 2.0%, as investors weighed higher security costs for AI providers.</p>
+
+<p>On Dec. 4, stocks fell too, but for a different reason: the S&P 500 dropped 1.47% to 7,297.07 and the Nasdaq 2.37% to 24,186.78 as Nvidia fell 7.8% and the semiconductor ETF SOXX lost 6%. A report that Nvidia would delay its 10-Q filing, a report that OpenAI was missing internal fourth-quarter revenue targets and a weak November payroll report (-6,000 jobs) weighed on AI stocks. That was doubt about the AI investment cycle, not about bitcoin's cryptography.</p>
+
+<h2>2026's First 49 Weeks: 0% Upside, 98% Downside</h2>
+
+<p>The asymmetry is not a December story. A joint report by OAK Research, Four Pillars and Castle Labs, covered by CoinDesk on Dec. 18 and Dec. 21, counted the first 49 weeks of 2026 week by week.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Measure</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">First 49 weeks of 2026</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">One-line read</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Nasdaq up-week capture</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">0%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">In weeks the Nasdaq rose, bitcoin averaged -0.2%</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Nasdaq down-week capture</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">98%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">In weeks the Nasdaq fell, bitcoin averaged -2%</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">S&P 500 up-week capture</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-28%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Bitcoin fell even when the index rose</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">S&P 500 down-week capture</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">142%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Bitcoin fell 1.4 times as much as the index</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Gold up-week capture</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-23%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Did not track gold higher</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Gold down-week capture</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">62%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Failed to act as a haven</td></tr></tbody></table>
+
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>These are weekly capture-ratio figures from the report, not an official statistic; negative upside capture means bitcoin lost ground on average when the benchmark rose. The exception was a 10% two-week gain after the U.S.-Iran war began in late February 2026.</em></p>
+
+
+<p>CoinDesk summarized the finding this way: bitcoin traded like a macro asset sensitive to rates and liquidity, with no independent story to decouple it from Wall Street. In 2026, bitcoin was not digital gold. It was the first risk asset sold.</p>
+
+<p>U.S. stocks, by contrast, rose again this year. As of Dec. 24, the S&P 500 was up 8.55% year to date (from 6,845.50 to 7,430.93), the Nasdaq Composite 8.37%, the Nasdaq 100 10.91% and the Dow 5.15%. Bitcoin was down about 43% over the same period.</p>
+
+<p>Stocks did not avoid their own correction. The S&P 500 set a record close of 7,818.93 on Oct. 6, 2026, slipped more than 10% by late November into a correction, and was nearly 12% below the high in mid-December. It then rallied from its mid-December low, gained 6.6% over the six sessions before Christmas (the best such stretch on record, according to Dow Jones Market Data) and finished within 5% of the high. In the week of Dec. 15 to 18, bitcoin fell 2%. Stocks were sold and bought back. Bitcoin was sold and left alone.</p>
+
+<h2>$6.2B of ETF Outflows, 5% Yields and Negative Gamma</h2>
+
+<p>Why bitcoin lagged can be split three ways: flows, rates and market mechanics.</p>
+
+<p>Flows left through ETFs. U.S. spot bitcoin ETFs saw about $6.2 billion of net outflows in November (SoSoValue; The Block), beating the previous record of $4.51 billion from June 2026. BlackRock's IBIT alone lost $5.24 billion. Another $1.8 billion left in the first week of December (through Dec. 4), and year-to-date outflows reached about $7.2 billion in early December, putting the funds on course for their first calendar year of net redemptions since launching in January 2024.</p>
+
+<p>December moved back and forth. Flows were -$216.6 million on Dec. 21, -$77.3 million on Dec. 22, +$19.8 million on Dec. 23 and +$281.7 million on Dec. 24 (Farside), a four-day total of +$7.6 million. That barely turns the month positive: December-to-date was still about $1.7 billion of net outflows through Dec. 24 (SoSoValue via Cointelegraph).</p>
+
+<p>Rates raised the discount rate on risk assets. The Fed raised its policy rate by 25 basis points on Dec. 9 to 4.00%-4.25% on a 12-0 vote, and the median dot implied two more hikes in 2027, to 4.6%. The 10-year Treasury yield was 5.08% on Dec. 3, 5.01% on Dec. 4 and 5.04% on Dec. 24. The ECB (Dec. 17, deposit rate to 2.75%) and the Bank of Japan (Dec. 18, to 1.5%) also raised rates that week. The next FOMC meeting is Jan. 26-27, 2027.</p>
+
+<p>Market mechanics worked in favor of stocks. According to Morgan Stanley, S&P 500 options dealer gamma was roughly negative $8 billion per 1% move in the Dec. 15-18 week, the most negative since 2010 (cited by CoinDesk). Dealers had to buy stocks into the rally to hedge, and the Nasdaq 100 rose 5.75% that week (its biggest gain since April) while the S&P 500 added 3%. Nasdaq 100 futures jumped 8.65% in four days to 28,250. Bitcoin fell 2% the same week.</p>
+
+<p>Bitcoin had options mechanics too, but they pointed the other way. About $9.5 billion of bitcoin options expired on Dec. 25, with max pain at $60,000 and a put/call ratio of 0.58, meaning more calls than puts. With price below max pain, most calls expired worthless, and pre-expiry positioning could have added spot selling. The 30-day implied volatility index (BVIV) was around 72 on Dec. 23, below the month's earlier panic peak near 145 but still elevated. The same kind of options plumbing amplified the rally in stocks and worked against bitcoin.</p>
+
+<p>In one line: (1) U.S. stocks absorbed their own correction and recovered on AI earnings, the extended U.S.-China trade truce and options hedging; (2) bitcoin had its core ownership proof questioned and saw ETF money leave; (3) 5% rates hurt both, but hurt the asset with no cash flow more. Part 3 turns to which stocks were actually hit, which benefited, and the four numbers to check in January.</p>
+
+<p>Which do you see as the bigger risk now: U.S. stocks or bitcoin? Let me know in the comments.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">Daily one-minute market note</a><br>The same briefing goes out on Telegram.</p>
+
+<div style="border:1px solid #d9d3c7;border-radius:8px;padding:14px 16px;margin:26px 0;background:#fafaf7">
+<p style="font-size:14px;font-weight:700;margin:0 0 6px;color:#34302a">In this series: Bitcoin's crash and U.S. stocks, three parts</p>
+<ul style="font-size:14px;line-height:1.7;margin:0;padding-left:18px">
+<li><a href="https://jasonusmarket.blogspot.com/2026/12/bitcoins-fall-from-126198-to-41700-and.html" style="color:#1f3a2e;text-decoration:underline">Part 1: From $126,198 to $41,700 and the Christmas rebound to $50,000 (Dec. 28)</a></li>
+<li><strong>Part 2: Why the S&P 500 held up while bitcoin fell 11% (this post)</strong></li>
+<li>Part 3: Who really got hurt, who benefited, and January 2027 checkpoints (Dec. 30)</li>
+</ul>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Did the S&P 500 really rise on Dec. 3?</h3>
+
+<p>Yes. The S&P 500 rose 0.06% to 7,405.98, the Nasdaq Composite gained 0.34% to 24,773.02 and the Dow fell 0.20% to 51,156.87. Bitcoin fell 11.35% to $52,184.88 that day.</p>
+
+<h3>Is the 0% upside and 98% downside figure an official statistic?</h3>
+
+<p>No. It comes from a report by OAK Research, Four Pillars and Castle Labs that measured weekly returns over the first 49 weeks of 2026. In weeks when the Nasdaq rose, bitcoin averaged a 0.2% loss; in down weeks it averaged a 2% loss.</p>
+
+<h3>Was November ETF outflow $6.2 billion or $6.38 billion?</h3>
+
+<p>It depends on the tracker. SoSoValue and The Block put it at about $6.2 billion, while a CoinDesk-cited analysis used $6.38 billion. Either way it was the largest monthly outflow on record, beating $4.51 billion from June 2026.</p>
+
+<p><em>Disclaimer: This note summarizes public reporting and market data for informational purposes only and is not a recommendation to buy or sell any security. Investment decisions and their consequences are your own.</em></p>
+
+<h2>Source</h2>
+
+<ul style="font-size:13px;line-height:1.6;word-break:break-all;"><li>CNBC, Stock market news for Dec. 3, 2026: <a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html</a></li><li>CNBC, Stock market news for Dec. 4, 2026: <a href="https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html</a></li><li>AP, How major US stock indexes fared Thursday 12/3/2026: <a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407" target="_blank" rel="noopener">https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407</a></li><li>Avalon Capital Research, Closing Bell: Dec. 3, 2026: <a href="https://avaloncapitalresearch.substack.com/p/closing-bell-dec-3-2026" target="_blank" rel="noopener">https://avaloncapitalresearch.substack.com/p/closing-bell-dec-3-2026</a></li><li>AlphaNote, Dow slips 0.20% as crypto-security warning sinks bitcoin and lifts security stocks (Dec. 3, 2026): <a href="https://alphanote.app/en/news/2026-12-04-morning-brief" target="_blank" rel="noopener">https://alphanote.app/en/news/2026-12-04-morning-brief</a></li><li>ETF.net Research, Cybersecurity ETFs rise up to 11% and bitcoin funds fall 12% after NSA encryption warning (Dec. 3, 2026): <a href="https://etf.net/news/cybersecurity-etfs-up-bitcoin-funds-down-2026-12-03" target="_blank" rel="noopener">https://etf.net/news/cybersecurity-etfs-up-bitcoin-funds-down-2026-12-03</a></li><li>CoinDesk Daybook, Bitcoin's year in summary: More pain, less gain (Dec. 18, 2026): <a href="https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain" target="_blank" rel="noopener">https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain</a></li><li>CoinDesk, Bitcoin is again struggling to join the Wall Street recovery. Here's why (Dec. 21, 2026): <a href="https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why" target="_blank" rel="noopener">https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why</a></li><li>Cointelegraph, Bitcoin ETFs post worst month on record with $6.2B in outflows (Dec. 1, 2026): <a href="https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow" target="_blank" rel="noopener">https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow</a></li><li>Farside Investors flows via trading-department.com: <a href="https://trading-department.com/etf-flows" target="_blank" rel="noopener">https://trading-department.com/etf-flows</a></li><li>crypto.news, Bitcoin ETFs draw $281.7m on Christmas Eve (Dec. 25, 2026): <a href="https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/" target="_blank" rel="noopener">https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/</a></li><li>Federal Reserve, FOMC statement (Dec. 9, 2026): <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm</a></li><li>CNBC, Fed interest rate decision December 2026: Live updates (Dec. 9, 2026): <a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html</a></li><li>U.S. Treasury par yield curve via orbitalmacro.com (Dec. 24, 2026): <a href="https://orbitalmacro.com/today" target="_blank" rel="noopener">https://orbitalmacro.com/today</a></li><li>Bank of Japan, Change in the Guideline for Money Market Operations (Dec. 18, 2026): <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf" target="_blank" rel="noopener">https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf</a></li><li>History of Market, S&P 500 YTD return 2026 (Dec. 24, 2026): <a href="https://historyofmarket.com/sp500/performance/" target="_blank" rel="noopener">https://historyofmarket.com/sp500/performance/</a></li><li>CNBC, Stock market news for Dec. 24, 2026: <a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html</a></li><li>CryptoSlate, Bitcoin's $9.5 billion Christmas options expiry (Dec. 24, 2026): <a href="https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/" target="_blank" rel="noopener">https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/</a></li><li>The Business Times, Battered Bitcoin braces for US$9 billion Christmas options expiry (Dec. 24, 2026): <a href="https://www.businesstimes.com.sg/companies-markets/battered-bitcoin-braces-us9-billion-christmas-options-expiry" target="_blank" rel="noopener">https://www.businesstimes.com.sg/companies-markets/battered-bitcoin-braces-us9-billion-christmas-options-expiry</a></li></ul>
