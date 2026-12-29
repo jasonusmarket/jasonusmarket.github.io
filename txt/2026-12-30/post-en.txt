@@ -1,0 +1,141 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Micron -4.54%: Nasdaq Falls Below 25,000 as US 10Y Hits 5.06%",
+  "datePublished": "2026-12-30",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Kim"
+  },
+  "description": "US 10Y yield hit 5.06% on a weak 7Y auction as Micron fell 4.54%, pulling Nasdaq below 25,000 to 24,936.33 and S&P 500 down 0.34% on Dec 29."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a death cross in the stock market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A death cross is a technical signal that occurs when a stock index's short-term 50-day moving average falls below its long-term 200-day moving average. On December 29, 2026, the S&P 500 closed down 0.34% at 7,393.40, forming its first death cross since April 2025, while the Nasdaq Composite dropped 0.61% to 24,936.33 and slipped below 25,000."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a weak 7-year Treasury auction push the 10-year yield higher?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On December 29, the $44 billion 7-year Treasury auction cleared at a yield of 4.985%, above the pre-auction market yield of 4.971%, with a bid-to-cover ratio of 2.30x compared with 2.43x at the prior sale. Weak demand forces sellers to offer higher yields across maturities, lifting the 10-year yield by 3bp to 5.06% and to an intraday high of 5.105%."
+      }
+    }
+  ]
+}
+</script>
+<p>On Tuesday, December 29, 2026 (regular US session, 16:00 ET close), the S&amp;P 500 fell 0.34% to 7,393.40 and the Nasdaq Composite dropped 0.61% to 24,936.33, slipping below 25,000 for a second straight loss. A weak 7-year Treasury auction pushed the 10-year yield to 5.06%, while chip weakness pulled SOX down 1.94% (CNBC, Reuters, MarketWatch).</p>
+
+<h2>Weak 7-Year Auction Pushes US 10-Year Yield to 5.06%</h2>
+<p>US equities closed lower for a second consecutive session on December 29. The S&amp;P 500 declined 25.57 points (-0.34%) to 7,393.40, while the Nasdaq Composite fell 154.30 points (-0.61%) to 24,936.33, giving up the 25,000 mark. The Nasdaq 100 ended at 27,755.77 (-168.87 points, -0.60%), and the Dow Jones Industrial Average finished nearly flat at 50,455.94 (-25.98 points, -0.05%). The Philadelphia Semiconductor Index (SOX) dropped 192.28 points (-1.94%) to 9,634.80. The S&amp;P 500 remains up 8.0% year to date and 5.4% below its October 6 all-time high of 7,818.93, with roughly 58% of its components declining on the day. Total volume came in at 14.06 billion shares, below the 20-day average of 18.3 billion shares.</p>
+<p>Bond yields set the direction after the US Treasury's $44 billion 7-year note auction at 1:00 PM ET. The sale cleared at 4.985%, tailing above the pre-auction market yield of 4.971%. The bid-to-cover ratio was 2.30x, below both the prior auction's 2.43x and the recent 10-auction average of 2.49x. Following the auction, the 10-year Treasury yield climbed 3bp to 5.06%, after touching 5.105% intraday, marking its ninth straight daily increase. The 2-year yield finished at 4.86%, the 30-year yield reached 5.46%, and the 10Y-2Y spread stood at +20bp.</p>
+<figure><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-30-1.png" alt="A quiet still life of an open notebook, a ceramic cup of black coffee, and a small brass desk clock on a walnut desk by a window on an overcast winter morning." style="max-width:100%;height:auto;" /><figcaption>Reviewing year-end Treasury yields and index levels during light holiday trading.</figcaption></figure>
+
+<h2>Four Risk Indicators and Market Snapshot</h2>
+<p>The table below summarizes the four core risk gauges and major asset closes from the December 29 regular US session (16:00 ET close).</p>
+<table style="width:100%;border-collapse:collapse;">
+<thead>
+<tr>
+<th style="padding:6px;border:1px solid #d0d7de;text-align:left;">Indicator</th>
+<th style="padding:6px;border:1px solid #d0d7de;text-align:left;">Dec 29 Close</th>
+<th style="padding:6px;border:1px solid #d0d7de;text-align:left;">One-Line Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">VIX</td>
+<td style="padding:6px;border:1px solid #d0d7de;">15.55 (+0.78%)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Below 20, modest uptick</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">US 10Y Yield</td>
+<td style="padding:6px;border:1px solid #d0d7de;">5.06% (+3bp)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Above 5%, 9th straight daily rise</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">HY Spread</td>
+<td style="padding:6px;border:1px solid #d0d7de;">3.52% (Dec 28)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Below 4.0%, latest FRED reading</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">10Y-2Y Spread</td>
+<td style="padding:6px;border:1px solid #d0d7de;">+20bp</td>
+<td style="padding:6px;border:1px solid #d0d7de;">10Y 5.06% minus 2Y 4.86%</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">Dow Jones</td>
+<td style="padding:6px;border:1px solid #d0d7de;">50,455.94 (-0.05%)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Nearly flat, down 25.98 points</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">S&amp;P 500</td>
+<td style="padding:6px;border:1px solid #d0d7de;">7,393.40 (-0.34%)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">2nd straight loss, YTD +8.0%</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">Nasdaq Composite</td>
+<td style="padding:6px;border:1px solid #d0d7de;">24,936.33 (-0.61%)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Closed below 25,000</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">SOX (Semis)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">9,634.80 (-1.94%)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Micron -4.54%, Broadcom -1.52%</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">WTI</td>
+<td style="padding:6px;border:1px solid #d0d7de;">$78.93 (-1.2%)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Brent crude $89.37 (-0.9%)</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #d0d7de;">KRW/USD</td>
+<td style="padding:6px;border:1px solid #d0d7de;">1,330.3 (-5.5 won)</td>
+<td style="padding:6px;border:1px solid #d0d7de;">Seoul 15:30 close; Dollar Index 106.78 (+0.36%)</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Gemini Code Leak, Export Controls, and Semiconductor Weakness</h2>
+<p>Artificial intelligence headlines added a second layer of pressure. In an SEC filing and blog post, Google disclosed that an external attacker breached a separate cloud test environment during the Christmas period on December 24 and 25 and copied part of the code for two Gemini 4 models, Hydrogen and Carbon. The company stated that the intrusion exploited a vulnerability related to employee credentials and noted there were no signs of model tampering, insider involvement, or exposure of customer, user, or training data. Alphabet shares fell 1.59%, while cybersecurity funds gained on expectations of higher demand, with HACK up 1.6% and CIBR up 1.2%.</p>
+<p>Chipmakers stayed under pressure three days before the Export Controls Modernization Act of 2026 takes effect without signature on January 1, tightening AI chip export curbs to China. Micron dropped 4.54% to $712.35, joined by Broadcom (-1.52%), ASML (-1.91%), Intel (-1.61%), AMD (-1.48%), and Nvidia (-1.23% to $140.13). Oracle fell 2.08% and CoreWeave declined 2.30%. Separately, a US Department of Defense notice removing Chinese memory maker CXMT from the Section 1260H military companies list cited the August federal appeals court ruling in the Hesai case, while keeping the option to redesignate the firm later. US rare earth stocks extended gains for a second day, with Critical Metals rising in the 17% range intraday after a 19.4% gain the prior session, and MP Materials closing up 1.6% at $42.77.</p>
+
+<h2>Nasdaq Below 25,000 Ahead of Santa Rally Check and FOMC Minutes</h2>
+<p>Across the 11 S&amp;P 500 sectors, only Energy (+1.3%) and Healthcare (+0.2%) finished higher. Refiners including Valero, Phillips 66, and Marathon Petroleum advanced in the 2% to 3% range to lead Energy, while Communication Services (-0.8%), Information Technology (-0.7%), and Real Estate (-0.7%) lagged. Oil logged a fourth straight daily decline, with WTI at $78.93 (-1.2%) and Brent at $89.37 (-0.9%). Gold fell 1.3% to $3,555, the US Dollar Index rose 0.36% to 106.78, Bitcoin slipped in the 2% range to around $47,900, and KRW/USD closed at 1,330.3 (-5.5 won) at the Seoul 15:30 close.</p>
+<p>Calendar events and technical signals also weighed on sentiment. With the latest decline, the S&amp;P 500 has fallen for two consecutive sessions during the Santa Rally window, defined as the final five trading days of the year and the first two trading days of the new year. Its 50-day moving average also crossed below its 200-day moving average, forming a death cross for the first time since April 2025. Wednesday, December 30 marks the year-end closing session for the Korean stock market, and the December FOMC minutes are scheduled for release at 2:00 PM ET on December 30 (4:00 AM KST on December 31). After two 25bp rate hikes this year lifted the policy range to 4.00% to 4.25%, markets are pricing a mid-80% probability of another hike in January.</p>
+<p>In my view, the real weight behind the session's pullback came from interest rates rather than equity fundamentals alone. Once a single soft 7-year auction pushed the 10-year yield to 5.06%, growth stocks, gold, and Bitcoin all moved lower together. With year-end volume light at 14.06 billion shares, I think a single line in the FOMC minutes could shape the opening mood of the first week of the new year.</p>
+<figure><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-30-2.png" alt="A dim data center corridor with black server racks and thin blue LED lights reflecting on a dark polished floor." style="max-width:100%;height:auto;" /><figcaption>AI security disclosures and pending export controls weighed on semiconductor and cloud infrastructure names.</figcaption></figure>
+
+<p><strong>What to Watch Next</strong></p>
+<ul>
+<li>Calendar milestones: December 30 is the year-end closing day for the Korean stock market, December FOMC minutes arrive on December 30 at 2:00 PM ET (December 31 at 4:00 AM KST), and US markets are closed on Friday, January 1.</li>
+<li>Risk thresholds: watch whether the US 10-year yield stays above 5.0% (currently 5.06%), whether VIX holds below 20 (15.55), and whether the high-yield spread remains under 4.0% (3.52% as of December 28 on FRED).</li>
+<li>Policy and sector checks: monitor the January 1 effective date of the China AI chip export controls, any continuation of the SOX -1.94% pullback, the 2-year yield at 4.86%, and the 10Y-2Y spread at +20bp.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What is a death cross in the stock market?</h3>
+<p>A death cross is a technical signal that occurs when a stock index's short-term 50-day moving average falls below its long-term 200-day moving average. On December 29, 2026, the S&amp;P 500 closed down 0.34% at 7,393.40, forming its first death cross since April 2025, while the Nasdaq Composite dropped 0.61% to 24,936.33 and slipped below 25,000.</p>
+<h3>Why does a weak 7-year Treasury auction push the 10-year yield higher?</h3>
+<p>On December 29, the $44 billion 7-year Treasury auction cleared at a yield of 4.985%, above the pre-auction market yield of 4.971%, with a bid-to-cover ratio of 2.30x compared with 2.43x at the prior sale. When demand is soft, sellers must offer higher yields to attract buyers across maturities, which helped lift the 10-year yield by 3bp to 5.06% and to an intraday high of 5.105%.</p>
+
+<h2>Conclusion</h2>
+<p><strong>In one sentence:</strong> On December 29, the S&amp;P 500 fell 0.34% and the Nasdaq dropped below 25,000 as a weak 7-year Treasury auction lifted the 10-year yield to 5.06% alongside AI and semiconductor selling.</p>
+<ul>
+<li>A $44 billion 7-year Treasury auction tailed at 4.985% with a 2.30x bid-to-cover ratio, sending the 10-year yield up for a ninth straight session to 5.06% (5.105% intraday).</li>
+<li>Google's disclosure of a Gemini 4 test-environment code breach pulled Alphabet down 1.59%, while pre-January 1 export control concerns weighed on Micron (-4.54%), Broadcom (-1.52%), and SOX (-1.94%).</li>
+<li>Only Energy (+1.3%) and Healthcare (+0.2%) advanced among the 11 sectors as markets await the December FOMC minutes on December 30 at 2:00 PM ET (December 31 at 4:00 AM KST).</li>
+</ul>
+<p>Between the 10-year yield holding above 5% and the January 1 China AI chip export controls, which factor carries more weight in your view? Feel free to leave your reference levels or perspective in the comments.</p>
+<p>Related notes: <a href="https://jasonusmarket.blogspot.com/2026/12/havana-strike-nasdaq-12-intraday-why.html">Havana Strike: Nasdaq -1.2% Intraday, Why Chips Rebounded 0.84%</a> and <a href="https://jasonusmarket.blogspot.com/2026/12/dow-50539-santa-rally-day-one-why-chips.html">Dow 50,539: Santa Rally Day One, Why Chips Faded 0.90%</a>.</p>
+<p><em>Disclaimer: This journal entry is written for informational and record-keeping purposes only and does not constitute a recommendation to buy or sell any security. All figures are based on the Tuesday, December 29, 2026 regular US market close (16:00 ET).</em></p>
