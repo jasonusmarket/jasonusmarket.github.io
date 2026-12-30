@@ -1,0 +1,153 @@
+<p style="font-size:17px;line-height:1.8">2026년 12월 30일(수) 미국 정규장(ET 16:00 마감)에서 다우존스는 49,962.51(-493.43, -0.98%)로 50,000선 아래로 다시 내려왔고, S&amp;P 500은 7,331.44(-61.96, -0.84%), 나스닥 종합은 24,729.82(-206.51, -0.83%)로 3거래일 연속 하락했습니다. 12월 FOMC 의사록에서 거의 모든 위원이 2027년 추가 인상을 적절하게 봤고 VIX는 16.82(+8.17%)로 올랐습니다. (출처: 12월 30일 정규장 마감, CNBC·Reuters·AP)</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">📌 한 줄 요약</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+12월 FOMC 의사록(12월 8~9일 회의)에서 거의 모든 위원이 2027년에도 추가 인상이 적절할 것으로 봤고, 소수는 필요하면 50bp 인상 가능성도 언급했습니다. 의사록 공개 뒤 1월 25bp 인상 확률은 85%(CME FedWatch)로 반영됐고, 11개 업종이 모두 내린 가운데 다우는 49,962.51(-0.98%)로 50,000선을 다시 내줬습니다.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">주요 지수 (12/30 정규장 마감)</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+다우존스 <b>49,962.51</b> (-493.43pt, -0.98%) · 50,000선 하회<br>
+S&amp;P 500 <b>7,331.44</b> (-61.96pt, -0.84%) · 50일·200일선 아래<br>
+나스닥 종합 <b>24,729.82</b> (-206.51pt, -0.83%) · 3거래일 연속 하락<br>
+나스닥100 <b>27,555.18</b> (-200.59pt, -0.72%)<br>
+러셀 2000 <b>2,645.17</b> (-41.16pt, -1.53%)<br>
+필라델피아 반도체(SOX) <b>9,491.35</b> (-143.45pt, -1.49%)<br>
+VIX <b>16.82</b> (+8.17%) · 미 10년물 <b>5.06%</b> (-1bp)<br>
+WTI 원유 <b>$76.36</b> (-3.26%) · 원/달러 <b>1,333.00원</b> (+2.70원, 서울 15:30 종가)
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">✔️ 핵심 3줄</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. 12월 FOMC 의사록에서 거의 모든 참가자는 2027년 추가 인상이 적절하다고 봤고, 소수 참가자는 물가가 2% 목표로 확실히 내려가지 않으면 25bp를 넘는 인상이 필요할 수 있다고 언급했습니다. 기준금리는 4.00~4.25%, 1월 25bp 인상 확률은 85%(CME FedWatch)입니다.<br>
+2. 다우 -0.98%, S&amp;P 500 -0.84%, 나스닥 -0.83%로 3거래일 연속 하락했고 11개 업종이 모두 내렸습니다. 엔비디아 -2.46%·마이크론 -1.98%로 반도체(SOX -1.49%)가 약했고, 구글 제미나이 코드 유출 여파로 사이버보안 BUG ETF +4.66%·크라우드스트라이크 +3.41%가 올랐습니다.<br>
+3. 미 10년물은 5.06%(-1bp), 2년물 4.83%(-2bp)로 소폭 내렸고 10Y-2Y는 +23bp입니다. 12월 31일(목)이 2026년 마지막 거래일이고, 1/8 고용보고서·1/13 CPI·1/26~27 FOMC가 다음 일정입니다.
+</p>
+</div>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-31-1.png" alt="12월 30일 미국 정규장 마감 카드뉴스 1장, 다우 49,962 50,000선 하회와 FOMC 의사록 추가 인상" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/30 마감 카드뉴스 1</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-31-2.png" alt="12월 30일 다우존스, S&amp;P 500, 나스닥, 반도체(SOX), VIX, 원/달러 마감 수치 요약 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/30 마감 카드뉴스 2</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-31-3.png" alt="12월 30일 매파 FOMC 의사록과 반도체 약세, 사이버보안 급등 종목별 온도차 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/30 마감 카드뉴스 3</figcaption></figure>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/insta-card-us-2026-12-31-4.png" alt="연말 위험지표 4종 기준선과 12월 31일 마지막 거래일, 1월 일정 한 장 요약 카드" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12/30 마감 카드뉴스 4</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">FOMC 의사록에 '추가 인상', 다우 50,000선 다시 아래로</h2>
+
+<p style="font-size:16.5px;line-height:1.85">12월 30일(현지시간) 뉴욕증시는 3거래일 연속 하락했습니다. 다우존스는 493.43포인트(-0.98%) 내린 49,962.51로 50,000선을 다시 내줬고, S&amp;P 500은 61.96포인트(-0.84%) 내린 7,331.44, 나스닥 종합은 206.51포인트(-0.83%) 내린 24,729.82였습니다. 러셀 2000은 41.16포인트(-1.53%) 내린 2,645.17로 낙폭이 가장 컸고, 나스닥100은 200.59포인트(-0.72%) 내린 27,555.18이었습니다. S&amp;P 500은 이날 50일선(약 7,387)과 200일선(약 7,402)을 모두 아래로 돌아섰고, 연초 대비 상승분은 7.1%로 줄었습니다. AP는 S&amp;P 500이 4개월 연속 월간 하락을 향하고 있다고 전했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">하락의 방아쇠는 동부시간 오후 2시에 공개된 12월 FOMC 의사록(12월 8~9일 회의)이었습니다. 의사록에서 거의 모든 참가자는 기준 전망에서 2027년 추가 인상이 적절할 것이라고 봤고, 소수 참가자는 물가가 2% 목표로 확신 있게 내려가는 흐름이 없으면 25bp를 넘는 인상이 가능할 수 있다고 했습니다. 소수 참가자는 이번 회의에서 50bp 인상에 어느 정도 장점이 있다고 보면서도 25bp가 적절하다고 판단했습니다. 회의에서는 기준금리를 25bp 올려 4.00~4.25%로 정했습니다. 의사록 공개 뒤 CME FedWatch의 1월 25bp 인상 확률은 85%로 반영됐습니다(12월 30일 오후 4시, CNBC).</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-31-1.png" alt="흐린 겨울 아침 창가 월넛 책상 위 펼친 연말 플래너와 만년필, 검은 차, 작은 놋쇠 탁상 달력이 놓인 차분한 정물" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">12월 30일 정규장 마감 기록</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">위험지표 4종과 시장 한눈에 보기</h2>
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;margin:24px 0;">
+<colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup>
+<thead>
+<tr>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">지표</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:right;font-weight:700;">12/30 마감</th>
+<th style="border-bottom:2px solid #333;padding:10px 4px;text-align:left;font-weight:700;">한 줄 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>VIX (변동성지수)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">16.82 (+8.17%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">20 하회, 1.27p 상승</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>미 10년물 국채금리</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">5.06% (-1bp)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">5% 위, 2년물 4.83%(-2bp)</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>하이일드 스프레드</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">3.51% (12/29)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">4.0% 하회, FRED 최신치</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>장단기 금리차(10Y-2Y)</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">+23bp</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">10년 5.06% - 2년 4.83%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>다우존스</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">49,962.51 (-0.98%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">50,000선 하회, 3거래일 연속 하락</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>S&amp;P 500</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">7,331.44 (-0.84%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">50일·200일선 아래, YTD +7.1%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>나스닥 종합</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">24,729.82 (-0.83%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">3거래일 연속 하락</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>필라델피아 반도체</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">9,491.35 (-1.49%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">엔비디아 -2.46%, 마이크론 -1.98%</td>
+</tr>
+<tr>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;"><b>WTI 원유 선물</b></td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">$76.36 (-3.26%)</td>
+<td style="border-bottom:1px solid #e5e5e5;padding:10px 4px;word-break:keep-all;">브렌트유 $87.03 (-2.62%)</td>
+</tr>
+<tr>
+<td style="padding:10px 4px;word-break:keep-all;"><b>원/달러 (서울 종가)</b></td>
+<td style="padding:10px 4px;word-break:keep-all;text-align:right;white-space:nowrap;font-size:13px;font-weight:600;">1,333.00원 (+2.70원)</td>
+<td style="padding:10px 4px;word-break:keep-all;">달러인덱스 106.97 (+0.16%)</td>
+</tr>
+</tbody>
+</table>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">반도체 약세·사이버보안 급등, 11개 업종 모두 하락</h2>
+
+<p style="font-size:16.5px;line-height:1.85">업종별로는 S&amp;P 500 11개 업종이 모두 내렸습니다. 가장 선방한 헬스케어도 0.56% 하락했고, 소재가 1.7% 내려 가장 약했습니다. 커뮤니케이션서비스와 유틸리티, 필수소비재도 낙폭이 컸습니다. 종목별로도 S&amp;P 500에서 하락 1,854개, 상승 321개로 하락이 압도했고, 거래량은 SPY 기준 30일 평균의 0.7배 수준으로 한산했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">반도체는 약세를 이어갔습니다. 엔비디아가 2.46% 내린 $136.67, 마이크론이 1.98% 내린 $698.22였고, 브로드컴은 1.08% 내린 $393.69, AMD는 0.82% 내린 $473.05를 기록했습니다. 필라델피아 반도체지수(SOX)는 143.45포인트(-1.49%) 내린 9,491.35로 50일선(9,915)을 밑돌았습니다. 1월 1일 서명 없이 발효되는 대중 AI 칩 수출통제법(Export Controls Modernization Act of 2026)을 앞둔 경계가 이어졌고, 더 인포메이션은 오라클이 브로드컴에서 최대 157억 달러를 빌려 오픈AI의 맞춤형 추론 칩 '할라피뇨'를 사들이기로 했다고 보도했습니다. 뉴욕타임스는 스페이스X 엔지니어들이 앤스로픽 모델로 그록을 학습시켰다는 보도를 냈고, 스페이스X 주가는 장중 3% 넘게 하락했습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">반대로 사이버보안은 뚜렷하게 올랐습니다. 전날 구글이 제미나이 4 모델 2종의 코드 일부가 유출됐다고 공시한 데 이어, 연휴 기간 미국 여러 주 정부와 대학, 마쓰다·RS그룹 등에서 침해 사례가 잇따라 알려지면서 BUG ETF가 4.66% 올랐습니다. 크라우드스트라이크가 3.41%, 팔로알토네트웍스가 3.00%, 포티넷이 3.27%, 옥타가 4.76%, 루브릭이 10.15% 상승했습니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">10년물 5.06% 보합권, 유가 -3.26%·원/달러 1,333원</h2>
+
+<p style="font-size:16.5px;line-height:1.85">금리는 의사록 공개 뒤 소폭 내렸습니다. 10년물은 1bp 내린 5.06%, 2년물은 2bp 내린 4.83%였고, 30년물은 1bp 오른 5.47%였습니다. 10년물과 2년물의 금리차(10Y-2Y)는 +23bp로 벌어졌고, 하이일드 스프레드는 12월 29일 기준 3.51%입니다. 달러인덱스는 106.97(+0.16%)로 22개월 고점 부근을 지켰고, 원/달러는 서울 15:30 종가 1,333.00원(+2.70원)이었습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">유가는 3.26% 내린 WTI $76.36, 브렌트유 $87.03(-2.62%)로 마감했고, 금(2월물)은 0.86% 내린 $3,533.60, 은은 2.18% 내린 $40.57이었습니다. 비트코인은 약 $49,700으로 3%대 올랐습니다. 이날 발표된 12월 시카고 PMI는 53.9로 시장 예상(56.0)과 11월(57.4)을 밑돌았습니다.</p>
+
+<p style="font-size:16.5px;line-height:1.85">제가 보기엔 이날 하락은 금리 수준이 아니라 인상 경로가 만든 하락이었습니다. 10년물은 오히려 1bp 내렸는데도 달러는 22개월 고점 부근을 지켰고 주식은 3일째 내렸습니다. 시장이 금리 숫자보다 내년에도 인상이 이어진다는 신호에 값을 매기고 있다는 뜻으로 읽힙니다. 12월 31일이 2026년 마지막 거래일이고, 1월 8일 고용보고서, 1월 13일 CPI, 1월 26~27일 FOMC가 줄줄이 기다리고 있습니다.</p>
+
+<figure style="margin:22px 0"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/blog-us-2026-12-31-2.png" alt="푸른 LED 불빛이 바닥에 비치는 어두운 데이터센터 서버실 복도, AI 칩 수출통제와 인상 경로 논쟁" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:12.5px;color:#8a8a8a;text-align:center;margin-top:6px">AI 인프라와 인상 경로</figcaption></figure>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">다음에 확인할 것</h2>
+
+<p style="font-size:16.5px;line-height:1.85">
+1. 12/31(목) 2026년 마지막 정규장·주간 실업수당 청구 건수, 1/1(금) 새해 휴장<br>
+2. 미 10년물 5.0% 상회 여부(5.06%), VIX 20 하회(16.82), 하이일드 4.0% 하회(3.51%, 12/29 FRED)<br>
+3. 1/8 12월 고용보고서·1/13 12월 CPI·1/26~27 FOMC, 1월 25bp 인상 확률 85%
+</p>
+
+<p style="font-size:16.5px;line-height:1.85">한 줄로 정리하면: 12월 30일 뉴욕증시는 12월 FOMC 의사록의 매파적 추가 인상 시사에 다우 49,962.51(-0.98%)로 50,000선이 다시 무너졌고, S&amp;P 500(-0.84%)과 나스닥(-0.83%)도 3일째 내렸습니다. 여러분은 1월 인상(확률 85%)과 10년물 5% 고착, 어느 쪽을 더 무겁게 보고 계신가요? 기준선이나 관점을 댓글로 남겨 주세요. 직전 글 함께 보기: 마이크론 -4.5%에 나스닥 25,000선 붕괴, 10년물 5.06% 왜 올랐나(infj.tistory.com/354) · 하바나 공습에 나스닥 -1.2%, 반도체 +0.84% 왜 반등했나(infj.tistory.com/350).</p>
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d">이 글은 투자 정보 기록을 목적으로 작성되었으며 특정 종목의 매수·매도를 권유하지 않습니다. 수치는 2026년 12월 30일(수) 미국 정규장(ET 16:00 마감) 기준입니다.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">📩 매일 아침 1분 요약 · 속보 알림</a><br>텔레그램 채널에서도 같은 브리핑을 보냅니다.</p>
+
+<h2 style="font-size:20px;line-height:1.45;margin:34px 0 12px;letter-spacing:-0.2px">자주 묻는 질문</h2>
+<div style="border-top:1px solid #d9d3c7;margin:0 0 6px"></div>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 오늘의 개념: '빅스텝'이란 무엇이고 왜 언급됐나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 한 번에 기준금리를 0.5%포인트(50bp) 올리는 것을 빅스텝이라고 합니다. 보통은 0.25%포인트씩 움직입니다. 12월 30일 공개된 FOMC 의사록에서 소수 참가자는 이번 회의에서 50bp 인상에 장점이 있다고 봤고, 물가가 2% 목표로 확실히 내려가지 않으면 25bp를 넘는 인상이 필요할 수 있다고 언급했습니다. 실제 결정은 25bp 인상(4.00~4.25%)이었고, 1월 25bp 인상 확률은 85%로 반영됐습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. FOMC 의사록이 매파적이면 왜 주식이 내리나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 금리를 더 오래, 더 높게 올릴 수 있다는 신호는 주식의 할인율을 높이고 기업 이익 전망을 낮춥니다. 12월 30일에도 의사록 공개 뒤 다우가 0.98% 내린 49,962.51, S&amp;P 500이 0.84% 내린 7,331.44, 나스닥이 0.83% 내린 24,729.82로 마감하며 3거래일 연속 하락했고, VIX는 8.17% 오른 16.82를 기록했습니다.</p>
+<h3 style="font-size:16.5px;line-height:1.6;margin:20px 0 6px;">Q. 10년물 금리가 내렸는데도 달러는 왜 올랐나요?</h3>
+<p style="font-size:16px;line-height:1.8;margin:0 0 14px;">A. 연준이 2027년에도 금리를 더 올릴 수 있다는 신호를 보내면서 달러가 주요 통화 대비 강세를 유지했습니다. 12월 30일 10년물은 1bp 내린 5.06%였지만 30년물은 1bp 오른 5.47%였고, 달러인덱스는 106.97(+0.16%)로 22개월 고점 부근에서 마감했습니다. 원/달러는 서울 15:30 종가 1,333.00원(+2.70원)이었습니다.</p>
