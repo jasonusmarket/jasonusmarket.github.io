@@ -1,0 +1,149 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Who Really Got Hurt in the Bitcoin Crash, Who Benefited, and Four January 2027 Checkpoints",
+  "datePublished": "2026-12-30",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Kim"
+  },
+  "description": "Bitcoin-linked equities took the hit in 2026: Strategy -61%, Coinbase -59%, Robinhood -35% as of Dec. 18. Cybersecurity ETF CIBR rose 8.33% on Dec. 3. Four checkpoints for January 2027: the weekly death cross, ETF inflows, Strategy funding and bitcoin's quantum-resistance design."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Did Strategy sell any bitcoin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, some. In 2026 the company sold bitcoin to help fund preferred dividends and repurchases of its own preferred stock. In the week ended Dec. 13 it bought back $307.2 million of STRC preferred and bought only $23.8 million of bitcoin. It held 855,000 BTC as of Dec. 20."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the cybersecurity ETF still worth watching?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This note makes no recommendation. The numbers: CIBR rose 8.33% and BUG 11.45% on Dec. 3, and several cybersecurity ETFs hit record highs on Dec. 24. Year-to-date through Dec. 1, BUG was up 61.9% and CIBR 39.9%, so much of the move may already be priced in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a weekly death cross mean bitcoin must fall further?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The 50-week and 200-week averages are averages of past prices and confirm a decline late. The last weekly cross came in February 2023; 30 days later bitcoin was 6.1% lower, but a year later it was 116.2% higher (exchange data)."
+      }
+    }
+  ]
+}
+</script>
+
+<p>U.S. stocks as a whole held up while bitcoin fell. Not every stock did. Companies that put bitcoin on their balance sheets were hit first and hardest. Conversely, news that encryption might be breakable became a revenue story for security vendors.</p>
+
+<p>Part 3 separates the direct hits from the second-order winners and turns January 2027 into a checklist. All figures come from filings and public reports. This is not a recommendation to buy or sell anything.</p>
+
+<div style="background:#f6f4ef;border-left:4px solid #6e1b24;padding:18px 20px;margin:26px 0;">
+<p style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1a1712">At a glance</p>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#34302a">
+Equities tied directly to bitcoin had a median loss of about 59% in 2026. Strategy closed at $65.90 on Dec. 24, down more than 60% from the end of 2025, with basic mNAV at 0.69x. Meanwhile cybersecurity ETF CIBR jumped 8.33% on Dec. 3, and several security ETFs hit record highs on Dec. 24. In January, watch the weekly death cross, ETF inflows, Strategy's funding and the quantum-resistance design.
+</p>
+</div>
+
+<div style="background:#f7f7f5;border:1px solid #e2ded6;padding:18px 20px;margin:22px 0;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:700;color:#1a1712">Three key points</p>
+<p style="margin:0;font-size:15.5px;line-height:1.9;color:#34302a">
+1. Direct hits: Strategy (855,000 BTC, average cost near $75,409) was down 61.1% as of Dec. 18, Coinbase 58.6% and Robinhood 35.3%.<br>
+2. Second-order winners: on Dec. 3, CIBR rose 8.33%, BUG 11.45%, Palo Alto 14.2% and CrowdStrike 13.5%. Several cybersecurity ETFs hit record highs on Dec. 24.<br>
+3. January checkpoints: the weekly death cross (50-week $70,382 vs 200-week $68,817 on Dec. 21), ETF inflow persistence, Strategy funding (0.69x mNAV, about $1.34B of annual interest and dividends) and bitcoin's quantum-resistance design.
+</p>
+</div>
+
+<div style="text-align:center;margin:18px 0;"><img src="https://jasonusmarket.github.io/assets/blog/2026-12/btc-us-market-part3-cover.jpg" alt="An icebreaker cutting a channel through frozen sea ice toward a distant harbor at blue hour, cover image for part 3" style="max-width:100%;height:auto;border-radius:4px;" /></div>
+
+<h2>Direct Hits: Strategy, Coinbase, Robinhood</h2>
+
+<p>The first group is companies whose finances are directly tied to bitcoin. Through Dec. 15, 236 of 254 listed crypto-linked companies had fallen, with a median decline of 59.11% (TokenPost). Bloomberg put the median drop among the 20 largest U.S. crypto stocks at about 45%.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Ticker</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">2026 return</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">What to watch</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Strategy (MSTR)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-61.1%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">855,000 BTC, average cost about $75,409. Debt $6.71B, preferred about $11.2B</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Coinbase (COIN)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-58.6%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Q3 revenue -35%, transaction revenue -44%. Price target cut</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Robinhood (HOOD)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-35.3%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Stocks, options and prediction markets cushioned the fall</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Circle (CRCL)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-42.5%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">USDC issuer. Sensitive to rates</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">IREN</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-62.5%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">AI cloud pivot. Hit by the October AI selloff</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Bitdeer (BTDR)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-69.4%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Worst among pure-play miners</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">MARA Holdings</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">-43.5% (Dec. 4)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Mining. Hashprice compression</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Riot Platforms (RIOT)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+45.1%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Exception: leased 910 MW to an AI data center</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Hut 8 (HUT)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+39.1%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Exception: also building AI data centers</td></tr></tbody></table>
+
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>2026 returns from a BSCN tally using Dec. 18 closes against end-2025, except MARA at Dec. 4 (TheCoinShark). Tracker data puts Strategy holdings at 855,000 BTC as of Dec. 20.</em></p>
+
+
+<p>Look at Strategy on its own. In a Dec. 6 filing the company reported 853,000 BTC, an aggregate purchase price of $64.32 billion and an average cost of $75,409 per coin, fees included. It kept buying in small amounts and held 855,000 BTC as of Dec. 20. By the Dec. 21 tracker snapshot the average cost was $75,340, total cost $64.42 billion and the stack was worth about $42.75 billion at $50,003, an unrealized loss of about $21.67 billion.</p>
+
+<p>The capital structure matters too. Convertible notes stood at $6.71 billion notional as of Sept. 30, and preferred notional fell from $11.94 billion on Dec. 6 to about $11.24 billion by Dec. 24. In 2026 the company sold some bitcoin to fund preferred dividends and repurchases of its own preferred stock. In the week ended Dec. 13 it bought back $307.2 million of STRC preferred while buying only $23.8 million of bitcoin. Annual interest and preferred dividends run about $1.34 billion, covered by a dedicated dollar reserve of roughly $3.7 billion, about three years of payments. STRC pays a dividend rate around 12%.</p>
+
+<p>The premium is gone. At the Dec. 24 close of $65.90, the basic mNAV (market cap divided by the value of bitcoin held) was 0.69x, 0.74x on a diluted basis and 1.00x on an enterprise-value basis that includes debt and preferred stock. The stock finished 2025 at $151.95, so it is down about 57% by Dec. 24 and 61.1% as of Dec. 18. On Oct. 15 MSCI announced a rule for non-operating companies and removed Strategy, Metaplanet and Upexi from its indexes after the Nov. 30 close; JPMorgan estimated about $2.8 billion of passive selling. The stock fell 15.49% on Dec. 3 alone.</p>
+
+<p>Coinbase is a function of trading volume. Third-quarter revenue fell 35% from a year earlier to $1.216 billion, transaction revenue fell 44% to $590.2 million, and adjusted net income was just $78 million. Morgan Stanley cut the stock to underweight after the results, lowered its target to $120 from $258 and cut its 2027 revenue forecast by 28%.</p>
+
+<p>Robinhood held up better, down 35.3% in 2026 against 60% for Coinbase, as stocks, options and prediction markets filled part of the crypto gap. Miners split in two. Those that pivoted to AI data centers rose: Riot (+45.1%) and Hut 8 (+39.1%), while pure-play miners Bitdeer (-69.4%) and IREN (-62.5%) fell hard. Riot leased its 910 MW Corsicana, Texas campus to a frontier AI lab for 15 years on Nov. 4, with the first 400 MW due in September 2027.</p>
+
+<h2>Second-Order Winners: Cybersecurity ETFs and the Post-Quantum Shift</h2>
+
+<p>The second group sits on the other side of the encryption scare. For them, the Dec. 3 news was replacement demand.</p>
+
+<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.55;"><thead><tr><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Asset</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Dec. 3, 2026</th><th style="border:1px solid #d9d4cb;padding:8px 10px;background:#f5f2ec;text-align:left;font-weight:700;">Note</th></tr></thead><tbody><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">CIBR (First Trust Nasdaq Cybersecurity)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+8.33%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">About $18.7B AUM. Palo Alto 8.3%, Broadcom 7.3%</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">BUG (Global X Cybersecurity)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+11.45%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Led by Cloudflare, Zscaler and Palo Alto</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">HACK</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+9.8%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Same theme</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Palo Alto Networks</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+14.2% ($462.06)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Security platform</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">CrowdStrike</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+13.5% ($271.62)</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Endpoint security</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Zscaler</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+14.3%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Zero trust</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Cloudflare</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+13.2%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Protected 73% of human traffic with post-quantum crypto by Dec. 1</td></tr><tr><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">IonQ</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">+20.32%</td><td style="border:1px solid #d9d4cb;padding:8px 10px;vertical-align:top;">Quantum computing, a different thesis from PQC security</td></tr></tbody></table>
+
+
+<p style="font-size:15px;line-height:1.8;color:#5b564d"><em>Price returns at the Dec. 3 close, via ETF.net Research and AlphaNote. CIBR added 0.66% on Dec. 4. Year-to-date through Dec. 1, BUG was up 61.9% and CIBR 39.9%.</em></p>
+
+
+<p>The reason this is more than a one-day bounce is the timetable. The administration accelerated the shift to post-quantum cryptography with Executive Order 14412 in June, and the Dec. 2 NSA, CISA and ONCD statement asked critical infrastructure as well as national security systems to upgrade quickly. Cloudflare said on Dec. 1 it already protects 73% of human traffic with post-quantum cryptography and targets 100% by 2027. Bitcoin developers moved too, with a design on Dec. 7, a revised Waystone proposal on Dec. 17 and a rival Hashstone on Dec. 19.</p>
+
+<p>But several cybersecurity ETFs hit record highs on Dec. 24 (CNBC). How much of this is already in the price has to be checked separately. And quantum-computing names such as IonQ run on a different logic from post-quantum security, so they should not be lumped together.</p>
+
+<h2>Four January 2027 Checkpoints</h2>
+
+<p>Here are the numbers to check in January.</p>
+
+<p>1) The weekly death cross. The 50-week simple moving average could fall below the 200-week average in January. On Dec. 21 the 50-week line was $70,382 and the 200-week $68,817, a gap of just $1,565. Another tally put the gap at 4,570 in the week ended Nov. 30 and projected a cross in the week of Jan. 4, 2027 if bitcoin stays near $47,750, or one week later at $55,000. On the daily chart, the 50-day average already crossed below the 200-day average on Dec. 4. Bitcoin has had only one prior weekly cross, in February 2023: 30 days later it was 6.1% lower, but a year later it was 116.2% higher. Moving averages are arithmetic on past prices and confirm declines late. The 200-week line at $68,707 is still far above the spot price.</p>
+
+<p>2) Persistence of ETF inflows. The Dec. 24 inflow of $281.7 million was a second straight day of inflows and the largest since Dec. 8. But December-to-date is still about $1.7 billion of net outflows. The next trading day is Monday, Dec. 28. The first check in January is whether the funds string together three or more consecutive inflow days in the first week.</p>
+
+<p>3) Strategy funding. A basic mNAV of 0.69x and diluted 0.74x mean the premium for issuing equity to buy more bitcoin is gone. Covering about $1.34 billion a year in interest and dividends relies on the $3.7 billion dollar reserve, preferred buybacks and, if needed, selling bitcoin. January's checks are the terms of any new convertible or preferred issuance, whether preferred dividends are maintained and the size of weekly bitcoin purchases.</p>
+
+<p>4) Bitcoin's quantum-resistance upgrade. On Dec. 7 ten developers proposed a design with P-521 elliptic-curve signatures for everyday spending and a hash-based SHRINCS backup. On Dec. 17 Bitcoin Core developer Pieter Wuille published Waystone, a revision that dropped the "Tripwire" that would have disabled the P-521 path after pushback on reaching consensus. On Dec. 19 Brandon Black and others released Hashstone, focused on hash-based signatures, and submitted BIP drafts and reference code on Dec. 22-23. SHRINCS was assigned BIP-363 (PR #2407), which remains open and unmerged, and no activation date is set. January drafts and developer choices will set the pace.</p>
+
+<p>In one line: (1) what really got hurt in December was not bitcoin's price but the balance sheets that carried it; (2) the benefit went to security and post-quantum names that can sell against the encryption threat; (3) in January watch the weekly death cross (technical), ETF inflows (flows), Strategy's funding (credit) and the quantum-resistance design (technology).</p>
+
+<p>Which signal would you check first? Let me know in the comments.</p>
+
+<p style="font-size:15px;line-height:1.9;color:#34302a;background:#f2f6f3;border:1px solid #d8e3da;padding:14px 16px;margin:26px 0;"><a href="https://t.me/jasonusmarket" style="color:#1f3a2e;font-weight:700">Daily one-minute market note</a><br>The same briefing goes out on Telegram.</p>
+
+<div style="border:1px solid #d9d3c7;border-radius:8px;padding:14px 16px;margin:26px 0;background:#fafaf7">
+<p style="font-size:14px;font-weight:700;margin:0 0 6px;color:#34302a">In this series: Bitcoin's crash and U.S. stocks, three parts</p>
+<ul style="font-size:14px;line-height:1.7;margin:0;padding-left:18px">
+<li><a href="https://jasonusmarket.blogspot.com/2026/12/bitcoins-fall-from-126198-to-41700-and.html" style="color:#1f3a2e;text-decoration:underline">Part 1: From $126,198 to $41,700 and the Christmas rebound to $50,000 (Dec. 28)</a></li>
+<li><a href="https://jasonusmarket.blogspot.com/2026/12/why-s-500-held-up-while-bitcoin-fell-11.html" style="color:#1f3a2e;text-decoration:underline">Part 2: Why the S&P 500 held up while bitcoin fell 11% (Dec. 29)</a></li>
+<li><strong>Part 3: Who really got hurt, who benefited, and January 2027 checkpoints (this post)</strong></li>
+</ul>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Did Strategy sell any bitcoin?</h3>
+
+<p>Yes, some. In 2026 the company sold bitcoin to help fund preferred dividends and repurchases of its own preferred stock. In the week ended Dec. 13 it bought back $307.2 million of STRC preferred and bought only $23.8 million of bitcoin. It held 855,000 BTC as of Dec. 20.</p>
+
+<h3>Is the cybersecurity ETF still worth watching?</h3>
+
+<p>This note makes no recommendation. The numbers: CIBR rose 8.33% and BUG 11.45% on Dec. 3, and several cybersecurity ETFs hit record highs on Dec. 24. Year-to-date through Dec. 1, BUG was up 61.9% and CIBR 39.9%, so much of the move may already be priced in.</p>
+
+<h3>Does a weekly death cross mean bitcoin must fall further?</h3>
+
+<p>No. The 50-week and 200-week averages are averages of past prices and confirm a decline late. The last weekly cross came in February 2023; 30 days later bitcoin was 6.1% lower, but a year later it was 116.2% higher (exchange data).</p>
+
+<p><em>Disclaimer: This note summarizes public reporting and filings for informational purposes only and is not a recommendation to buy or sell any security. Investment decisions and their consequences are your own.</em></p>
+
+<h2>Source</h2>
+
+<ul style="font-size:13px;line-height:1.6;word-break:break-all;"><li>Strategy, MSTR Investor Brief (as of Dec. 6, 2026): <a href="https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b1634a880e5414d9047dfdc/MSTR_Investor_Briefing_As_of_2026-12-06.pdf" target="_blank" rel="noopener">https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b1634a880e5414d9047dfdc/MSTR_Investor_Briefing_As_of_2026-12-06.pdf</a></li><li>MSTRData, Treasury (Dec. 21, 2026): <a href="https://mstrdata.xyz/treasury" target="_blank" rel="noopener">https://mstrdata.xyz/treasury</a></li><li>Bitcoin Good Fiat Bad, Strategy (MSTR) mNAV and CEBE mNAV (Dec. 24, 2026): <a href="https://www.bitcoingoodfiatbad.com/treasuries/mstr" target="_blank" rel="noopener">https://www.bitcoingoodfiatbad.com/treasuries/mstr</a></li><li>True North, Strategy (MSTR) Bitcoin Holdings: <a href="https://tnorth.com/tools/treasury-tracker/companies/strategy/" target="_blank" rel="noopener">https://tnorth.com/tools/treasury-tracker/companies/strategy/</a></li><li>TokenPost, Crypto-Linked Companies Post Median Stock Loss of 59% Through Dec. 15 (Dec. 24, 2026): <a href="https://www.tokenpost.com/news/investing/82083" target="_blank" rel="noopener">https://www.tokenpost.com/news/investing/82083</a></li><li>TheCoinShark, Crypto Stocks and ETFs in 2026: The Year in Review (Dec. 15, 2026): <a href="https://thecoinshark.com/stock-news/recap-2026-stocks" target="_blank" rel="noopener">https://thecoinshark.com/stock-news/recap-2026-stocks</a></li><li>BSCN via CryptoNews.net, Top 20 US Crypto Stocks Set for an Almost 45% Median Drop in 2026 (Dec. 20, 2026): <a href="https://cryptonews.net/news/finance/33925044/" target="_blank" rel="noopener">https://cryptonews.net/news/finance/33925044/</a></li><li>CNBC, Stock market news for Dec. 3, 2026: <a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html</a></li><li>ETF.net Research, Cybersecurity ETFs rise up to 11% and bitcoin funds fall 12% after NSA encryption warning (Dec. 3, 2026): <a href="https://etf.net/news/cybersecurity-etfs-up-bitcoin-funds-down-2026-12-03" target="_blank" rel="noopener">https://etf.net/news/cybersecurity-etfs-up-bitcoin-funds-down-2026-12-03</a></li><li>Alphio, Cybersecurity Stocks After the NSA Post-Quantum Warning (Dec. 4, 2026): <a href="https://alphio.ai/blog/cybersecurity-stocks-nsa-post-quantum-encryption-warning-investor-guide-2026" target="_blank" rel="noopener">https://alphio.ai/blog/cybersecurity-stocks-nsa-post-quantum-encryption-warning-investor-guide-2026</a></li><li>Stooq, CIBR.US historical prices: <a href="https://stooq.com/q/d/?s=cibr.us" target="_blank" rel="noopener">https://stooq.com/q/d/?s=cibr.us</a></li><li>ContraSignal, Bitcoin death cross: the daily cross is in, the weekly one is due in January (Dec. 13, 2026): <a href="https://contrasignal.com/blog/bitcoin-death-cross" target="_blank" rel="noopener">https://contrasignal.com/blog/bitcoin-death-cross</a></li><li>TradingView, BITCOIN: SECOND WEEKLY DEATH CROSS IN HISTORY? (Dec. 21, 2026): <a href="https://www.tradingview.com/chart/BTCUSD/AHtHePBu-BITCOIN-SECOND-WEEKLY-DEATH-CROSS-IN-HISTORY/" target="_blank" rel="noopener">https://www.tradingview.com/chart/BTCUSD/AHtHePBu-BITCOIN-SECOND-WEEKLY-DEATH-CROSS-IN-HISTORY/</a></li><li>Gate News, Bitcoin Could Form Weekly Death Cross by January 2027 If BTC Holds Below $50,000 (Dec. 14, 2026): <a href="https://www.gate.com/news/detail/bitcoin-could-form-weekly-death-cross-by-january-2027-if-btc-holds-below-26277964" target="_blank" rel="noopener">https://www.gate.com/news/detail/bitcoin-could-form-weekly-death-cross-by-january-2027-if-btc-holds-below-26277964</a></li><li>Cointelegraph, Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally (Dec. 25, 2026): <a href="https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds" target="_blank" rel="noopener">https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds</a></li><li>Cointelegraph, Bitcoin ETFs post worst month on record with $6.2B in outflows (Dec. 1, 2026): <a href="https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow" target="_blank" rel="noopener">https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow</a></li><li>crypto.news, Bitcoin ETFs draw $281.7m on Christmas Eve (Dec. 25, 2026): <a href="https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/" target="_blank" rel="noopener">https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/</a></li><li>Farside Investors flows via trading-department.com: <a href="https://trading-department.com/etf-flows" target="_blank" rel="noopener">https://trading-department.com/etf-flows</a></li><li>Delving Bitcoin, Design for a Bitcoin cryptography upgrade (Dec. 7, 2026): <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" target="_blank" rel="noopener">https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338</a></li><li>Bitcoin Magazine, Anthropic's Claude Publishes Notes (Dec. 22, 2026): <a href="https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes" target="_blank" rel="noopener">https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes</a></li><li>Quantum Crypto, Bitcoin developers submit Hashstone BIP drafts and Core code (Dec. 23, 2026): <a href="https://www.quantumcrypto.dev/news/2026-12-23-bitcoin-hashstone-bitcoindev-draft-bips-core-code/" target="_blank" rel="noopener">https://www.quantumcrypto.dev/news/2026-12-23-bitcoin-hashstone-bitcoindev-draft-bips-core-code/</a></li><li>Blockhead, Bitcoin Developers Split Over Hashstone and Waystone (Dec. 21, 2026): <a href="https://www.blockhead.co/2026/12/21/bitcoin-developers-split-over-hashstone-and-waystone/" target="_blank" rel="noopener">https://www.blockhead.co/2026/12/21/bitcoin-developers-split-over-hashstone-and-waystone/</a></li><li>Federal Reserve, FOMC meeting calendar 2027: <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm</a></li></ul>
