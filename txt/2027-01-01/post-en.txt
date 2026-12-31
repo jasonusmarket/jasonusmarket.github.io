@@ -1,0 +1,129 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dow 49,520: 15% Copper Tariff and Iran Strike Reports Lift Oil, 10Y to 5.21%",
+  "datePublished": "2027-01-01",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Kim"
+  },
+  "description": "Dow closed at 49,520.78 on Dec 31, 2026 in a 4th loss as Iran strike reports and a 15% copper tariff lifted Brent to $90.33 and 10Y to 5.21%."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the refined copper tariff, and why did it move markets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Refined copper is high-purity copper with impurities removed, used in data-center wiring, power grids, and electric-vehicle cabling. President Trump signed a proclamation imposing a 15% US tariff on imported refined copper effective January 1, 2027, rising to 30% on January 1, 2028. Following the announcement, New York copper futures jumped 10% on the day and as much as 18% intraday, lifting Freeport-McMoRan 12.53%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did the 10-year Treasury yield and the dollar index rise together?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Federal Reserve's December FOMC minutes signaled the possibility of additional rate hikes in 2027, while reports of potential military strikes on Iran and the refined copper tariff revived inflation concerns. On December 31, the 10-year yield jumped 15bp to 5.21%, the 2-year yield reached 4.98% (its highest since April 2024), and the dollar index (DXY) rose 0.45% to 107.49, holding a 22-month high."
+      }
+    }
+  ]
+}
+</script>
+<p>On December 31, 2026 (US regular session, 16:00 ET close), the Dow Jones fell 0.88% to 49,520.78, the S&amp;P 500 fell 0.90% to 7,265.61, and the Nasdaq Composite fell 0.96% to 24,493.17 in a fourth straight loss as Iran strike reports and a 15% refined copper tariff lifted oil, yields, and VIX. (Sources: CNBC, Reuters, AP)</p>
+<h2>Iran Strike Reports and Refined Copper Tariff Lift Oil and Yields</h2>
+<p>US equities closed the final trading day of 2026 lower on Thursday, December 31. The Dow Jones fell 441.73 points (-0.88%) to 49,520.78, the S&amp;P 500 slipped 65.83 points (-0.90%) to 7,265.61, and the Nasdaq Composite dropped 236.65 points (-0.96%) to 24,493.17. The Nasdaq 100 fell 290.82 points (-1.06%) to 27,264.36, and the Russell 2000 declined 23.74 points (-0.90%) to 2,621.44. All three major benchmarks fell for four consecutive sessions, leaving the S&amp;P 500 7.08% below its October 6 record high of 7,818.93.</p>
+<p>Two catalysts drove the decline. First, The New York Times reported, citing multiple US and Israeli officials, that President Trump is considering resuming large-scale military strikes against Iran. Although no final decision had been made, crude oil reacted immediately. February WTI rose 5.91% to $80.87, while March Brent jumped 7.13% to $90.33. Both benchmarks climbed more than 40% across 2026, their largest annual advance since 2021.</p>
+<p>Second, copper moved sharply after the White House posted a proclamation on Wednesday night placing a 15% tariff on imported refined copper. The tariff takes effect on January 1, 2027, and doubles to 30% on January 1, 2028. New York copper futures surged 10% on the day and rose more than 18% intraday. Copper mining stocks jumped alongside futures, with Freeport-McMoRan up 12.53%, Hudbay Minerals up 13.1%, and Southern Copper up 4.5%.</p>
+<figure><img src="https://jasonusmarket.github.io/assets/blog/2027-01/blog-us-2027-01-01-1.png" alt="A quiet still life on a walnut desk by a window on a cold New Year morning, showing a coil of bare copper wire beside a leather-bound yearly ledger, a fountain pen, and a ceramic cup of tea." style="max-width:100%;height:auto;" /><figcaption>A quiet New Year morning desk with a coil of bare copper wire beside a leather-bound yearly ledger.</figcaption></figure>
+<h2>Four Risk Indicators and Market Snapshot</h2>
+<table style="width:100%;border-collapse:collapse;">
+<thead>
+<tr>
+<th style="padding:6px;border:1px solid #cccccc;text-align:left;">Indicator</th>
+<th style="padding:6px;border:1px solid #cccccc;text-align:left;">Dec 31 Close</th>
+<th style="padding:6px;border:1px solid #cccccc;text-align:left;">One-Line Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">VIX</td>
+<td style="padding:6px;border:1px solid #cccccc;">17.69 (+5.17%)</td>
+<td style="padding:6px;border:1px solid #cccccc;">Below 20, intraday high 19.47</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">US 10Y Yield</td>
+<td style="padding:6px;border:1px solid #cccccc;">5.21% (+15bp)</td>
+<td style="padding:6px;border:1px solid #cccccc;">Above 5%, highest since October 14</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">HY Spread</td>
+<td style="padding:6px;border:1px solid #cccccc;">3.56% (Dec 30)</td>
+<td style="padding:6px;border:1px solid #cccccc;">Below 4.0%, latest FRED reading</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">10Y-2Y Spread</td>
+<td style="padding:6px;border:1px solid #cccccc;">+23bp</td>
+<td style="padding:6px;border:1px solid #cccccc;">10Y 5.21% minus 2Y 4.98%</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">Dow Jones</td>
+<td style="padding:6px;border:1px solid #cccccc;">49,520.78 (-0.88%)</td>
+<td style="padding:6px;border:1px solid #cccccc;">4th straight loss, 2026 +3.03%</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">S&amp;P 500</td>
+<td style="padding:6px;border:1px solid #cccccc;">7,265.61 (-0.90%)</td>
+<td style="padding:6px;border:1px solid #cccccc;">2026 +6.14%, 4th consecutive monthly drop</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">Nasdaq Composite</td>
+<td style="padding:6px;border:1px solid #cccccc;">24,493.17 (-0.96%)</td>
+<td style="padding:6px;border:1px solid #cccccc;">2026 +5.38%, 4th straight loss</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">SOX (Semis)</td>
+<td style="padding:6px;border:1px solid #cccccc;">9,339.92 (-1.60%)</td>
+<td style="padding:6px;border:1px solid #cccccc;">2026 +31.9%, Q4 -26%</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">WTI</td>
+<td style="padding:6px;border:1px solid #cccccc;">$80.87 (+5.91%)</td>
+<td style="padding:6px;border:1px solid #cccccc;">Brent $90.33 (+7.13%)</td>
+</tr>
+<tr>
+<td style="padding:6px;border:1px solid #cccccc;">KRW/USD</td>
+<td style="padding:6px;border:1px solid #cccccc;">1,325.9 (-7.1 KRW)</td>
+<td style="padding:6px;border:1px solid #cccccc;">Seoul 15:30 close; DXY 107.49 (+0.45%)</td>
+</tr>
+</tbody>
+</table>
+<h2>Only Energy Rose as Airlines and Semiconductors Slid</h2>
+<p>Among the 11 S&amp;P 500 sectors, energy was the sole gainer. Broad selling left 439 of the 500 S&amp;P 500 constituents (87.8%) in the red, with decliners outnumbering advancers by 2.53 to 1 on the New York Stock Exchange and 2.05 to 1 on Nasdaq. Information technology fell 1.3%; it gained 6.7% for full-year 2026 but dropped 16.5% in the fourth quarter alone. Industrials was the weakest sector at -1.49%, followed by real estate (-1.33%) and financials (-0.96%). Consumer staples (-0.25%), materials (-0.43%), and health care (-0.58%) posted more modest declines.</p>
+<p>Semiconductors extended their retreat. Nvidia fell 1.33% to $134.85 (2026 -27.7%, Q4 -41%), Micron dropped 2.61% in its ninth consecutive daily decline, Broadcom slipped 1.7%, AMD fell 1.4%, and CoreWeave lost 4.18%. The Philadelphia Semiconductor Index (SOX) fell 151.43 points (-1.60%) to 9,339.92, leaving it up 31.9% for 2026 but down 26% in the fourth quarter. Among Korea-linked assets, SK hynix ADR fell 0.72% and the iShares MSCI South Korea ETF (EWY) dipped 0.32%.</p>
+<p>Fuel-sensitive airline stocks fell sharply as crude surged. United Airlines declined 4.21% to $105.31, Delta Air Lines fell 3.27%, Southwest Airlines dropped 3.82%, and American Airlines lost 3.72%, while JetBlue (-13.13%) and Frontier Group (-10.29%) fell more steeply. By contrast, Exxon Mobil rose 1.19% and Chevron climbed 1.29%. Among mega-cap technology names, Apple (-0.8%), Microsoft (-1.1%), and Amazon (-0.7%) ended lower, while Tesla gained 0.63%. Apple rose 24.1% in 2026, recording the strongest full-year gain among the Magnificent Seven.</p>
+<figure><img src="https://jasonusmarket.github.io/assets/blog/2027-01/blog-us-2027-01-01-2.png" alt="Rows of white cylindrical oil storage tanks and pipelines under an overcast winter dawn sky with a plume of steam." style="max-width:100%;height:auto;" /><figcaption>Oil storage tanks and pipelines under an overcast winter dawn sky.</figcaption></figure>
+<h2>2026 Wrap: What S&amp;P 500 +6.14% and a 5.21% 10-Year Yield Leave Behind</h2>
+<p>Treasury yields pushed higher across the curve. The 10-year yield climbed 15bp to 5.21%, its highest level since October 14, while the 2-year yield gained 15bp to 4.98%, its highest since April 2024. The 30-year yield added 12bp to 5.59%, rising for a 12th consecutive session, and the 10Y-2Y spread stood at +23bp. The latest high-yield spread ticked up to 3.56% as of December 30 (FRED). The dollar index (DXY) rose 0.45% to 107.49, holding a 22-month high and ending 2026 up 9%, its best annual gain since 2015. KRW/USD closed at 1,325.9 (-7.1 KRW) at the 15:30 Seoul close, down 113.1 KRW from 1,439.0 a year earlier.</p>
+<p>Looking back over 2026, the Federal Reserve raised its policy rate twice by 25bp each to 4.00% to 4.25%. Over the year, the 10-year yield rose 104bp from 4.15% to 5.21%, marking its first year-end close above 5% since 2001. The Dow Jones (+3.03%), S&amp;P 500 (+6.14%), and Nasdaq Composite (+5.38%) all logged their smallest annual gains since 2022, unlike the prior three years of double-digit returns. According to Reuters, the S&amp;P 500 fell 1.08% in December to mark four consecutive monthly declines from September through December, the first such streak since the 500-stock format began in 1957 and the first overall since 1941.</p>
+<p>In my view, December 31 was a session weighed down more by input costs than by interest rates in isolation. When crude oil and copper jump together, inflation expectations climb and feed directly into higher bond yields in one continuous chain. Even so, rate-sensitive growth stocks dragged the indices down the most, while energy was the only sector to close higher. If 2026 was a year in which equities absorbed 5% yields and a 40% surge in oil to gain just 6%, the opening tests of 2027 are the December employment report on January 8, December CPI on January 13, and the January 26-27 FOMC meeting. After the January 1 New Year holiday and the weekend, the next US regular session opens on Monday, January 4, when the Korean market also opens.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>What is the refined copper tariff, and why did it move markets?</h3>
+<p>Refined copper is high-purity copper with impurities removed, used in data-center wiring, power grids, and electric-vehicle cabling. President Trump signed a proclamation imposing a 15% US tariff on imported refined copper effective January 1, 2027, rising to 30% on January 1, 2028. Following the announcement, New York copper futures jumped 10% on the day and as much as 18% intraday, lifting Freeport-McMoRan 12.53%.</p>
+<h3>Why did the 10-year Treasury yield and the dollar index rise together?</h3>
+<p>The Federal Reserve's December FOMC minutes signaled the possibility of additional rate hikes in 2027, while reports of potential military strikes on Iran and the refined copper tariff revived inflation concerns. On December 31, the 10-year yield jumped 15bp to 5.21%, the 2-year yield reached 4.98% (its highest since April 2024), and the dollar index (DXY) rose 0.45% to 107.49, holding a 22-month high.</p>
+<h2>Conclusion</h2>
+<p><strong>In one sentence:</strong> On the final trading day of 2026, reports of a potential Iran strike and a 15% refined copper tariff sent oil and yields sharply higher, extending losses to a fourth straight session for the Dow Jones at 49,520.78 (-0.88%), the S&amp;P 500 at 7,265.61 (-0.90%), and the Nasdaq Composite at 24,493.17 (-0.96%), with the S&amp;P 500 finishing the year up 6.14%.</p>
+<ul>
+<li>Market schedule: US markets are closed on Friday, January 1 for New Year's Day; the next regular session is Monday, January 4, when the Korean stock market also opens.</li>
+<li>Risk thresholds: US 10-year yield above 5.0% (5.21%), VIX below 20 (17.69), and high-yield spread below 4.0% (3.56%, December 30 FRED).</li>
+<li>January calendar: December employment report on January 8, December CPI on January 13, and the January 26-27 FOMC meeting (policy rate 4.00% to 4.25%).</li>
+</ul>
+<p>Between the 5.21% 10-year yield and rising oil, which weighs more in your framework? Feel free to leave your threshold or perspective in the comments.</p>
+<p>Related notes: <a href="https://jasonusmarket.blogspot.com/2026/12/dow-49962-hawkish-fed-minutes-break.html">Dow 49,962: Hawkish Fed Minutes Break 50,000 in 3rd Straight Loss</a> | <a href="https://jasonusmarket.blogspot.com/2026/12/micron-454-nasdaq-falls-below-25000-as.html">Micron -4.54%: Nasdaq Falls Below 25,000 as US 10Y Hits 5.06%</a></p>
+<p><em>Disclaimer: This post is written for investment record-keeping and informational purposes only and does not recommend buying or selling any specific security. All figures are based on the Thursday, December 31, 2026 US regular session close (16:00 ET).</em></p>
